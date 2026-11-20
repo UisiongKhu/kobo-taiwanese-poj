@@ -2,22 +2,22 @@
     <name>AddToShelfView</name>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Lia̍h ·lo̍h ·lâi</translation>
     </message>
     <message>
         <source>Sort: Collection name</source>
-        <translation>Sort: Collection name</translation>
+        <translation>Pâi: Siu chông ê miâ</translation>
     </message>
     <message>
         <source>Sort: Date created</source>
-        <translation>Sort: Date created</translation>
+        <translation>Pâi: Chhòng chō ê sî kan</translation>
     </message>
     <message>
         <source>Sort: Number of books</source>
-        <translation>Sort: Number of books</translation>
+        <translation>Pâi: Chheh ê hoan hō</translation>
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Sort: Recent</translation>
+        <translation>Pâi: Sî kan óa kīn ·ê</translation>
     </message>
 </context>

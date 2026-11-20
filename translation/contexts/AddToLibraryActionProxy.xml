@@ -2,7 +2,7 @@
     <name>AddToLibraryActionProxy</name>
     <message>
         <source>Free</source>
-        <translation>Free</translation>
+        <translation>Bián chîⁿ</translation>
     </message>
     <message>
         <source>Kobo Plus</source>
@@ -10,18 +10,18 @@
     </message>
     <message>
         <source>Listen with Kobo Plus</source>
-        <translation>Listen with Kobo Plus</translation>
+        <translation>Iōng Kobo Plus thiaⁿ</translation>
     </message>
     <message>
         <source>Read with Kobo Plus</source>
-        <translation>Read with Kobo Plus</translation>
+        <translation>Iōng Kobo Plus tha̍k</translation>
     </message>
     <message>
         <source>Restore</source>
-        <translation>Restore</translation>
+        <translation>Ho̍k goân</translation>
     </message>
     <message>
         <source>Save preview</source>
-        <translation>Save preview</translation>
+        <translation>Kā chhì tha̍k ·ê lia̍h ·lo̍h ·lâi</translation>
     </message>
 </context>

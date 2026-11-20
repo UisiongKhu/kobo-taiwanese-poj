@@ -2,39 +2,39 @@
     <name>AdvancedFontSettingsView</name>
     <message>
         <source>Adjust the weight and sharpness of the currently selected font face.</source>
-        <translation>Adjust the weight and sharpness of the currently selected font face.</translation>
+        <translation>Tiâu chéng chit má kéng ê jī kut ê jī tāng kap jī lāi ê thêng tō͘.</translation>
     </message>
     <message>
         <source>AFTER</source>
-        <translation>AFTER</translation>
+        <translation>SOAH</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Apply</translation>
+        <translation>Èng iōng</translation>
     </message>
     <message>
         <source>BEFORE</source>
-        <translation>BEFORE</translation>
+        <translation>CHÊNG</translation>
     </message>
     <message>
         <source>Font Face:</source>
-        <translation>Font Face:</translation>
+        <translation>Jī kut:</translation>
     </message>
     <message>
         <source>Font Size:</source>
-        <translation>Font Size:</translation>
+        <translation>Jī ê chhùn chhioh:</translation>
     </message>
     <message>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation>Pió toaⁿ</translation>
     </message>
     <message>
         <source>Off</source>
-        <translation>Off</translation>
+        <translation>Koaiⁿ</translation>
     </message>
     <message>
         <source>Revert</source>
-        <translation>Revert</translation>
+        <translation>Thè hôe</translation>
     </message>
     <message>
         <source>TYPEGENIUS</source>
@@ -42,6 +42,6 @@
     </message>
     <message>
         <source>Weight:</source>
-        <translation>Weight:</translation>
+        <translation>Jī tāng:</translation>
     </message>
 </context>

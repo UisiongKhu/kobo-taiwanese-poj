@@ -2,22 +2,22 @@
     <name>AddLibraryView</name>
     <message>
         <source>Add a library card</source>
-        <translation>Add a library card</translation>
+        <translation>Thiⁿ chioh chheh khah</translation>
     </message>
     <message>
         <source>Need a library card?</source>
-        <translation>Need a library card?</translation>
+        <translation>Beh ài chioh chheh khah?</translation>
     </message>
     <message>
         <source>Not now</source>
-        <translation>Not now</translation>
+        <translation>M̄ sī chit má</translation>
     </message>
     <message>
         <source>Sign in</source>
-        <translation>Sign in</translation>
+        <translation>Ji̍p chām</translation>
     </message>
     <message>
         <source>To borrow books from %1 on your eReader, sign in with a valid library card.</source>
-        <translation>To borrow books from %1 on your eReader, sign in with a valid library card.</translation>
+        <translation>Beh iōng lí ê eReader tùi %1 chioh chheh, tio̍h iōng ū hāu ê chioh chheh khah ji̍p chām.</translation>
     </message>
 </context>
