@@ -2,7 +2,7 @@
     <name>AbstractPowerView</name>
     <message>
         <source>%1 · %2</source>
-        <translation>%1 · %2</translation>
+        <translation>%1 · %2 </translation>
     </message>
     <message>
         <source>Added %1</source>
