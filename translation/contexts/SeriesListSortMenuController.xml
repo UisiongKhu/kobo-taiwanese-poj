@@ -1,0 +1,15 @@
+<context>
+    <name>SeriesListSortMenuController</name>
+    <message>
+        <source>Number of books</source>
+        <translation>Number of books</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+    <message>
+        <source>Series Title</source>
+        <translation>Series Title</translation>
+    </message>
+</context>

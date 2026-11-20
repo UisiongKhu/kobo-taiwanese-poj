@@ -1,0 +1,11 @@
+<context>
+    <name>ConvertToPreviewActionProxy</name>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+    <message>
+        <source>Save preview</source>
+        <translation>Save preview</translation>
+    </message>
+</context>

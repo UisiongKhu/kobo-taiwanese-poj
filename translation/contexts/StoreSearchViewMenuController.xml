@@ -1,0 +1,47 @@
+<context>
+    <name>StoreSearchViewMenuController</name>
+    <message>
+        <source>Add language +</source>
+        <translation>Add language +</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>All</translation>
+    </message>
+    <message>
+        <source>Any</source>
+        <translation>Any</translation>
+    </message>
+    <message>
+        <source>Audiobook</source>
+        <translation>Audiobook</translation>
+    </message>
+    <message>
+        <source>Book Language</source>
+        <translation>Book Language</translation>
+    </message>
+    <message>
+        <source>Buying Options</source>
+        <translation>Buying Options</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>Clear</translation>
+    </message>
+    <message>
+        <source>eBook</source>
+        <translation>eBook</translation>
+    </message>
+    <message>
+        <source>Eligible for promo code</source>
+        <translation>Eligible for promo code</translation>
+    </message>
+    <message>
+        <source>Media Type</source>
+        <translation>Media Type</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+</context>

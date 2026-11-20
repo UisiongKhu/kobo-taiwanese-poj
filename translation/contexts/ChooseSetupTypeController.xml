@@ -1,0 +1,23 @@
+<context>
+    <name>ChooseSetupTypeController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Network Error</source>
+        <translation>Network Error</translation>
+    </message>
+    <message>
+        <source>Oops, something happened to your internet connection and we couldn't finish your update. Please check your connection and try again.</source>
+        <translation>Oops, something happened to your internet connection and we couldn't finish your update. Please check your connection and try again.</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>Try again</translation>
+    </message>
+</context>

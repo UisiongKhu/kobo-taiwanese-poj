@@ -1,0 +1,59 @@
+<context>
+    <name>BookInfoView</name>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>DETAILS</source>
+        <translation>DETAILS</translation>
+    </message>
+    <message>
+        <source>Loading...</source>
+        <translation>Loading...</translation>
+    </message>
+    <message>
+        <source>People who read this also enjoyed...</source>
+        <translation>People who read this also enjoyed...</translation>
+    </message>
+    <message>
+        <source>Please connect to Wi Fi to discover related books</source>
+        <translation>Please connect to Wi Fi to discover related books</translation>
+    </message>
+    <message>
+        <source>See all</source>
+        <translation>See all</translation>
+    </message>
+    <message>
+        <source>See all reviews</source>
+        <translation>See all reviews</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Share</translation>
+    </message>
+    <message>
+        <source>Thank you for your review</source>
+        <translation>Thank you for your review</translation>
+    </message>
+    <message>
+        <source>There are no reviews yet. Be the first to review this item.</source>
+        <translation>There are no reviews yet. Be the first to review this item.</translation>
+    </message>
+    <message>
+        <source>View all</source>
+        <translation>View all</translation>
+    </message>
+    <message>
+        <source>We didn't find any related reads.</source>
+        <translation>We didn't find any related reads.</translation>
+    </message>
+    <message>
+        <source>We'll email you once your review is published, and you will be able to share it with friends.</source>
+        <translation>We'll email you once your review is published, and you will be able to share it with friends.</translation>
+    </message>
+    <message>
+        <source>Write a review</source>
+        <translation>Write a review</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>DesktopSetupView</name>
+    <message>
+        <source>Connect your eReader</source>
+        <translation>Connect your eReader</translation>
+    </message>
+    <message>
+        <source>Use the USB cable, that was included in the box, to connect your eReader to your computer.</source>
+        <translation>Use the USB cable, that was included in the box, to connect your eReader to your computer.</translation>
+    </message>
+</context>

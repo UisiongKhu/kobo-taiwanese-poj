@@ -1,0 +1,11 @@
+<context>
+    <name>RecommendationsSubNavView</name>
+    <message>
+        <source>Just For You</source>
+        <translation>Just For You</translation>
+    </message>
+    <message>
+        <source>Related Reads</source>
+        <translation>Related Reads</translation>
+    </message>
+</context>

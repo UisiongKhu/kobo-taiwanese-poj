@@ -1,0 +1,11 @@
+<context>
+    <name>RelatedReadsHomeWidget</name>
+    <message>
+        <source>BASED ON %1</source>
+        <translation>BASED ON %1</translation>
+    </message>
+    <message>
+        <source>Related Reads</source>
+        <translation>Related Reads</translation>
+    </message>
+</context>

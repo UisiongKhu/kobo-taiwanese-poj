@@ -1,0 +1,23 @@
+<context>
+    <name>N3BrowserSettingsMenuController</name>
+    <message>
+        <source>Add to Favourites</source>
+        <translation>Add to Favourites</translation>
+    </message>
+    <message>
+        <source>Favourites</source>
+        <translation>Favourites</translation>
+    </message>
+    <message>
+        <source>Go Home</source>
+        <translation>Go Home</translation>
+    </message>
+    <message>
+        <source>Keyboard</source>
+        <translation>Keyboard</translation>
+    </message>
+    <message>
+        <source>Set Page as Home</source>
+        <translation>Set Page as Home</translation>
+    </message>
+</context>

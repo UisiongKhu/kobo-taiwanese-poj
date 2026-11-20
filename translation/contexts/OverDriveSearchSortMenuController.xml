@@ -1,0 +1,27 @@
+<context>
+    <name>OverDriveSearchSortMenuController</name>
+    <message>
+        <source>Author</source>
+        <translation>Author</translation>
+    </message>
+    <message>
+        <source>Most Popular</source>
+        <translation>Most Popular</translation>
+    </message>
+    <message>
+        <source>Newly Added</source>
+        <translation>Newly Added</translation>
+    </message>
+    <message>
+        <source>Release Date</source>
+        <translation>Release Date</translation>
+    </message>
+    <message>
+        <source>Relevance</source>
+        <translation>Relevance</translation>
+    </message>
+    <message>
+        <source>Title</source>
+        <translation>Title</translation>
+    </message>
+</context>

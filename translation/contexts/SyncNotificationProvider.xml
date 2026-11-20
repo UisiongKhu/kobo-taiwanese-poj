@@ -1,0 +1,135 @@
+<context>
+    <name>SyncNotificationProvider</name>
+    <message>
+        <source>"%1" at %2 is ready to borrow. Get it while you're still first on the list.</source>
+        <translation>"%1" at %2 is ready to borrow. Get it while you're still first on the list.</translation>
+    </message>
+    <message>
+        <source>Article %1 of %2</source>
+        <translation>Article %1 of %2</translation>
+    </message>
+    <message>
+        <source>Book %1 of %2</source>
+        <translation>Book %1 of %2</translation>
+    </message>
+    <message>
+        <source>Checking for updates...</source>
+        <translation>Checking for updates...</translation>
+    </message>
+    <message>
+        <source>Connecting...</source>
+        <translation>Connecting...</translation>
+    </message>
+    <message>
+        <source>Downloading book covers</source>
+        <translation>Downloading book covers</translation>
+    </message>
+    <message>
+        <source>Downloading Dropbox files</source>
+        <translation>Downloading Dropbox files</translation>
+    </message>
+    <message>
+        <source>Downloading Google Drive files</source>
+        <translation>Downloading Google Drive files</translation>
+    </message>
+    <message>
+        <source>Downloading Notebook</source>
+        <translation>Downloading Notebook</translation>
+    </message>
+    <message>
+        <source>Downloading...</source>
+        <translation>Downloading...</translation>
+    </message>
+    <message>
+        <source>Downloading: %1%</source>
+        <translation>Downloading: %1%</translation>
+    </message>
+    <message>
+        <source>Finished downloading</source>
+        <translation>Finished downloading</translation>
+    </message>
+    <message>
+        <source>Finished uploading</source>
+        <translation>Finished uploading</translation>
+    </message>
+    <message>
+        <source>Loading content</source>
+        <translation>Loading content</translation>
+    </message>
+    <message>
+        <source>Loading dictionaries</source>
+        <translation>Loading dictionaries</translation>
+    </message>
+    <message>
+        <source>Notebook %1 of %2</source>
+        <translation>Notebook %1 of %2</translation>
+    </message>
+    <message>
+        <source>Preparing device for sync...</source>
+        <translation>Preparing device for sync...</translation>
+    </message>
+    <message>
+        <source>Preparing for installation...</source>
+        <translation>Preparing for installation...</translation>
+    </message>
+    <message>
+        <source>Repairing account...</source>
+        <translation>Repairing account...</translation>
+    </message>
+    <message>
+        <source>Starting sync...</source>
+        <translation>Starting sync...</translation>
+    </message>
+    <message>
+        <source>Syncing articles</source>
+        <translation>Syncing articles</translation>
+    </message>
+    <message>
+        <source>Syncing Dropbox</source>
+        <translation>Syncing Dropbox</translation>
+    </message>
+    <message>
+        <source>Syncing Google Drive</source>
+        <translation>Syncing Google Drive</translation>
+    </message>
+    <message>
+        <source>Updating annotations</source>
+        <translation>Updating annotations</translation>
+    </message>
+    <message>
+        <source>Updating books</source>
+        <translation>Updating books</translation>
+    </message>
+    <message>
+        <source>Updating fonts...</source>
+        <translation>Updating fonts...</translation>
+    </message>
+    <message>
+        <source>Updating handwriting recognition...</source>
+        <translation>Updating handwriting recognition...</translation>
+    </message>
+    <message>
+        <source>Updating notebooks</source>
+        <translation>Updating notebooks</translation>
+    </message>
+    <message>
+        <source>Uploading Dropbox files</source>
+        <translation>Uploading Dropbox files</translation>
+    </message>
+    <message>
+        <source>Uploading Google Drive files</source>
+        <translation>Uploading Google Drive files</translation>
+    </message>
+    <message>
+        <source>Uploading Notebook</source>
+        <translation>Uploading Notebook</translation>
+    </message>
+    <message>
+        <source>Uploading notebooks</source>
+        <translation>Uploading notebooks</translation>
+    </message>
+    <message>
+        <source>Your holds at %1 are ready to borrow. Get them while you're still first on the list.</source>
+        <translation>Your holds at %1 are ready to borrow. Get them while you're still first on the list.</translation>
+    </message>
+</context>

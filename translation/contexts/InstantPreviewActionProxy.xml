@@ -1,0 +1,11 @@
+<context>
+    <name>InstantPreviewActionProxy</name>
+    <message>
+        <source>Preview now</source>
+        <translation>Preview now</translation>
+    </message>
+    <message>
+        <source>Read now</source>
+        <translation>Read now</translation>
+    </message>
+</context>

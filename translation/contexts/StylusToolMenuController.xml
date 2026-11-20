@@ -1,0 +1,51 @@
+<context>
+    <name>StylusToolMenuController</name>
+    <message>
+        <source>Brush Color</source>
+        <translation>Brush Color</translation>
+    </message>
+    <message>
+        <source>Brush Colour</source>
+        <translation>Brush Colour</translation>
+    </message>
+    <message>
+        <source>Brush Shade</source>
+        <translation>Brush Shade</translation>
+    </message>
+    <message>
+        <source>Brush Size</source>
+        <translation>Brush Size</translation>
+    </message>
+    <message>
+        <source>Highlighter Color</source>
+        <translation>Highlighter Color</translation>
+    </message>
+    <message>
+        <source>Highlighter Colour</source>
+        <translation>Highlighter Colour</translation>
+    </message>
+    <message>
+        <source>Highlighter Shade</source>
+        <translation>Highlighter Shade</translation>
+    </message>
+    <message>
+        <source>Highlighter Size</source>
+        <translation>Highlighter Size</translation>
+    </message>
+    <message>
+        <source>Pen Color</source>
+        <translation>Pen Color</translation>
+    </message>
+    <message>
+        <source>Pen Colour</source>
+        <translation>Pen Colour</translation>
+    </message>
+    <message>
+        <source>Pen Shade</source>
+        <translation>Pen Shade</translation>
+    </message>
+    <message>
+        <source>Pen Size</source>
+        <translation>Pen Size</translation>
+    </message>
+</context>

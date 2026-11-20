@@ -1,0 +1,11 @@
+<context>
+    <name>WishlistSortMenuController</name>
+    <message>
+        <source>Price: Low to High</source>
+        <translation>Price: Low to High</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+</context>

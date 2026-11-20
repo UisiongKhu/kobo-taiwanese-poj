@@ -1,0 +1,31 @@
+<context>
+    <name>N3ReaderOpener</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Please try again.</source>
+        <translation>Please try again.</translation>
+    </message>
+    <message>
+        <source>Sync failed</source>
+        <translation>Sync failed</translation>
+    </message>
+    <message>
+        <source>Sync now</source>
+        <translation>Sync now</translation>
+    </message>
+    <message>
+        <source>Sync required</source>
+        <translation>Sync required</translation>
+    </message>
+    <message>
+        <source>Sync your device to download the required handwriting recognition resources.</source>
+        <translation>Sync your device to download the required handwriting recognition resources.</translation>
+    </message>
+    <message>
+        <source>Syncing recognition resources...</source>
+        <translation>Syncing recognition resources...</translation>
+    </message>
+</context>

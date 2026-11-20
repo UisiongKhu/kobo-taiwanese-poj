@@ -1,0 +1,31 @@
+<context>
+    <name>DragonSimilarLibraryView</name>
+    <message>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <source>Here's where you'll find recommendations based on books you're reading. Looking for something to read?</source>
+        <translation>Here's where you'll find recommendations based on books you're reading. Looking for something to read?</translation>
+    </message>
+    <message>
+        <source>INCLUDED WITH KOBO PLUS</source>
+        <translation>INCLUDED WITH KOBO PLUS</translation>
+    </message>
+    <message>
+        <source>Loading...</source>
+        <translation>Loading...</translation>
+    </message>
+    <message>
+        <source>Recommended</source>
+        <translation>Recommended</translation>
+    </message>
+    <message>
+        <source>Related Reads</source>
+        <translation>Related Reads</translation>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+</context>

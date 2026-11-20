@@ -1,0 +1,11 @@
+<context>
+    <name>MarkupPreviewMenuController</name>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Revert to these settings</source>
+        <translation>Revert to these settings</translation>
+    </message>
+</context>

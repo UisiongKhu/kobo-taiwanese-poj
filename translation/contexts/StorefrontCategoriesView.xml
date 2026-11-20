@@ -1,0 +1,15 @@
+<context>
+    <name>StorefrontCategoriesView</name>
+    <message>
+        <source>+%1 more</source>
+        <translation>+%1 more</translation>
+    </message>
+    <message>
+        <source>eBook Categories</source>
+        <translation>eBook Categories</translation>
+    </message>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+</context>

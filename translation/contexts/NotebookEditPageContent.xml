@@ -1,0 +1,41 @@
+<context>
+    <name>NotebookEditPageContent</name>
+    <message>
+        <source>Circle words to highlight them</source>
+        <translation>Circle words to highlight them</translation>
+    </message>
+    <message>
+        <source>Double tap to convert or toggle the text size for easier editing</source>
+        <translation>Double tap to convert or toggle the text size for easier editing</translation>
+    </message>
+    <message>
+        <source>Scribble to delete words or characters</source>
+        <translation>Scribble to delete words or characters</translation>
+    </message>
+    <message>
+        <source>Swipe down with the %1 Stylus to create a space between characters or a new line</source>
+        <translation>Swipe down with the %1 Stylus to create a space between characters or a new line</translation>
+    </message>
+    <message>
+        <source>Swipe down with the %1 to create a space between characters or a new line</source>
+        <translation>Swipe down with the %1 to create a space between characters or a new line</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Swipe down with the Kobo Stylus to create a space between characters or a new line</source>
+        <translation>Swipe down with the Kobo Stylus to create a space between characters or a new line</translation>
+    </message>
+    <message>
+        <source>Swipe up with the %1 to join a space between characters or join two separate lines</source>
+        <translation>Swipe up with the %1 to join a space between characters or join two separate lines</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Swipe up with the Kobo Stylus to join a space between characters or join two separate lines</source>
+        <translation>Swipe up with the Kobo Stylus to join a space between characters or join two separate lines</translation>
+    </message>
+    <message>
+        <source>Underline to create a heading style</source>
+        <translation>Underline to create a heading style</translation>
+    </message>
+</context>

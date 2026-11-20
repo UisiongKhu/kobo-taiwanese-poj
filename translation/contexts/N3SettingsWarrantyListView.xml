@@ -1,0 +1,15 @@
+<context>
+    <name>N3SettingsWarrantyListView</name>
+    <message>
+        <source>For further warranty details, please visit the Kobo site for the latest information: www.kobo.com/userguides</source>
+        <translation>For further warranty details, please visit the Kobo site for the latest information: www.kobo.com/userguides</translation>
+    </message>
+    <message>
+        <source>For further warranty details, please visit the tolino site for the latest information: mytolino.com/legal</source>
+        <translation>For further warranty details, please visit the tolino site for the latest information: mytolino.com/legal</translation>
+    </message>
+    <message>
+        <source>WARRANTY</source>
+        <translation>WARRANTY</translation>
+    </message>
+</context>

@@ -1,0 +1,76 @@
+<context>
+    <name>LibrarySubFilters</name>
+    <message>
+        <source>All</source>
+        <translation>All</translation>
+    </message>
+    <message>
+        <source>Archive</source>
+        <translation>Archive</translation>
+    </message>
+    <message>
+        <source>Audiobooks</source>
+        <translation>Audiobooks</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Downloaded</translation>
+    </message>
+    <message>
+        <source>eBooks</source>
+        <translation>eBooks</translation>
+    </message>
+    <message>
+        <source>Favourites</source>
+        <translation>Favourites</translation>
+    </message>
+    <message>
+        <source>Filter: %0</source>
+        <translation>Filter: %0</translation>
+    </message>
+    <message>
+        <source>Finished</source>
+        <translation>Finished</translation>
+    </message>
+    <message>
+        <source>Google Drive</source>
+        <translation>Google Drive</translation>
+    </message>
+    <message>
+        <source>Imported</source>
+        <translation>Imported</translation>
+    </message>
+    <message>
+        <source>Liked</source>
+        <translation>Liked</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>My List</source>
+        <translation>My List</translation>
+    </message>
+    <message>
+        <source>Not Downloaded</source>
+        <translation>Not Downloaded</translation>
+    </message>
+    <message>
+        <source>On Sale</source>
+        <translation>On Sale</translation>
+    </message>
+    <message>
+        <source>Previews</source>
+        <translation>Previews</translation>
+    </message>
+    <message>
+        <source>Purchased</source>
+        <translation>Purchased</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Reading</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Unread</translation>
+    </message>
+</context>

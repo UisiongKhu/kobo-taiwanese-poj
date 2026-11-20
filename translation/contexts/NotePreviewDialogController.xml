@@ -1,0 +1,19 @@
+<context>
+    <name>NotePreviewDialogController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Delete annotation</source>
+        <translation>Delete annotation</translation>
+    </message>
+    <message>
+        <source>The highlight has a note attached to it. Are you sure you want to delete it?</source>
+        <translation>The highlight has a note attached to it. Are you sure you want to delete it?</translation>
+    </message>
+</context>

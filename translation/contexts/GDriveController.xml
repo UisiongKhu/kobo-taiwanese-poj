@@ -1,0 +1,19 @@
+<context>
+    <name>GDriveController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Download anyway</source>
+        <translation>Download anyway</translation>
+    </message>
+    <message>
+        <source>Sorry, we can't read this type of file.</source>
+        <translation>Sorry, we can't read this type of file.</translation>
+    </message>
+    <message>
+        <source>Unsupported format</source>
+        <translation>Unsupported format</translation>
+    </message>
+</context>

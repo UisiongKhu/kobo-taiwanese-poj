@@ -1,0 +1,15 @@
+<context>
+    <name>ShareArticleCommand</name>
+    <message>
+        <source>%1 - %2</source>
+        <translation>%1 - %2</translation>
+    </message>
+    <message>
+        <source>Reading this on my %1.</source>
+        <translation>Reading this on my %1.</translation>
+    </message>
+    <message>
+        <source>Try Kobo</source>
+        <translation>Try Kobo</translation>
+    </message>
+</context>

@@ -1,0 +1,25 @@
+<context>
+    <name>MarkAsUnreadDialogController</name>
+    <message numerus="yes">
+        <source>%n book(s) marked as unread.</source>
+        <translation>
+            <numerusform>%n book(s) marked as unread.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>It looks like you're not reading these books just yet. They're all at 1% read and haven't been read in over a month. Uncheck any you'd like to keep your bookmark for.</source>
+        <translation>It looks like you're not reading these books just yet. They're all at 1% read and haven't been read in over a month. Uncheck any you'd like to keep your bookmark for.</translation>
+    </message>
+    <message>
+        <source>Manage Books</source>
+        <translation>Manage Books</translation>
+    </message>
+    <message>
+        <source>Mark as unread</source>
+        <translation>Mark as unread</translation>
+    </message>
+    <message>
+        <source>Mark as unread?</source>
+        <translation>Mark as unread?</translation>
+    </message>
+</context>

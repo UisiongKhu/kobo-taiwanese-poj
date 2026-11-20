@@ -1,0 +1,15 @@
+<context>
+    <name>ShareHighlightCommand</name>
+    <message>
+        <source>%1 by %2</source>
+        <translation>%1 by %2</translation>
+    </message>
+    <message>
+        <source>Reading this on my %1.</source>
+        <translation>Reading this on my %1.</translation>
+    </message>
+    <message>
+        <source>Try %1</source>
+        <translation>Try %1</translation>
+    </message>
+</context>

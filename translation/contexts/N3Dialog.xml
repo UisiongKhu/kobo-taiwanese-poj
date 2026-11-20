@@ -1,0 +1,11 @@
+<context>
+    <name>N3Dialog</name>
+    <message>
+        <source>Connecting to</source>
+        <translation>Connecting to</translation>
+    </message>
+    <message>
+        <source>Success!</source>
+        <translation>Success!</translation>
+    </message>
+</context>

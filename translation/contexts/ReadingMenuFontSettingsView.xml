@@ -1,0 +1,39 @@
+<context>
+    <name>ReadingMenuFontSettingsView</name>
+    <message>
+        <source>Advanced</source>
+        <translation>Advanced</translation>
+    </message>
+    <message>
+        <source>Font Face:</source>
+        <translation>Font Face:</translation>
+    </message>
+    <message>
+        <source>Font Size:</source>
+        <translation>Font Size:</translation>
+    </message>
+    <message>
+        <source>Justification:</source>
+        <translation>Justification:</translation>
+    </message>
+    <message>
+        <source>Line Spacing:</source>
+        <translation>Line Spacing:</translation>
+    </message>
+    <message>
+        <source>Margins:</source>
+        <translation>Margins:</translation>
+    </message>
+    <message>
+        <source>OFF</source>
+        <translation>OFF</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>Supplemental:</source>
+        <translation>Supplemental:</translation>
+    </message>
+</context>

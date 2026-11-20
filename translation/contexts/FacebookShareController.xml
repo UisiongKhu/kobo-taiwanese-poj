@@ -1,0 +1,11 @@
+<context>
+    <name>FacebookShareController</name>
+    <message>
+        <source>Post</source>
+        <translation>Post</translation>
+    </message>
+    <message>
+        <source>Post to your timeline</source>
+        <translation>Post to your timeline</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>IInkMoveNoteController</name>
+    <message>
+        <source>Moved to %1.</source>
+        <translation>Moved to %1.</translation>
+    </message>
+    <message>
+        <source>Notebook Error</source>
+        <translation>Notebook Error</translation>
+    </message>
+    <message>
+        <source>Sorry. A notebook with this name already exists in this folder.</source>
+        <translation>Sorry. A notebook with this name already exists in this folder.</translation>
+    </message>
+</context>

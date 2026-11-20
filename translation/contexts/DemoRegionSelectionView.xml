@@ -1,0 +1,15 @@
+<context>
+    <name>DemoRegionSelectionView</name>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+    <message>
+        <source>Select your region</source>
+        <translation>Select your region</translation>
+    </message>
+    <message>
+        <source>This will determine which demo screensaver is shown to your customers.</source>
+        <translation>This will determine which demo screensaver is shown to your customers.</translation>
+    </message>
+</context>

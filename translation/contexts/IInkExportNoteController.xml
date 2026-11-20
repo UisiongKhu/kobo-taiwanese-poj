@@ -1,0 +1,67 @@
+<context>
+    <name>IInkExportNoteController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Export failed.</source>
+        <translation>Export failed.</translation>
+    </message>
+    <message>
+        <source>Export Notebook Page</source>
+        <translation>Export Notebook Page</translation>
+    </message>
+    <message>
+        <source>Exported Notebooks</source>
+        <translation>Exported Notebooks</translation>
+    </message>
+    <message>
+        <source>Exporting Notebook...</source>
+        <translation>Exporting Notebook...</translation>
+    </message>
+    <message>
+        <source>Not enough space.</source>
+        <translation>Not enough space.</translation>
+    </message>
+    <message>
+        <source>Notebook exported.</source>
+        <translation>Notebook exported.</translation>
+    </message>
+    <message>
+        <source>Overwrite</source>
+        <translation>Overwrite</translation>
+    </message>
+    <message>
+        <source>Overwrite notebook?</source>
+        <translation>Overwrite notebook?</translation>
+    </message>
+    <message>
+        <source>To export this file, you'll need to free up some space on your Dropbox account.&lt;br&gt;&lt;br&gt;Go to Dropbox on your phone or computer to add space or remove files.</source>
+        <translation>To export this file, you'll need to free up some space on your Dropbox account.&lt;br&gt;&lt;br&gt;Go to Dropbox on your phone or computer to add space or remove files.</translation>
+    </message>
+    <message>
+        <source>To export this file, you'll need to free up some space on your Google Drive account.&lt;br&gt;&lt;br&gt;Go to Google Drive on your phone or computer to add space or remove files.</source>
+        <translation>To export this file, you'll need to free up some space on your Google Drive account.&lt;br&gt;&lt;br&gt;Go to Google Drive on your phone or computer to add space or remove files.</translation>
+    </message>
+    <message>
+        <source>You already have a notebook called "%1" in this folder.</source>
+        <translation>You already have a notebook called "%1" in this folder.</translation>
+    </message>
+    <message>
+        <source>You can access this file by connecting your eReader to your computer with a USB cable.</source>
+        <translation>You can access this file by connecting your eReader to your computer with a USB cable.</translation>
+    </message>
+    <message>
+        <source>You can access this file in the Rakuten Kobo folder of your Dropbox account</source>
+        <translation>You can access this file in the Rakuten Kobo folder of your Dropbox account</translation>
+    </message>
+    <message>
+        <source>You can access this file in the Rakuten Kobo folder of your Google Drive account</source>
+        <translation>You can access this file in the Rakuten Kobo folder of your Google Drive account</translation>
+    </message>
+    <message>
+        <source>Your notebook couldn't be exported</source>
+        <translation>Your notebook couldn't be exported</translation>
+    </message>
+</context>

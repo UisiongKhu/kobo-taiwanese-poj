@@ -1,0 +1,11 @@
+<context>
+    <name>SyncLibraryPage</name>
+    <message>
+        <source>Sync and never lose your spot</source>
+        <translation>Sync and never lose your spot</translation>
+    </message>
+    <message>
+        <source>Syncing saves your reading progress so you can pick up where you left off, using any %1 app. It also downloads new purchases and software updates. We’ll automatically sync over your Wi Fi network.</source>
+        <translation>Syncing saves your reading progress so you can pick up where you left off, using any %1 app. It also downloads new purchases and software updates. We’ll automatically sync over your Wi Fi network.</translation>
+    </message>
+</context>

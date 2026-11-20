@@ -1,0 +1,67 @@
+<context>
+    <name>BatteryMenuView</name>
+    <message>
+        <source>Charging from PowerCover</source>
+        <translation>Charging from PowerCover</translation>
+    </message>
+    <message>
+        <source>Charging from PowerCover · %1 hours until full</source>
+        <translation>Charging from PowerCover · %1 hours until full</translation>
+    </message>
+    <message numerus="yes">
+        <source>Charging from PowerCover · %n min(s) until full</source>
+        <translation>
+            <numerusform>Charging from PowerCover · %n min(s) until full</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Charging from USB</source>
+        <translation>Charging from USB</translation>
+    </message>
+    <message>
+        <source>Charging from USB · %1 hours until full</source>
+        <translation>Charging from USB · %1 hours until full</translation>
+    </message>
+<message numerus="yes">
+        <source>Charging from USB · %n min(s) until full</source>
+        <translation>
+            <numerusform>Charging from USB · %n min(s) until full</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Connect your eReader to a power source with the PowerCover attached</source>
+        <translation>Connect your eReader to a power source with the PowerCover attached</translation>
+    </message>
+    <message>
+        <source>Energy saving settings</source>
+        <translation>Energy saving settings</translation>
+    </message>
+    <message>
+        <source>eReader: %1%</source>
+        <translation>eReader: %1%</translation>
+    </message>
+    <message>
+        <source>Fully charged</source>
+        <translation>Fully charged</translation>
+    </message>
+    <message>
+        <source>Fully Charged</source>
+        <translation>Fully Charged</translation>
+    </message>
+    <message>
+        <source>Please recharge/replace the stylus battery soon.</source>
+        <translation>Please recharge/replace the stylus battery soon.</translation>
+    </message>
+    <message>
+        <source>PowerCover: %1%</source>
+        <translation>PowerCover: %1%</translation>
+    </message>
+    <message>
+        <source>Stylus: Battery Low</source>
+        <translation>Stylus: Battery Low</translation>
+    </message>
+    <message>
+        <source>Stylus: Battery OK</source>
+        <translation>Stylus: Battery OK</translation>
+    </message>
+</context>

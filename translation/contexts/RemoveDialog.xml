@@ -1,0 +1,39 @@
+<context>
+    <name>RemoveDialog</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+    <message>
+        <source>Remove downloads</source>
+        <translation>Remove downloads</translation>
+    </message>
+    <message>
+        <source>Remove from My Books</source>
+        <translation>Remove from My Books</translation>
+    </message>
+    <message>
+        <source>You can re-download these items any time.</source>
+        <translation>You can re-download these items any time.</translation>
+    </message>
+    <message>
+        <source>You can re-download these items at any time.</source>
+        <translation>You can re-download these items at any time.</translation>
+    </message>
+    <message>
+        <source>You can restore these items by changing their sync setting on the Rakuten website.</source>
+        <translation>You can restore these items by changing their sync setting on the Rakuten website.</translation>
+    </message>
+    <message>
+        <source>You can restore these items on kobo.com from your Archive.</source>
+        <translation>You can restore these items on kobo.com from your Archive.</translation>
+    </message>
+    <message>
+        <source>You'll need to re-import this item to your eReader to read it again.</source>
+        <translation>You'll need to re-import this item to your eReader to read it again.</translation>
+    </message>
+</context>

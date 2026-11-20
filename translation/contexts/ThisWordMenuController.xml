@@ -1,0 +1,15 @@
+<context>
+    <name>ThisWordMenuController</name>
+    <message>
+        <source>Read definition</source>
+        <translation>Read definition</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+    <message>
+        <source>View in book</source>
+        <translation>View in book</translation>
+    </message>
+</context>

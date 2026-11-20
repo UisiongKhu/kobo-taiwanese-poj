@@ -1,0 +1,27 @@
+<context>
+    <name>AddToLibraryActionProxy</name>
+    <message>
+        <source>Free</source>
+        <translation>Free</translation>
+    </message>
+    <message>
+        <source>Kobo Plus</source>
+        <translation>Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Listen with Kobo Plus</source>
+        <translation>Listen with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Read with Kobo Plus</source>
+        <translation>Read with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Restore</source>
+        <translation>Restore</translation>
+    </message>
+    <message>
+        <source>Save preview</source>
+        <translation>Save preview</translation>
+    </message>
+</context>

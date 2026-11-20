@@ -1,0 +1,19 @@
+<context>
+    <name>OverDriveHoldView</name>
+    <message>
+        <source>Library</source>
+        <translation>Library</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message>
+        <source>You don't have any holds.</source>
+        <translation>You don't have any holds.</translation>
+    </message>
+    <message>
+        <source>Your Holds</source>
+        <translation>Your Holds</translation>
+    </message>
+</context>

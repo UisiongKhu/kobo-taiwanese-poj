@@ -1,0 +1,23 @@
+<context>
+    <name>BookstoreListViewBase</name>
+    <message>
+        <source>Please wait...</source>
+        <translation>Please wait...</translation>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+    <message>
+        <source>Sort: Bestsellers</source>
+        <translation>Sort: Bestsellers</translation>
+    </message>
+    <message>
+        <source>Sort: Most popular</source>
+        <translation>Sort: Most popular</translation>
+    </message>
+    <message>
+        <source>Sort: What's new</source>
+        <translation>Sort: What's new</translation>
+    </message>
+</context>

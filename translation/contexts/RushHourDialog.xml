@@ -1,0 +1,43 @@
+<context>
+    <name>RushHourDialog</name>
+    <message>
+        <source>Difficult</source>
+        <translation>Difficult</translation>
+    </message>
+    <message>
+        <source>Easy</source>
+        <translation>Easy</translation>
+    </message>
+    <message>
+        <source>I suppose you can give it a shot - just as long as you'll permit me to chuckle when you fail.</source>
+        <translation>I suppose you can give it a shot - just as long as you'll permit me to chuckle when you fail.</translation>
+    </message>
+    <message>
+        <source>Impossible</source>
+        <translation>Impossible</translation>
+    </message>
+    <message>
+        <source>Intermediate</source>
+        <translation>Intermediate</translation>
+    </message>
+    <message>
+        <source>Let's play</source>
+        <translation>Let's play</translation>
+    </message>
+    <message>
+        <source>Level:</source>
+        <translation>Level:</translation>
+    </message>
+    <message>
+        <source>Play as:</source>
+        <translation>Play as:</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quit</translation>
+    </message>
+    <message>
+        <source>Think you can Unblock It?</source>
+        <translation>Think you can Unblock It?</translation>
+    </message>
+</context>

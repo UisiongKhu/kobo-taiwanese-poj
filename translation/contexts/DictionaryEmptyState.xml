@@ -1,0 +1,11 @@
+<context>
+    <name>DictionaryEmptyState</name>
+    <message>
+        <source>Manage Dictionaries</source>
+        <translation>Manage Dictionaries</translation>
+    </message>
+    <message>
+        <source>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</source>
+        <translation>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</translation>
+    </message>
+</context>

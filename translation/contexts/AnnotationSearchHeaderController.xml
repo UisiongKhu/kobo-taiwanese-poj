@@ -1,0 +1,27 @@
+<context>
+    <name>AnnotationSearchHeaderController</name>
+    <message>
+        <source>Filter: All</source>
+        <translation>Filter: All</translation>
+    </message>
+    <message>
+        <source>Filter: Highlights</source>
+        <translation>Filter: Highlights</translation>
+    </message>
+    <message>
+        <source>Filter: Notes</source>
+        <translation>Filter: Notes</translation>
+    </message>
+    <message>
+        <source>Sort: Location A-Z</source>
+        <translation>Sort: Location A-Z</translation>
+    </message>
+    <message>
+        <source>Sort: Location Z-A</source>
+        <translation>Sort: Location Z-A</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+</context>

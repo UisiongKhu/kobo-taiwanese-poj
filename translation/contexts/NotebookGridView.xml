@@ -1,0 +1,11 @@
+<context>
+    <name>NotebookGridView</name>
+    <message>
+        <source>My Notebooks</source>
+        <translation>My Notebooks</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+</context>

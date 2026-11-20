@@ -1,0 +1,19 @@
+<context>
+    <name>PocketEmptyState</name>
+    <message>
+        <source>Find something you want to view later? Save it in Pocket and enjoy it on your Kobo eReader, phone, tablet and computer whenever you're ready - even offline.</source>
+        <translation>Find something you want to view later? Save it in Pocket and enjoy it on your Kobo eReader, phone, tablet and computer whenever you're ready - even offline.</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Link with Pocket</source>
+        <translation>Link with Pocket</translation>
+    </message>
+    <message>
+        <source>Read articles on your eReader with Pocket</source>
+        <translation>Read articles on your eReader with Pocket</translation>
+    </message>
+</context>

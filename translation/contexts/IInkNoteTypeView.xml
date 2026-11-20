@@ -1,0 +1,27 @@
+<context>
+    <name>IInkNoteTypeView</name>
+    <message>
+        <source>A notebook that allows you to write everywhere.</source>
+        <translation>A notebook that allows you to write everywhere.</translation>
+    </message>
+    <message>
+        <source>A notebook that converts handwriting into type, and supports adding free-form sections, diagrams, and equations.</source>
+        <translation>A notebook that converts handwriting into type, and supports adding free-form sections, diagrams, and equations.</translation>
+    </message>
+    <message>
+        <source>Advanced notebook</source>
+        <translation>Advanced notebook</translation>
+    </message>
+    <message>
+        <source>Basic notebook</source>
+        <translation>Basic notebook</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>Folder</translation>
+    </message>
+    <message>
+        <source>Keep your notebooks organized in folders.</source>
+        <translation>Keep your notebooks organized in folders.</translation>
+    </message>
+</context>

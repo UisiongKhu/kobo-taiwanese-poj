@@ -1,0 +1,15 @@
+<context>
+    <name>SwipeInstructionPage</name>
+    <message>
+        <source>Here we'll show you the basic concepts you'll need to get the most out of your eReader. To continue, swipe from right to left. Swipe left to right at any time to go back a page.</source>
+        <translation>Here we'll show you the basic concepts you'll need to get the most out of your eReader. To continue, swipe from right to left. Swipe left to right at any time to go back a page.</translation>
+    </message>
+    <message>
+        <source>Here we'll show you the basic concepts you'll need to get the most out of your eReader. To continue, tap the page turn button or swipe the screen from right to left.</source>
+        <translation>Here we'll show you the basic concepts you'll need to get the most out of your eReader. To continue, tap the page turn button or swipe the screen from right to left.</translation>
+    </message>
+    <message>
+        <source>Let's take a quick tour</source>
+        <translation>Let's take a quick tour</translation>
+    </message>
+</context>

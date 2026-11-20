@@ -1,0 +1,11 @@
+<context>
+    <name>SearchLanguageController</name>
+    <message>
+        <source>Book language</source>
+        <translation>Book language</translation>
+    </message>
+    <message>
+        <source>Select preferred languages to add</source>
+        <translation>Select preferred languages to add</translation>
+    </message>
+</context>

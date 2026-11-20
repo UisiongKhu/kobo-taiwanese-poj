@@ -1,0 +1,9 @@
+<context>
+    <name>AddToShelfWidget</name>
+    <message numerus="yes">
+        <source>%n book(s)</source>
+        <translation>
+            <numerusform>%n book(s)</numerusform>
+        </translation>
+    </message>
+</context>

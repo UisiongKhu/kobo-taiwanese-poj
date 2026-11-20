@@ -1,0 +1,47 @@
+<context>
+    <name>SudokuGame</name>
+    <message>
+        <source>Are you sure you want to abandon this game?</source>
+        <translation>Are you sure you want to abandon this game?</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset the board?</source>
+        <translation>Are you sure you want to reset the board?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Congratulations, you truly have the heart of a champion!</source>
+        <translation>Congratulations, you truly have the heart of a champion!</translation>
+    </message>
+    <message>
+        <source>Keep playing</source>
+        <translation>Keep playing</translation>
+    </message>
+    <message>
+        <source>New game</source>
+        <translation>New game</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quit</translation>
+    </message>
+    <message>
+        <source>Save and quit</source>
+        <translation>Save and quit</translation>
+    </message>
+    <message>
+        <source>Sudoku</source>
+        <translation>Sudoku</translation>
+    </message>
+    <message>
+        <source>You won!</source>
+        <translation>You won!</translation>
+    </message>
+</context>

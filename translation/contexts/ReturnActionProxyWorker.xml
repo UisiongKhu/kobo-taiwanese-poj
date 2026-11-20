@@ -1,0 +1,23 @@
+<context>
+    <name>ReturnActionProxyWorker</name>
+    <message>
+        <source>A book can't be returned early if you've downloaded a copy directly from your public library's website. It will be automatically returned at the end of the lending period.</source>
+        <translation>A book can't be returned early if you've downloaded a copy directly from your public library's website. It will be automatically returned at the end of the lending period.</translation>
+    </message>
+    <message>
+        <source>Please contact %1 directly for more details.</source>
+        <translation>Please contact %1 directly for more details.</translation>
+    </message>
+    <message>
+        <source>There seems to be a problem with your library card</source>
+        <translation>There seems to be a problem with your library card</translation>
+    </message>
+    <message>
+        <source>This book can't be returned early</source>
+        <translation>This book can't be returned early</translation>
+    </message>
+    <message>
+        <source>This book is not currently available from your library</source>
+        <translation>This book is not currently available from your library</translation>
+    </message>
+</context>

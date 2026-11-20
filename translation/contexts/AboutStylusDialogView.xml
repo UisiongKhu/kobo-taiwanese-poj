@@ -1,0 +1,31 @@
+<context>
+    <name>AboutStylusDialogView</name>
+    <message>
+        <source>%1 is compatible with Kobo Libra Colour, Kobo Sage, Kobo Elipsa, and Kobo Elipsa 2E.</source>
+        <translation>%1 ē ēng tit tī Kobo Libra Colour, Kobo Sage, Kobo Elipsa kap Kobo Elipsa 2E bīn téng iōng.</translation>
+    </message>
+    <message>
+        <source>About %1</source>
+        <translation>Koan hē %1</translation>
+    </message>
+    <message>
+        <source>Compatible eReaders</source>
+        <translation>Chi oān ê eReaders (Chheh tha̍k á)</translation>
+    </message>
+    <message>
+        <source>Mark up eBooks and PDFs with ease. Press the button to activate the highlighter, and wipe away mistakes with the eraser.</source>
+        <translation>Tī eBook kap PDF bīn téng chò kì hō chin kán tan. Chhi̍h ji̍h á lâi chò kì hō, ēng hú á lâi kái têng tâⁿ ê só͘ chāi. </translation>
+    </message>
+    <message>
+        <source>Purchase %1</source>
+        <translation>Bé %1</translation>
+    </message>
+    <message>
+        <source>Recharge %1 through a USB-C power source. Includes 2 spare replacement tips.</source>
+        <translation>Iōng USB-C ê tiān goân lâi kā %1 chhiong tiān. Kah 2 lia̍p pī iōng ê thâu.</translation>
+    </message>
+    <message>
+        <source>Scan the QR code below or visit %1.</source>
+        <translation>Sàu ē bīn ê QR code a̍h sī khòaⁿ %1.</translation>
+    </message>
+</context>

@@ -1,0 +1,52 @@
+<context>
+    <name>N3SettingsView</name>
+    <message>
+        <source>About %1</source>
+        <translation>About %1</translation>
+    </message>
+    <message>
+        <source>Accessibility</source>
+        <translation>Accessibility</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Accounts</source>
+        <translation>Accounts</translation>
+    </message>
+    <message>
+        <source>Bluetooth connection</source>
+        <translation>Bluetooth connection</translation>
+    </message>
+    <message>
+        <source>Date and time</source>
+        <translation>Date and time</translation>
+    </message>
+    <message>
+        <source>Device information</source>
+        <translation>Device information</translation>
+    </message>
+    <message>
+        <source>Language and dictionaries</source>
+        <translation>Language and dictionaries</translation>
+    </message>
+    <message>
+        <source>Manage downloads</source>
+        <translation>Manage downloads</translation>
+    </message>
+    <message>
+        <source>OverDrive</source>
+        <translation>OverDrive</translation>
+    </message>
+    <message>
+        <source>Reading settings</source>
+        <translation>Reading settings</translation>
+    </message>
+    <message>
+        <source>Syncing and updates</source>
+        <translation>Syncing and updates</translation>
+    </message>
+    <message>
+        <source>Wi Fi connection</source>
+        <translation>Wi Fi connection</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>WirelessDialogController</name>
+    <message>
+        <source>Connecting...</source>
+        <translation>Connecting...</translation>
+    </message>
+    <message>
+        <source>Locating known networks</source>
+        <translation>Locating known networks</translation>
+    </message>
+    <message>
+        <source>Scanning for networks...</source>
+        <translation>Scanning for networks...</translation>
+    </message>
+</context>

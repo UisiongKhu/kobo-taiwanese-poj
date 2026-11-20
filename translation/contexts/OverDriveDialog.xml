@@ -1,0 +1,59 @@
+<context>
+    <name>OverDriveDialog</name>
+    <message>
+        <source>&lt;div style="line-height: %1px;"&gt;Tap the &lt;img style="vertical-align: middle" src=":/images/fte/overflow_small.png" /&gt; More Icon on the item details page of any title available from your public library for the option to Borrow or Place a hold with OverDrive.&lt;/div&gt;</source>
+        <translation>&lt;div style="line-height: %1px;"&gt;Tap the &lt;img style="vertical-align: middle" src=":/images/fte/overflow_small.png" /&gt; More Icon on the item details page of any title available from your public library for the option to Borrow or Place a hold with OverDrive.&lt;/div&gt;</translation>
+    </message>
+    <message>
+        <source>Borrow any Kobo eBook that's also available from your public library, or buy a copy of your own to read at your leisure.</source>
+        <translation>Borrow any Kobo eBook that's also available from your public library, or buy a copy of your own to read at your leisure.</translation>
+    </message>
+    <message>
+        <source>Browse lists of popular titles chosen by your public library. You'll find them in the Top Picks section.</source>
+        <translation>Browse lists of popular titles chosen by your public library. You'll find them in the Top Picks section.</translation>
+    </message>
+    <message>
+        <source>Browse now</source>
+        <translation>Browse now</translation>
+    </message>
+    <message>
+        <source>Discover your public library's top picks.</source>
+        <translation>Discover your public library's top picks.</translation>
+    </message>
+    <message>
+        <source>Don't worry, we've saved your reading progress and any notes or bookmarks you've made. You can continue reading where you left off by requesting to borrow it again, or buying your own copy.</source>
+        <translation>Don't worry, we've saved your reading progress and any notes or bookmarks you've made. You can continue reading where you left off by requesting to borrow it again, or buying your own copy.</translation>
+    </message>
+    <message>
+        <source>Don’t worry, we’ve saved your reading progress and any notes or bookmarks you’ve made. You can continue reading where you left off if you borrow it again or buy your own copy.</source>
+        <translation>Don’t worry, we’ve saved your reading progress and any notes or bookmarks you’ve made. You can continue reading where you left off if you borrow it again or buy your own copy.</translation>
+    </message>
+    <message>
+        <source>Expired items are returned to your library automatically. We'll save your progress so you can continue reading where you left off by requesting to borrow it again, or buying your own copy.</source>
+        <translation>Expired items are returned to your library automatically. We'll save your progress so you can continue reading where you left off by requesting to borrow it again, or buying your own copy.</translation>
+    </message>
+    <message>
+        <source>Expired items are returned to your library automatically. We’ll save your progress so you can continue reading where you left off if you borrow it again or buy your own copy.</source>
+        <translation>Expired items are returned to your library automatically. We’ll save your progress so you can continue reading where you left off if you borrow it again or buy your own copy.</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>How do I borrow this book?</source>
+        <translation>How do I borrow this book?</translation>
+    </message>
+    <message>
+        <source>One catalogue. Two great ways to read.</source>
+        <translation>One catalogue. Two great ways to read.</translation>
+    </message>
+    <message>
+        <source>One of your OverDrive books has expired</source>
+        <translation>One of your OverDrive books has expired</translation>
+    </message>
+    <message>
+        <source>One of your OverDrive books is expiring soon</source>
+        <translation>One of your OverDrive books is expiring soon</translation>
+    </message>
+</context>

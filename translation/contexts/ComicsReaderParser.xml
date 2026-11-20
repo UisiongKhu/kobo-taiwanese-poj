@@ -1,0 +1,11 @@
+<context>
+    <name>ComicsReaderParser</name>
+    <message>
+        <source>Page %1</source>
+        <translation>Page %1</translation>
+    </message>
+    <message>
+        <source>Unknown Author</source>
+        <translation>Unknown Author</translation>
+    </message>
+</context>

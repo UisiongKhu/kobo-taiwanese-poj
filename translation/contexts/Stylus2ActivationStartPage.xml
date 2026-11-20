@@ -1,0 +1,11 @@
+<context>
+    <name>Stylus2ActivationStartPage</name>
+    <message>
+        <source>1. To wake up your %1 Stylus 2 for the first time, connect it to a USB power outlet for at least 5 seconds.&lt;br&gt;&lt;br&gt;2. Test by scribbling anywhere on this screen.</source>
+        <translation>1. To wake up your %1 Stylus 2 for the first time, connect it to a USB power outlet for at least 5 seconds.&lt;br&gt;&lt;br&gt;2. Test by scribbling anywhere on this screen.</translation>
+    </message>
+    <message>
+        <source>Activate your %1 Stylus</source>
+        <translation>Activate your %1 Stylus</translation>
+    </message>
+</context>

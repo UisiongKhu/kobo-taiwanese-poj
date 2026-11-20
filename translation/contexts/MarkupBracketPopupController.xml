@@ -1,0 +1,11 @@
+<context>
+    <name>MarkupBracketPopupController</name>
+    <message>
+        <source>If you change the font size or margins in your eBook, we’ll keep everything you’ve written intact. Just tap the markup icon to see it.</source>
+        <translation>If you change the font size or margins in your eBook, we’ll keep everything you’ve written intact. Just tap the markup icon to see it.</translation>
+    </message>
+    <message>
+        <source>Tap here to see your original markup</source>
+        <translation>Tap here to see your original markup</translation>
+    </message>
+</context>

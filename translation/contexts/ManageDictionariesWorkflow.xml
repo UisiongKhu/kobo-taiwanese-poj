@@ -1,0 +1,23 @@
+<context>
+    <name>ManageDictionariesWorkflow</name>
+    <message>
+        <source>Cancel Update?</source>
+        <translation>Cancel Update?</translation>
+    </message>
+    <message>
+        <source>If you cancel now, we'll update your dictionaries the next time you sync.</source>
+        <translation>If you cancel now, we'll update your dictionaries the next time you sync.</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Updating...</source>
+        <translation>Updating...</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+</context>

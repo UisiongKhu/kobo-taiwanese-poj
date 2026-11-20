@@ -1,0 +1,11 @@
+<context>
+    <name>PocketFinishedMenuController</name>
+    <message>
+        <source>Archived</source>
+        <translation>Archived</translation>
+    </message>
+    <message>
+        <source>Re-added to list</source>
+        <translation>Re-added to list</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>ExportHighlightsView</name>
+    <message>
+        <source>Export Highlights</source>
+        <translation>Export Highlights</translation>
+    </message>
+    <message>
+        <source>Please specify the file that you would like to save your highlights to.</source>
+        <translation>Please specify the file that you would like to save your highlights to.</translation>
+    </message>
+</context>

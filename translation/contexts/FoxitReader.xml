@@ -1,0 +1,27 @@
+<context>
+    <name>FoxitReader</name>
+    <message>
+        <source>This book is protected by Adobe Digital Rights Management (DRM). Because you previously deauthorized your eReader, you need to re-import the book using Adobe Digital Editions (ADE). Please visit %1 for more information.</source>
+        <translation>This book is protected by Adobe Digital Rights Management (DRM). Because you previously deauthorized your eReader, you need to re-import the book using Adobe Digital Editions (ADE). Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>This book is protected by Adobe Digital Rights Management (DRM). To continue reading, you need to renew your access to the book and re-import it using Adobe Digital Editions (ADE). Please visit %1 for more information.</source>
+        <translation>This book is protected by Adobe Digital Rights Management (DRM). To continue reading, you need to renew your access to the book and re-import it using Adobe Digital Editions (ADE). Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>This book is protected by Adobe Digital Rights Management (DRM). You need to re-authorize your eReader with your Adobe ID and re-import the book using Adobe Digital Editions (ADE). Please visit %1 for more information.</source>
+        <translation>This book is protected by Adobe Digital Rights Management (DRM). You need to re-authorize your eReader with your Adobe ID and re-import the book using Adobe Digital Editions (ADE). Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>This book is protected by Adobe Digital Rights Management (DRM). You need to re-authorize your eReader with your Adobe ID using Adobe Digital Editions (ADE). Please visit %1 for more information.</source>
+        <translation>This book is protected by Adobe Digital Rights Management (DRM). You need to re-authorize your eReader with your Adobe ID using Adobe Digital Editions (ADE). Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>Your access to this book has expired</source>
+        <translation>Your access to this book has expired</translation>
+    </message>
+    <message>
+        <source>Your eReader is not authorized to open this book</source>
+        <translation>Your eReader is not authorized to open this book</translation>
+    </message>
+</context>

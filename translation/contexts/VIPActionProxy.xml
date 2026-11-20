@@ -1,0 +1,23 @@
+<context>
+    <name>VIPActionProxy</name>
+    <message>
+        <source>Now </source>
+        <translation>Now </translation>
+    </message>
+    <message>
+        <source>Save %1 with VIP</source>
+        <translation>Save %1 with VIP</translation>
+    </message>
+    <message>
+        <source>Upgrade to VIP</source>
+        <translation>Upgrade to VIP</translation>
+    </message>
+    <message>
+        <source>VIP PRICE: %0</source>
+        <translation>VIP PRICE: %0</translation>
+    </message>
+    <message>
+        <source>WAS &lt;a style='text-decoration:line-through;'&gt;%0&lt;/a&gt; ∙ YOU SAVE: %1</source>
+        <translation>WAS &lt;a style='text-decoration:line-through;'&gt;%0&lt;/a&gt; ∙ YOU SAVE: %1</translation>
+    </message>
+</context>

@@ -1,0 +1,31 @@
+<context>
+    <name>HoldActionProxyWorker</name>
+    <message>
+        <source>Please contact %1 directly for more details.</source>
+        <translation>Please contact %1 directly for more details.</translation>
+    </message>
+    <message>
+        <source>Sorry, you can't place any more holds right now</source>
+        <translation>Sorry, you can't place any more holds right now</translation>
+    </message>
+    <message>
+        <source>There seems to be a problem with your library card</source>
+        <translation>There seems to be a problem with your library card</translation>
+    </message>
+    <message>
+        <source>This book is not currently available from your library</source>
+        <translation>This book is not currently available from your library</translation>
+    </message>
+    <message>
+        <source>You're on the wait list and you'll receive an email when it becomes available</source>
+        <translation>You're on the wait list and you'll receive an email when it becomes available</translation>
+    </message>
+    <message>
+        <source>You've already placed a hold on this book</source>
+        <translation>You've already placed a hold on this book</translation>
+    </message>
+    <message>
+        <source>You've reached the maximum number of items that you can place on hold at a time. Please contact %1 directly for more details.</source>
+        <translation>You've reached the maximum number of items that you can place on hold at a time. Please contact %1 directly for more details.</translation>
+    </message>
+</context>

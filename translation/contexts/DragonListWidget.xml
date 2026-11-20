@@ -1,0 +1,59 @@
+<context>
+    <name>DragonListWidget</name>
+    <message>
+        <source>%0h %1m left</source>
+        <translation>%0h %1m left</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n hour(s) to go</source>
+        <translation>
+            <numerusform>%n hour(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n MIN READ</source>
+        <translation>
+            <numerusform>%n MIN READ</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n min(s) to go</source>
+        <translation>
+            <numerusform>%n min(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%nm left</source>
+        <translation>
+            <numerusform>%nm left</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Download</translation>
+    </message>
+    <message>
+        <source>Downloading</source>
+        <translation>Downloading</translation>
+    </message>
+    <message>
+        <source>Pending</source>
+        <translation>Pending</translation>
+    </message>
+    <message>
+        <source>Sync to Dropbox</source>
+        <translation>Sync to Dropbox</translation>
+    </message>
+    <message>
+        <source>Sync to Google Drive</source>
+        <translation>Sync to Google Drive</translation>
+    </message>
+    <message>
+        <source>Syncing to Dropbox</source>
+        <translation>Syncing to Dropbox</translation>
+    </message>
+    <message>
+        <source>Syncing to Google Drive</source>
+        <translation>Syncing to Google Drive</translation>
+    </message>
+</context>

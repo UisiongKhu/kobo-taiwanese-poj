@@ -1,0 +1,38 @@
+<context>
+    <name>InstapaperFinishedMenuView</name>
+    <message>
+        <source>Archive</source>
+        <translation>Archive</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>End of article</source>
+        <translation>End of article</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Like</source>
+        <translation>Like</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Re-add to list</source>
+        <translation>Re-add to list</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Return to Articles</source>
+        <translation>Return to Articles</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Unlike</source>
+        <translation>Unlike</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

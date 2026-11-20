@@ -1,0 +1,11 @@
+<context>
+    <name>ExportHighlightsController</name>
+    <message>
+        <source>Export</source>
+        <translation>Export</translation>
+    </message>
+    <message>
+        <source>Exported Annotations</source>
+        <translation>Exported Annotations</translation>
+    </message>
+</context>

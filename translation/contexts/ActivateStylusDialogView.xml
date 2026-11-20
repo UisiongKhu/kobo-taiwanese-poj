@@ -1,0 +1,11 @@
+<context>
+    <name>ActivateStylusDialogView</name>
+    <message>
+        <source>Already have %1?</source>
+        <translation>Already have %1?</translation>
+    </message>
+    <message>
+        <source>Connect it to a USB power outlet for at least 5 seconds. Then, touch your eReader's screen with the stylus tip. You'll then have full access to My Notebooks.</source>
+        <translation>Connect it to a USB power outlet for at least 5 seconds. Then, touch your eReader's screen with the stylus tip. You'll then have full access to My Notebooks.</translation>
+    </message>
+</context>

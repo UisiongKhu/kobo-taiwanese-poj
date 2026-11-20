@@ -1,0 +1,16 @@
+<context>
+    <name>LibraryEmptyStateWidget</name>
+    <message>
+        <source>Already have a Pocket account?</source>
+        <translation>Already have a Pocket account?</translation>
+    </message>
+    <message>
+        <source>Already have an Instapaper account?</source>
+        <translation>Already have an Instapaper account?</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+</context>

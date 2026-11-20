@@ -1,0 +1,19 @@
+<context>
+    <name>AnnotationInputController</name>
+    <message>
+        <source>Bookmark: %1% into chapter</source>
+        <translation>Bookmark: %1% into chapter</translation>
+    </message>
+    <message>
+        <source>Edit Note</source>
+        <translation>Edit Note</translation>
+    </message>
+    <message>
+        <source>Note saved successfully</source>
+        <translation>Note saved successfully</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+</context>

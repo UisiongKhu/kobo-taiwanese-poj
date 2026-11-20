@@ -1,0 +1,31 @@
+<context>
+    <name>BorrowActionProxyWorker</name>
+    <message>
+        <source>Please contact %1 directly for more details.</source>
+        <translation>Please contact %1 directly for more details.</translation>
+    </message>
+    <message>
+        <source>Sorry, you can't borrow any more books right now</source>
+        <translation>Sorry, you can't borrow any more books right now</translation>
+    </message>
+    <message>
+        <source>There seems to be a problem with your library card</source>
+        <translation>There seems to be a problem with your library card</translation>
+    </message>
+    <message>
+        <source>This book is not currently available from your library</source>
+        <translation>This book is not currently available from your library</translation>
+    </message>
+    <message>
+        <source>You currently have this book checked out from %1.</source>
+        <translation>You currently have this book checked out from %1.</translation>
+    </message>
+    <message>
+        <source>You've already checked this book out</source>
+        <translation>You've already checked this book out</translation>
+    </message>
+    <message>
+        <source>You've reached the maximum number of items that you can borrow at a time. Please contact %1 directly for more details.</source>
+        <translation>You've reached the maximum number of items that you can borrow at a time. Please contact %1 directly for more details.</translation>
+    </message>
+</context>

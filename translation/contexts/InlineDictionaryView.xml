@@ -1,0 +1,31 @@
+<context>
+    <name>InlineDictionaryView</name>
+    <message>
+        <source>Add to My Words</source>
+        <translation>Add to My Words</translation>
+    </message>
+    <message>
+        <source>Added to My Words</source>
+        <translation>Added to My Words</translation>
+    </message>
+    <message>
+        <source>aeiou</source>
+        <translation>aeiou</translation>
+    </message>
+    <message>
+        <source>Manage dictionaries</source>
+        <translation>Manage dictionaries</translation>
+    </message>
+    <message>
+        <source>No definition found.&lt;br/&gt;Try another dictionary.</source>
+        <translation>No definition found.&lt;br/&gt;Try another dictionary.</translation>
+    </message>
+    <message>
+        <source>You don't have a %1 dictionary installed.</source>
+        <translation>You don't have a %1 dictionary installed.</translation>
+    </message>
+    <message>
+        <source>You don't have an %1 dictionary installed.</source>
+        <translation>You don't have an %1 dictionary installed.</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>ReadABookAutoSyncPage</name>
+    <message>
+        <source>Auto syncing</source>
+        <translation>Auto syncing</translation>
+    </message>
+    <message>
+        <source>You can continue reading on any %1 app or device. We'll automatically sync your progress over your Wi Fi network.</source>
+        <translation>You can continue reading on any %1 app or device. We'll automatically sync your progress over your Wi Fi network.</translation>
+    </message>
+</context>

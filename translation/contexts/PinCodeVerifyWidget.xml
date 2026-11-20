@@ -1,0 +1,11 @@
+<context>
+    <name>PinCodeVerifyWidget</name>
+    <message>
+        <source>Please enter your current &lt;br/&gt; 4-digit PIN.</source>
+        <translation>Please enter your current &lt;br/&gt; 4-digit PIN.</translation>
+    </message>
+    <message>
+        <source>Sorry, incorrect PIN.&lt;br/&gt;Please try again.</source>
+        <translation>Sorry, incorrect PIN.&lt;br/&gt;Please try again.</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>Stylus2ActivationFinishPage</name>
+    <message>
+        <source>Activate your %1</source>
+        <translation>Activate your %1</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Done</translation>
+    </message>
+    <message>
+        <source>Your stylus has been successfully activated.</source>
+        <translation>Your stylus has been successfully activated.</translation>
+    </message>
+</context>

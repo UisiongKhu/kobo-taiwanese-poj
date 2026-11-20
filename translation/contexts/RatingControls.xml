@@ -1,0 +1,19 @@
+<context>
+    <name>RatingControls</name>
+    <message>
+        <source>Already read it</source>
+        <translation>Already read it</translation>
+    </message>
+    <message>
+        <source>Not interested</source>
+        <translation>Not interested</translation>
+    </message>
+    <message>
+        <source>Rate it:</source>
+        <translation>Rate it:</translation>
+    </message>
+    <message>
+        <source>Thanks for letting us know more about your reading preferences!</source>
+        <translation>Thanks for letting us know more about your reading preferences!</translation>
+    </message>
+</context>

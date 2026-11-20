@@ -1,0 +1,31 @@
+<context>
+    <name>HoldActionProxy</name>
+    <message>
+        <source>&lt;i&gt;%0&lt;/i&gt; is currently unavailable to borrow from your library. Place a hold to join the waitlist.</source>
+        <translation>&lt;i&gt;%0&lt;/i&gt; is currently unavailable to borrow from your library. Place a hold to join the waitlist.</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Place a hold</source>
+        <translation>Place a hold</translation>
+    </message>
+    <message>
+        <source>Place a hold with OverDrive</source>
+        <translation>Place a hold with OverDrive</translation>
+    </message>
+    <message>
+        <source>Place a hold?</source>
+        <translation>Place a hold?</translation>
+    </message>
+    <message>
+        <source>Request again</source>
+        <translation>Request again</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+</context>

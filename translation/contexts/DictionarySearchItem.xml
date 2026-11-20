@@ -1,0 +1,19 @@
+<context>
+    <name>DictionarySearchItem</name>
+    <message>
+        <source>Manage dictionaries</source>
+        <translation>Manage dictionaries</translation>
+    </message>
+    <message>
+        <source>No definition found.</source>
+        <translation>No definition found.</translation>
+    </message>
+    <message>
+        <source>Try another language or tap the search button to refine your term.</source>
+        <translation>Try another language or tap the search button to refine your term.</translation>
+    </message>
+    <message>
+        <source>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</source>
+        <translation>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</translation>
+    </message>
+</context>

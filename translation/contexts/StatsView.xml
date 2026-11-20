@@ -1,0 +1,67 @@
+<context>
+    <name>StatsView</name>
+    <message numerus="yes">
+        <source>%n hour(s) to go</source>
+        <translation>
+            <numerusform>%n hour(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n min(s) to go</source>
+        <translation>
+            <numerusform>%n min(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n second(s) to go</source>
+        <translation>
+            <numerusform>%n second(s) to go</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>ALL ITEMS</source>
+        <translation>ALL ITEMS</translation>
+    </message>
+    <message>
+        <source>Avg. minutes per session</source>
+        <translation>Avg. minutes per session</translation>
+    </message>
+    <message>
+        <source>Avg. pages per minute</source>
+        <translation>Avg. pages per minute</translation>
+    </message>
+    <message>
+        <source>Book progress: %1%</source>
+        <translation>Book progress: %1%</translation>
+    </message>
+    <message>
+        <source>Book(s) finished</source>
+        <translation>Book(s) finished</translation>
+    </message>
+    <message>
+        <source>Current chapter: %1%</source>
+        <translation>Current chapter: %1%</translation>
+    </message>
+    <message>
+        <source>Extras</source>
+        <translation>Extras</translation>
+    </message>
+    <message>
+        <source>Hours of reading</source>
+        <translation>Hours of reading</translation>
+    </message>
+    <message>
+        <source>of your books are finished</source>
+        <translation>of your books are finished</translation>
+    </message>
+    <message>
+        <source>Start reading a book
+to track progress!</source>
+        <translation>Start reading a book
+to track progress!</translation>
+    </message>
+    <message>
+        <source>Total hours of reading</source>
+        <translation>Total hours of reading</translation>
+    </message>
+</context>

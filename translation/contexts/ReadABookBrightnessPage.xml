@@ -1,0 +1,15 @@
+<context>
+    <name>ReadABookBrightnessPage</name>
+    <message>
+        <source>Adjust brightness by swiping up or down along the left edge of the screen.</source>
+        <translation>Adjust brightness by swiping up or down along the left edge of the screen.</translation>
+    </message>
+    <message>
+        <source>Read at night</source>
+        <translation>Read at night</translation>
+    </message>
+    <message>
+        <source>To turn the light on or off, press the button next to the power slider. Adjust brightness by swiping up or down along the left edge of the screen.</source>
+        <translation>To turn the light on or off, press the button next to the power slider. Adjust brightness by swiping up or down along the left edge of the screen.</translation>
+    </message>
+</context>

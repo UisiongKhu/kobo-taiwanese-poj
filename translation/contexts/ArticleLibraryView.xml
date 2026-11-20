@@ -1,0 +1,63 @@
+<context>
+    <name>ArticleLibraryView</name>
+    <message>
+        <source>Add articles to your Instapaper account and sync your eReader to start reading.</source>
+        <translation>Add articles to your Instapaper account and sync your eReader to start reading.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Add articles to your Pocket and sync your eReader to start reading.</source>
+        <translation>Add articles to your Pocket and sync your eReader to start reading.</translation>
+    </message>
+    <message>
+        <source>Articles from Instapaper</source>
+        <translation>Articles from Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Articles from Pocket</source>
+        <translation>Articles from Pocket</translation>
+    </message>
+    <message>
+        <source>Filter: %0</source>
+        <translation>Filter: %0</translation>
+    </message>
+    <message>
+        <source>How to add articles</source>
+        <translation>How to add articles</translation>
+    </message>
+    <message>
+        <source>My Articles</source>
+        <translation>My Articles</translation>
+    </message>
+    <message>
+        <source>Please wait while we sync your articles...</source>
+        <translation>Please wait while we sync your articles...</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message>
+        <source>You have no articles in your archive</source>
+        <translation>You have no articles in your archive</translation>
+    </message>
+    <message>
+        <source>You haven’t favourited any articles</source>
+        <translation>You haven’t favourited any articles</translation>
+    </message>
+    <message>
+        <source>You haven’t liked any articles</source>
+        <translation>You haven’t liked any articles</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Your Instapaper account is empty</source>
+        <translation>Your Instapaper account is empty</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Your Pocket is empty</source>
+        <translation>Your Pocket is empty</translation>
+    </message>
+</context>

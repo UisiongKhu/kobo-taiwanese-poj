@@ -1,0 +1,171 @@
+<context>
+    <name>SmartLinkWidget</name>
+    <message numerus="yes">
+        <source>%n book(s)</source>
+        <translation>
+            <numerusform>%n book(s)</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n hour(s)</source>
+        <translation>
+            <numerusform>%n hour(s)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>AUDIOBOOKS</source>
+        <translation>AUDIOBOOKS</translation>
+    </message>
+    <message>
+        <source>Borrow eBooks from your public library</source>
+        <translation>Borrow eBooks from your public library</translation>
+    </message>
+    <message>
+        <source>Browse fiction, romance, biography and more</source>
+        <translation>Browse fiction, romance, biography and more</translation>
+    </message>
+    <message>
+        <source>Browse Kobo Plus books</source>
+        <translation>Browse Kobo Plus books</translation>
+    </message>
+    <message numerus="yes">
+        <source>Catch up on the %n article(s) you added recently</source>
+        <translation>
+            <numerusform>Catch up on the %n article(s) you added recently</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>CATEGORIES</source>
+        <translation>CATEGORIES</translation>
+    </message>
+    <message>
+        <source>Create a Wishlist of books you're interested in</source>
+        <translation>Create a Wishlist of books you're interested in</translation>
+    </message>
+    <message>
+        <source>Customize the way you read a book</source>
+        <translation>Customize the way you read a book</translation>
+    </message>
+    <message>
+        <source>Discover books related to the ones you're reading</source>
+        <translation>Discover books related to the ones you're reading</translation>
+    </message>
+    <message>
+        <source>Find out what's new in this software update</source>
+        <translation>Find out what's new in this software update</translation>
+    </message>
+    <message>
+        <source>Get quick tips about reading on your eReader</source>
+        <translation>Get quick tips about reading on your eReader</translation>
+    </message>
+    <message>
+        <source>Get recommendations by telling us what you like</source>
+        <translation>Get recommendations by telling us what you like</translation>
+    </message>
+    <message>
+        <source>Get started with Audiobooks on your eReader</source>
+        <translation>Get started with Audiobooks on your eReader</translation>
+    </message>
+    <message>
+        <source>Get started with audiobooks on your eReader</source>
+        <translation>Get started with audiobooks on your eReader</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Get to know your %0</source>
+        <translation>Get to know your %0</translation>
+    </message>
+    <message>
+        <source>GETTING STARTED</source>
+        <translation>GETTING STARTED</translation>
+    </message>
+    <message>
+        <source>INSTAPAPER</source>
+        <translation>INSTAPAPER</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>KOBO PLUS</source>
+        <translation>KOBO PLUS</translation>
+    </message>
+    <message>
+        <source>KOBO SUPER POINTS</source>
+        <translation>KOBO SUPER POINTS</translation>
+    </message>
+    <message>
+        <source>Learn about the Natural Light feature</source>
+        <translation>Learn about the Natural Light feature</translation>
+    </message>
+    <message>
+        <source>Learn how to borrow eBooks from your public library</source>
+        <translation>Learn how to borrow eBooks from your public library</translation>
+    </message>
+    <message>
+        <source>OVERDRIVE</source>
+        <translation>OVERDRIVE</translation>
+    </message>
+    <message>
+        <source>POCKET</source>
+        <translation>POCKET</translation>
+    </message>
+    <message>
+        <source>Read articles from the web on your eReader</source>
+        <translation>Read articles from the web on your eReader</translation>
+    </message>
+    <message>
+        <source>Read as much as you want with a Kobo Plus subscription</source>
+        <translation>Read as much as you want with a Kobo Plus subscription</translation>
+    </message>
+    <message>
+        <source>Read the user guide for your %0</source>
+        <translation>Read the user guide for your %0</translation>
+    </message>
+    <message>
+        <source>READING A BOOK</source>
+        <translation>READING A BOOK</translation>
+    </message>
+    <message>
+        <source>READING SETTINGS</source>
+        <translation>READING SETTINGS</translation>
+    </message>
+    <message>
+        <source>READING STATS</source>
+        <translation>READING STATS</translation>
+    </message>
+    <message>
+        <source>RECOMMENDED</source>
+        <translation>RECOMMENDED</translation>
+    </message>
+    <message>
+        <source>RELATED READS</source>
+        <translation>RELATED READS</translation>
+    </message>
+    <message>
+        <source>RELEASE NOTES</source>
+        <translation>RELEASE NOTES</translation>
+    </message>
+    <message>
+        <source>Upgrade to a Kobo Plus Read &amp; Listen subscription</source>
+        <translation>Upgrade to a Kobo Plus Read &amp; Listen subscription</translation>
+    </message>
+    <message>
+        <source>USER GUIDE</source>
+        <translation>USER GUIDE</translation>
+    </message>
+    <message>
+        <source>View your public library holds</source>
+        <translation>View your public library holds</translation>
+    </message>
+    <message>
+        <source>WISHLIST</source>
+        <translation>WISHLIST</translation>
+    </message>
+    <message>
+        <source>You have %0 Super Points to redeem</source>
+        <translation>You have %0 Super Points to redeem</translation>
+    </message>
+    <message>
+        <source>You've finished %0 and read for %1</source>
+        <translation>You've finished %0 and read for %1</translation>
+    </message>
+</context>

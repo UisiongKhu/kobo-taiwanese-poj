@@ -1,0 +1,31 @@
+<context>
+    <name>BasicNoteMenuInfoPage</name>
+    <message>
+        <source>Adjust thickness and shading, and try different pen types, from ballpoint to calligraphy.</source>
+        <translation>Adjust thickness and shading, and try different pen types, from ballpoint to calligraphy.</translation>
+    </message>
+    <message>
+        <source>Change the page background, export your notebook and more.</source>
+        <translation>Change the page background, export your notebook and more.</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Done</translation>
+    </message>
+    <message>
+        <source>Hide the menu.</source>
+        <translation>Hide the menu.</translation>
+    </message>
+    <message>
+        <source>Notebook menu</source>
+        <translation>Notebook menu</translation>
+    </message>
+    <message>
+        <source>Switch between object eraser to erase entire strokes, or the brush eraser for more precision.</source>
+        <translation>Switch between object eraser to erase entire strokes, or the brush eraser for more precision.</translation>
+    </message>
+    <message>
+        <source>Undo or redo actions.</source>
+        <translation>Undo or redo actions.</translation>
+    </message>
+</context>

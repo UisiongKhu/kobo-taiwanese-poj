@@ -1,0 +1,11 @@
+<context>
+    <name>PinCodeInputWidget</name>
+    <message>
+        <source>Thank you. Please re-enter&lt;br/&gt;your PIN to confirm.</source>
+        <translation>Thank you. Please re-enter&lt;br/&gt;your PIN to confirm.</translation>
+    </message>
+    <message>
+        <source>Your PINs don't match.&lt;br/&gt;Please try again.</source>
+        <translation>Your PINs don't match.&lt;br/&gt;Please try again.</translation>
+    </message>
+</context>

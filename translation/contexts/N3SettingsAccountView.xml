@@ -1,0 +1,166 @@
+<context>
+    <name>N3SettingsAccountView</name>
+    <message>
+        <source>%1 eReader</source>
+        <translation>%1 eReader</translation>
+    </message>
+    <message>
+        <source>%1 pts</source>
+        <translation>%1 pts</translation>
+    </message>
+    <message>
+        <source>Add eBooks and documents to your eReader with a free Dropbox account.</source>
+        <translation>Add eBooks and documents to your eReader with a free Dropbox account.</translation>
+    </message>
+    <message>
+        <source>Add eBooks and documents to your eReader with a free Google Drive account.</source>
+        <translation>Add eBooks and documents to your eReader with a free Google Drive account.</translation>
+    </message>
+    <message>
+        <source>ADOBE</source>
+        <translation>ADOBE</translation>
+    </message>
+    <message>
+        <source>Block store and web access</source>
+        <translation>Block store and web access</translation>
+    </message>
+    <message>
+        <source>Deauthorize</source>
+        <translation>Deauthorize</translation>
+    </message>
+    <message>
+        <source>DROPBOX</source>
+        <translation>DROPBOX</translation>
+    </message>
+    <message>
+        <source>eBooks and documents in your Rakuten Kobo folder on Dropbox will be synced to this eReader and will appear in My Dropbox.</source>
+        <translation>eBooks and documents in your Rakuten Kobo folder on Dropbox will be synced to this eReader and will appear in My Dropbox.</translation>
+    </message>
+    <message>
+        <source>eBooks and documents in your Rakuten Kobo folder on Google Drive will be synced to this eReader and will appear in My Google Drive.</source>
+        <translation>eBooks and documents in your Rakuten Kobo folder on Google Drive will be synced to this eReader and will appear in My Google Drive.</translation>
+    </message>
+    <message>
+        <source>FACEBOOK</source>
+        <translation>FACEBOOK</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>Get Started</translation>
+    </message>
+    <message>
+        <source>Google Drive</source>
+        <translation>Google Drive</translation>
+    </message>
+    <message>
+        <source>INSTAPAPER</source>
+        <translation>INSTAPAPER</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Not authorized with Adobe Digital Editions</source>
+        <translation>Not authorized with Adobe Digital Editions</translation>
+    </message>
+    <message>
+        <source>Not signed in to Facebook</source>
+        <translation>Not signed in to Facebook</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>PARENTAL CONTROLS</source>
+        <translation>PARENTAL CONTROLS</translation>
+    </message>
+    <message>
+        <source>POCKET</source>
+        <translation>POCKET</translation>
+    </message>
+    <message>
+        <source>Redeem</source>
+        <translation>Redeem</translation>
+    </message>
+    <message>
+        <source>Redeem a Digital Card</source>
+        <translation>Redeem a Digital Card</translation>
+    </message>
+    <message>
+        <source>Save and read articles from the web with a free Instapaper account.</source>
+        <translation>Save and read articles from the web with a free Instapaper account.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Save and read articles from the web with a free Pocket account.</source>
+        <translation>Save and read articles from the web with a free Pocket account.</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Sign In</source>
+        <translation>Sign In</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Sign in</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Sign out</translation>
+    </message>
+    <message>
+        <source>Signed in to Dropbox</source>
+        <translation>Signed in to Dropbox</translation>
+    </message>
+    <message>
+        <source>Signed in to Google Drive</source>
+        <translation>Signed in to Google Drive</translation>
+    </message>
+    <message>
+        <source>Sync eBooks and documents to your eReader with a free Dropbox account.</source>
+        <translation>Sync eBooks and documents to your eReader with a free Dropbox account.</translation>
+    </message>
+    <message>
+        <source>Sync eBooks and documents to your eReader with a free Google Drive account.</source>
+        <translation>Sync eBooks and documents to your eReader with a free Google Drive account.</translation>
+    </message>
+    <message>
+        <source>To view or change your account settings or payment info, please sign in to www.kobo.com and select My Account.</source>
+        <translation>To view or change your account settings or payment info, please sign in to www.kobo.com and select My Account.</translation>
+    </message>
+    <message>
+        <source>USER</source>
+        <translation>USER</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>View details</translation>
+    </message>
+    <message>
+        <source>You can set a 4-digit PIN that must be entered to access the store and web browser on your eReader.</source>
+        <translation>You can set a 4-digit PIN that must be entered to access the store and web browser on your eReader.</translation>
+    </message>
+    <message>
+        <source>You're not signed in to Dropbox</source>
+        <translation>You're not signed in to Dropbox</translation>
+    </message>
+    <message>
+        <source>You're not signed in to Google Drive</source>
+        <translation>You're not signed in to Google Drive</translation>
+    </message>
+    <message>
+        <source>You're not signed in to Instapaper</source>
+        <translation>You're not signed in to Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>You're not signed in to Pocket</source>
+        <translation>You're not signed in to Pocket</translation>
+    </message>
+</context>

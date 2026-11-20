@@ -1,0 +1,19 @@
+<context>
+    <name>SearchDialogView</name>
+    <message>
+        <source>%1 OFF YOUR FIRST BOOK</source>
+        <translation>%1 OFF YOUR FIRST BOOK</translation>
+    </message>
+    <message>
+        <source>RECENT SEARCHES</source>
+        <translation>RECENT SEARCHES</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>SUGGESTIONS</source>
+        <translation>SUGGESTIONS</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>FacebookShareReviewController</name>
+    <message>
+        <source>I just wrote a book review on my %1.</source>
+        <translation>I just wrote a book review on my %1.</translation>
+    </message>
+    <message>
+        <source>Reading this on my %1.</source>
+        <translation>Reading this on my %1.</translation>
+    </message>
+</context>

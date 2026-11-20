@@ -1,0 +1,87 @@
+<context>
+    <name>RGBFrontLightAboutView</name>
+    <message>
+        <source>%1 can automatically adjust the colour of the light to create a more natural nighttime reading experience.</source>
+        <translation>%1 can automatically adjust the colour of the light to create a more natural nighttime reading experience.</translation>
+    </message>
+    <message>
+        <source>Candlelight</source>
+        <translation>Candlelight</translation>
+    </message>
+    <message>
+        <source>Exposure to blue light during the day is actually a good thing! It helps to keep you awake, alert, and focused. With the auto setting on, we’ll make sure you get lots of blue light while the sun is up.</source>
+        <translation>Exposure to blue light during the day is actually a good thing! It helps to keep you awake, alert, and focused. With the auto setting on, we’ll make sure you get lots of blue light while the sun is up.</translation>
+    </message>
+    <message>
+        <source>How does auto brightness work?</source>
+        <translation>How does auto brightness work?</translation>
+    </message>
+    <message>
+        <source>If you enjoy reading in bed, setting your bedtime tells your %1 what time you’ll need orange candlelight the most, so you can fall asleep more easily.</source>
+        <translation>If you enjoy reading in bed, setting your bedtime tells your %1 what time you’ll need orange candlelight the most, so you can fall asleep more easily.</translation>
+    </message>
+    <message>
+        <source>Kobo Aura ONE senses how much light is available, and can automatically adjust the brightness level for you. It can also change the colour of the light to create a more natural night-time reading experience.</source>
+        <translation>Kobo Aura ONE senses how much light is available, and can automatically adjust the brightness level for you. It can also change the colour of the light to create a more natural night-time reading experience.</translation>
+    </message>
+    <message>
+        <source>Read with the perfect light colour – any time of day or night.</source>
+        <translation>Read with the perfect light colour – any time of day or night.</translation>
+    </message>
+    <message>
+        <source>Reducing your exposure to blue light at night can help you relax and sleep better, but during the day, blue light is actually a good thing! It helps to keep you awake, alert, and focused. With the Auto switch turned on, we’ll make sure you get the perfect amount of blue light no matter the time of day.</source>
+        <translation>Reducing your exposure to blue light at night can help you relax and sleep better, but during the day, blue light is actually a good thing! It helps to keep you awake, alert, and focused. With the Auto switch turned on, we’ll make sure you get the perfect amount of blue light no matter the time of day.</translation>
+    </message>
+    <message>
+        <source>Sunlight</source>
+        <translation>Sunlight</translation>
+    </message>
+    <message>
+        <source>The auto brightness setting uses an ambient light sensor to determine how bright your screen should be. You can customize the automatic setting by adjusting the brightness with the auto setting on. We’ll then maintain your preferred level as your surrounding light changes.</source>
+        <translation>The auto brightness setting uses an ambient light sensor to determine how bright your screen should be. You can customize the automatic setting by adjusting the brightness with the auto setting on. We’ll then maintain your preferred level as your surrounding light changes.</translation>
+    </message>
+    <message>
+        <source>The best way to understand the difference is to start reading and see it how it feels.</source>
+        <translation>The best way to understand the difference is to start reading and see it how it feels.</translation>
+    </message>
+    <message>
+        <source>The Natural Light setting controls the colour of the light, which ranges from an orange candlelight for nighttime reading to a very white sunlight for daytime reading. As the slider moves towards the nighttime setting, the light contains less blue light.</source>
+        <translation>The Natural Light setting controls the colour of the light, which ranges from an orange candlelight for nighttime reading to a very white sunlight for daytime reading. As the slider moves towards the nighttime setting, the light contains less blue light.</translation>
+    </message>
+    <message>
+        <source>The natural light setting controls the colour of the light. It ranges from an orange candlelight for night-time reading to a very white sunlight for daytime reading. As the slider moves towards the candlelight setting, the light contains less blue light. Reducing your exposure to blue light at night can help you relax and sleep better. With the auto setting on, we’ll gradually adjust the light colour based on the time of day. You may not even notice it changing.</source>
+        <translation>The natural light setting controls the colour of the light. It ranges from an orange candlelight for night-time reading to a very white sunlight for daytime reading. As the slider moves towards the candlelight setting, the light contains less blue light. Reducing your exposure to blue light at night can help you relax and sleep better. With the auto setting on, we’ll gradually adjust the light colour based on the time of day. You may not even notice it changing.</translation>
+    </message>
+    <message>
+        <source>What about blue light during the day?</source>
+        <translation>What about blue light during the day?</translation>
+    </message>
+    <message>
+        <source>What does the natural light setting do?</source>
+        <translation>What does the natural light setting do?</translation>
+    </message>
+    <message>
+        <source>What does the Natural Light setting do?</source>
+        <translation>What does the Natural Light setting do?</translation>
+    </message>
+    <message>
+        <source>What is the Auto switch for?</source>
+        <translation>What is the Auto switch for?</translation>
+    </message>
+    <message>
+        <source>Why does blue light matter?</source>
+        <translation>Why does blue light matter?</translation>
+    </message>
+    <message>
+        <source>Why should I set my bedtime?</source>
+        <translation>Why should I set my bedtime?</translation>
+    </message>
+    <message>
+        <source>With Kobo Aura ONE, we’ll give you the perfect light – any time of day or night.</source>
+        <translation>With Kobo Aura ONE, we’ll give you the perfect light – any time of day or night.</translation>
+    </message>
+    <message>
+        <source>With the Auto switch turned on, we’ll gradually adjust the light colour for you based on the time of day. You may not even notice it changing.</source>
+        <translation>With the Auto switch turned on, we’ll gradually adjust the light colour for you based on the time of day. You may not even notice it changing.</translation>
+    </message>
+</context>

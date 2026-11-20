@@ -1,0 +1,11 @@
+<context>
+    <name>SettingItemWithToggleSwitch</name>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+</context>

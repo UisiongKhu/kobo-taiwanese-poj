@@ -1,0 +1,15 @@
+<context>
+    <name>RecommendationsStorefrontWidget</name>
+    <message>
+        <source>Get started</source>
+        <translation>Get started</translation>
+    </message>
+    <message>
+        <source>Help us get to know you</source>
+        <translation>Help us get to know you</translation>
+    </message>
+    <message>
+        <source>Recommended</source>
+        <translation>Recommended</translation>
+    </message>
+</context>

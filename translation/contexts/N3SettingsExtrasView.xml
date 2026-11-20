@@ -1,0 +1,103 @@
+<context>
+    <name>N3SettingsExtrasView</name>
+    <message>
+        <source>ADVANCED:</source>
+        <translation>ADVANCED:</translation>
+    </message>
+    <message>
+        <source>Browse the internet directly from your eReader.</source>
+        <translation>Browse the internet directly from your eReader.</translation>
+    </message>
+    <message>
+        <source>Discover your inner artist or make notes and then save your creation in your Library.</source>
+        <translation>Discover your inner artist or make notes and then save your creation in your Library.</translation>
+    </message>
+    <message>
+        <source>Expand your vocabulary by saving words you've looked up in the dictionary. You'll find words you've added in More &gt; Activity.</source>
+        <translation>Expand your vocabulary by saving words you've looked up in the dictionary. You'll find words you've added in More &gt; Activity.</translation>
+    </message>
+    <message>
+        <source>Find words in a 4x4 grid.</source>
+        <translation>Find words in a 4x4 grid.</translation>
+    </message>
+    <message>
+        <source>Font Scale:</source>
+        <translation>Font Scale:</translation>
+    </message>
+    <message>
+        <source>LARGE PRINT MODE</source>
+        <translation>LARGE PRINT MODE</translation>
+    </message>
+    <message>
+        <source>Large Print Mode:</source>
+        <translation>Large Print Mode:</translation>
+    </message>
+    <message>
+        <source>Liberate your block by moving other blocks out of the way.</source>
+        <translation>Liberate your block by moving other blocks out of the way.</translation>
+    </message>
+    <message>
+        <source>MY WORDS</source>
+        <translation>MY WORDS</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>Play classic solitaire games like Klondike, Spider, and Freecell.</source>
+        <translation>Play classic solitaire games like Klondike, Spider, and Freecell.</translation>
+    </message>
+    <message>
+        <source>Please note that these bonus features are not officially supported by %1</source>
+        <translation>Please note that these bonus features are not officially supported by %1</translation>
+    </message>
+    <message>
+        <source>Please note that these bonus features are not officially supported by Kobo.</source>
+        <translation>Please note that these bonus features are not officially supported by Kobo.</translation>
+    </message>
+    <message>
+        <source>SANDBOX</source>
+        <translation>SANDBOX</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>SKETCH PAD</source>
+        <translation>SKETCH PAD</translation>
+    </message>
+    <message>
+        <source>SOLITAIRE</source>
+        <translation>SOLITAIRE</translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation>Start</translation>
+    </message>
+    <message>
+        <source>SUDOKU</source>
+        <translation>SUDOKU</translation>
+    </message>
+    <message>
+        <source>Try something fun!</source>
+        <translation>Try something fun!</translation>
+    </message>
+    <message>
+        <source>Try your wits with this logic-based number puzzle.</source>
+        <translation>Try your wits with this logic-based number puzzle.</translation>
+    </message>
+    <message>
+        <source>UNBLOCK IT</source>
+        <translation>UNBLOCK IT</translation>
+    </message>
+    <message>
+        <source>WEB BROWSER</source>
+        <translation>WEB BROWSER</translation>
+    </message>
+    <message>
+        <source>WORD SCRAMBLE</source>
+        <translation>WORD SCRAMBLE</translation>
+    </message>
+</context>

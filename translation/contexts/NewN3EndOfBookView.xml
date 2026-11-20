@@ -1,0 +1,23 @@
+<context>
+    <name>NewN3EndOfBookView</name>
+    <message>
+        <source>Avg. minutes per session</source>
+        <translation>Avg. minutes per session</translation>
+    </message>
+    <message>
+        <source>Avg. pages per minute</source>
+        <translation>Avg. pages per minute</translation>
+    </message>
+    <message>
+        <source>Hours of reading</source>
+        <translation>Hours of reading</translation>
+    </message>
+    <message>
+        <source>Reading Settings</source>
+        <translation>Reading Settings</translation>
+    </message>
+    <message>
+        <source>You've Finished</source>
+        <translation>You've Finished</translation>
+    </message>
+</context>

@@ -1,0 +1,27 @@
+<context>
+    <name>WirelessAddNetworkController</name>
+    <message>
+        <source>Add a Wi Fi network</source>
+        <translation>Add a Wi Fi network</translation>
+    </message>
+    <message>
+        <source>Connecting to "%1"</source>
+        <translation>Connecting to "%1"</translation>
+    </message>
+    <message>
+        <source>Join</source>
+        <translation>Join</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Open</translation>
+    </message>
+    <message>
+        <source>Retry</source>
+        <translation>Retry</translation>
+    </message>
+    <message>
+        <source>Unable to join "%1". Please try again.</source>
+        <translation>Unable to join "%1". Please try again.</translation>
+    </message>
+</context>

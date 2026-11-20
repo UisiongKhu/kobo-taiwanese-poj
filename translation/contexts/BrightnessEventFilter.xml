@@ -1,0 +1,7 @@
+<context>
+    <name>BrightnessEventFilter</name>
+    <message>
+        <source>Brightness: %1%</source>
+        <translation>Brightness: %1%</translation>
+    </message>
+</context>

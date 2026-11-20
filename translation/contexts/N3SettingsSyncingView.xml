@@ -1,0 +1,63 @@
+<context>
+    <name>N3SettingsSyncingView</name>
+    <message>
+        <source>Afternoon</source>
+        <translation>Afternoon</translation>
+    </message>
+    <message>
+        <source>Automatic sync:</source>
+        <translation>Automatic sync:</translation>
+    </message>
+    <message>
+        <source>Automatically backup your notes to %1 during sync so you don't lose them if your device gets lost.</source>
+        <translation>Automatically backup your notes to %1 during sync so you don't lose them if your device gets lost.</translation>
+    </message>
+    <message>
+        <source>Automatically backup your notes to Kobo during sync so you don't lose them if your device gets lost.</source>
+        <translation>Automatically backup your notes to Kobo during sync so you don't lose them if your device gets lost.</translation>
+    </message>
+    <message>
+        <source>BACKGROUND SYNC</source>
+        <translation>BACKGROUND SYNC</translation>
+    </message>
+    <message>
+        <source>Evening</source>
+        <translation>Evening</translation>
+    </message>
+    <message>
+        <source>Morning</source>
+        <translation>Morning</translation>
+    </message>
+    <message>
+        <source>Night</source>
+        <translation>Night</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>OTHER CONTENT</source>
+        <translation>OTHER CONTENT</translation>
+    </message>
+    <message>
+        <source>Reading Settings</source>
+        <translation>Reading Settings</translation>
+    </message>
+    <message>
+        <source>Sync My Notebooks:</source>
+        <translation>Sync My Notebooks:</translation>
+    </message>
+    <message>
+        <source>Sync time:</source>
+        <translation>Sync time:</translation>
+    </message>
+    <message>
+        <source>When daily Automatic Sync is on, your books, articles, and software will remain up to date, and you’ll avoid running into Kobo Plus offline reading limits.</source>
+        <translation>When daily Automatic Sync is on, your books, articles, and software will remain up to date, and you’ll avoid running into Kobo Plus offline reading limits.</translation>
+    </message>
+    <message>
+        <source>When daily Automatic Sync is on, your books, articles, and software will remain up to date.</source>
+        <translation>When daily Automatic Sync is on, your books, articles, and software will remain up to date.</translation>
+    </message>
+</context>

@@ -1,0 +1,27 @@
+<context>
+    <name>IInkRenameFolderItemController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Empty folder name.</source>
+        <translation>Empty folder name.</translation>
+    </message>
+    <message>
+        <source>Rename Folder?</source>
+        <translation>Rename Folder?</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>Sorry. A folder cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</source>
+        <translation>Sorry. A folder cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</translation>
+    </message>
+    <message>
+        <source>Sorry. A folder with this name already exists.</source>
+        <translation>Sorry. A folder with this name already exists.</translation>
+    </message>
+</context>

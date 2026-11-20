@@ -1,0 +1,15 @@
+<context>
+    <name>LongPressHelpDialog</name>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>Press and hold for options</source>
+        <translation>Press and hold for options</translation>
+    </message>
+    <message>
+        <source>To view more options for a book or collection, press and hold on the item for a few seconds.</source>
+        <translation>To view more options for a book or collection, press and hold on the item for a few seconds.</translation>
+    </message>
+</context>

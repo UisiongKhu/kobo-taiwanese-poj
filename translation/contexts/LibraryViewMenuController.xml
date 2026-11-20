@@ -1,0 +1,31 @@
+<context>
+    <name>LibraryViewMenuController</name>
+    <message>
+        <source>Cancel all downloads</source>
+        <translation>Cancel all downloads</translation>
+    </message>
+    <message>
+        <source>Cover view</source>
+        <translation>Cover view</translation>
+    </message>
+    <message>
+        <source>Download all</source>
+        <translation>Download all</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>List view</translation>
+    </message>
+    <message>
+        <source>Manage books</source>
+        <translation>Manage books</translation>
+    </message>
+    <message>
+        <source>Manage collection</source>
+        <translation>Manage collection</translation>
+    </message>
+    <message>
+        <source>Manage downloads</source>
+        <translation>Manage downloads</translation>
+    </message>
+</context>

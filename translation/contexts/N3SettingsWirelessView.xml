@@ -1,0 +1,55 @@
+<context>
+    <name>N3SettingsWirelessView</name>
+    <message>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Delete Wi Fi networks:</source>
+        <translation>Delete Wi Fi networks:</translation>
+    </message>
+    <message>
+        <source>Disabling Wi Fi prevents your eReader from connecting to the Internet automatically.</source>
+        <translation>Disabling Wi Fi prevents your eReader from connecting to the Internet automatically.</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>Edit Wi Fi networks:</source>
+        <translation>Edit Wi Fi networks:</translation>
+    </message>
+    <message>
+        <source>Join a Wi Fi network:</source>
+        <translation>Join a Wi Fi network:</translation>
+    </message>
+    <message>
+        <source>NETWORKS</source>
+        <translation>NETWORKS</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>OPTIONS</source>
+        <translation>OPTIONS</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Whenever you connect to a network, it becomes a known network. These networks are automatically used to connect to the Internet when they are in range.</source>
+        <translation>Whenever you connect to a network, it becomes a known network. These networks are automatically used to connect to the Internet when they are in range.</translation>
+    </message>
+    <message>
+        <source>Wi Fi:</source>
+        <translation>Wi Fi:</translation>
+    </message>
+</context>

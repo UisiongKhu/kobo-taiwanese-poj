@@ -1,0 +1,11 @@
+<context>
+    <name>ReadABookLookUpWordPage</name>
+    <message>
+        <source>Look up a word</source>
+        <translation>Look up a word</translation>
+    </message>
+    <message>
+        <source>Press and hold a word to see its definition.</source>
+        <translation>Press and hold a word to see its definition.</translation>
+    </message>
+</context>

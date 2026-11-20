@@ -1,0 +1,15 @@
+<context>
+    <name>RemoveHoldActionProxyWorker</name>
+    <message>
+        <source>Please contact %1 directly for more details.</source>
+        <translation>Please contact %1 directly for more details.</translation>
+    </message>
+    <message>
+        <source>There seems to be a problem with your library card</source>
+        <translation>There seems to be a problem with your library card</translation>
+    </message>
+    <message>
+        <source>This book is not currently available from your library</source>
+        <translation>This book is not currently available from your library</translation>
+    </message>
+</context>

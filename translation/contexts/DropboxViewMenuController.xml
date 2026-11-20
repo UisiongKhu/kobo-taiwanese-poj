@@ -1,0 +1,15 @@
+<context>
+    <name>DropboxViewMenuController</name>
+    <message>
+        <source>Cancel all downloads</source>
+        <translation>Cancel all downloads</translation>
+    </message>
+    <message>
+        <source>Download all</source>
+        <translation>Download all</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Refresh</translation>
+    </message>
+</context>

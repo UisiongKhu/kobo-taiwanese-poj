@@ -1,0 +1,63 @@
+<context>
+    <name>IInkMenuController</name>
+    <message>
+        <source>Change page background</source>
+        <translation>Change page background</translation>
+    </message>
+    <message>
+        <source>Clear notebook</source>
+        <translation>Clear notebook</translation>
+    </message>
+    <message>
+        <source>Clear page</source>
+        <translation>Clear page</translation>
+    </message>
+    <message>
+        <source>Convert all</source>
+        <translation>Convert all</translation>
+    </message>
+    <message>
+        <source>Delete page</source>
+        <translation>Delete page</translation>
+    </message>
+    <message>
+        <source>Delete selection</source>
+        <translation>Delete selection</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Export</translation>
+    </message>
+    <message>
+        <source>Export notebook</source>
+        <translation>Export notebook</translation>
+    </message>
+    <message>
+        <source>Hints and Tips</source>
+        <translation>Hints and Tips</translation>
+    </message>
+    <message>
+        <source>Insert Diagram</source>
+        <translation>Insert Diagram</translation>
+    </message>
+    <message>
+        <source>Insert Drawing</source>
+        <translation>Insert Drawing</translation>
+    </message>
+    <message>
+        <source>Insert Free-form Section</source>
+        <translation>Insert Free-form Section</translation>
+    </message>
+    <message>
+        <source>Insert Math Equation</source>
+        <translation>Insert Math Equation</translation>
+    </message>
+    <message>
+        <source>Line Spacing</source>
+        <translation>Line Spacing</translation>
+    </message>
+    <message>
+        <source>Refresh page</source>
+        <translation>Refresh page</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>CreateNotebooksPage</name>
+    <message>
+        <source>%1’s built-in notebook feature has room for all your notes, ideas, and to-do lists.</source>
+        <translation>%1’s built-in notebook feature has room for all your notes, ideas, and to-do lists.</translation>
+    </message>
+    <message>
+        <source>Create notebooks that do more</source>
+        <translation>Create notebooks that do more</translation>
+    </message>
+</context>

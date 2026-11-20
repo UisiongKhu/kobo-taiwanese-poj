@@ -1,0 +1,159 @@
+<context>
+    <name>N3SettingsReadingView</name>
+    <message numerus="yes">
+        <source>%n page(s)</source>
+        <translation>
+            <numerusform>%n page(s)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Auto rotate</source>
+        <translation>Auto rotate</translation>
+    </message>
+    <message>
+        <source>Automatically detect water droplets:</source>
+        <translation>Automatically detect water droplets:</translation>
+    </message>
+    <message>
+        <source>BUTTON CONTROLS</source>
+        <translation>BUTTON CONTROLS</translation>
+    </message>
+    <message>
+        <source>Chapter</source>
+        <translation>Chapter</translation>
+    </message>
+    <message>
+        <source>Choose where you prefer to tap your screen in order to page forward, page back, and bring up the Reading Menu.</source>
+        <translation>Choose where you prefer to tap your screen in order to page forward, page back, and bring up the Reading Menu.</translation>
+    </message>
+    <message>
+        <source>Dark Mode:</source>
+        <translation>Dark Mode:</translation>
+    </message>
+    <message>
+        <source>Disabling this feature may allow droplets on your screen to cause unexpected actions while reading.</source>
+        <translation>Disabling this feature may allow droplets on your screen to cause unexpected actions while reading.</translation>
+    </message>
+    <message>
+        <source>Footer:</source>
+        <translation>Footer:</translation>
+    </message>
+    <message>
+        <source>Header:</source>
+        <translation>Header:</translation>
+    </message>
+    <message>
+        <source>Landscape</source>
+        <translation>Landscape</translation>
+    </message>
+    <message>
+        <source>Note: May slow performance or blur images</source>
+        <translation>Note: May slow performance or blur images</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Note: some books will not be able to display chapter progress. Book progress will be used instead.</source>
+        <translation>Note: some books will not be able to display chapter progress. Book progress will be used instead.</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>ONSCREEN CONTROLS</source>
+        <translation>ONSCREEN CONTROLS</translation>
+    </message>
+    <message>
+        <source>PAGE APPEARANCE</source>
+        <translation>PAGE APPEARANCE</translation>
+    </message>
+    <message>
+        <source>Page forward and back by:</source>
+        <translation>Page forward and back by:</translation>
+    </message>
+    <message>
+        <source>Pages left in book</source>
+        <translation>Pages left in book</translation>
+    </message>
+    <message>
+        <source>Pages left in chapter</source>
+        <translation>Pages left in chapter</translation>
+    </message>
+    <message>
+        <source>Percent of book read</source>
+        <translation>Percent of book read</translation>
+    </message>
+    <message>
+        <source>Percent of chapter read</source>
+        <translation>Percent of chapter read</translation>
+    </message>
+    <message>
+        <source>Pinch to adjust font size:</source>
+        <translation>Pinch to adjust font size:</translation>
+    </message>
+    <message>
+        <source>Portrait</source>
+        <translation>Portrait</translation>
+    </message>
+    <message>
+        <source>Reading orientation:</source>
+        <translation>Reading orientation:</translation>
+    </message>
+    <message>
+        <source>READING PROGRESS</source>
+        <translation>READING PROGRESS</translation>
+    </message>
+    <message>
+        <source>Reading Settings</source>
+        <translation>Reading Settings</translation>
+    </message>
+    <message>
+        <source>Reduce rainbow effect:</source>
+        <translation>Reduce rainbow effect:</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Refresh the screen every:</source>
+        <translation>Refresh the screen every:</translation>
+    </message>
+    <message>
+        <source>Show Adobe EPUB page numbers:</source>
+        <translation>Show Adobe EPUB page numbers:</translation>
+    </message>
+    <message>
+        <source>Show book progress bar:</source>
+        <translation>Show book progress bar:</translation>
+    </message>
+    <message>
+        <source>Swipe left edge to adjust brightness:</source>
+        <translation>Swipe left edge to adjust brightness:</translation>
+    </message>
+    <message>
+        <source>Swiping only</source>
+        <translation>Swiping only</translation>
+    </message>
+    <message>
+        <source>Tapping or swiping</source>
+        <translation>Tapping or swiping</translation>
+    </message>
+    <message>
+        <source>Time remaining in book</source>
+        <translation>Time remaining in book</translation>
+    </message>
+    <message>
+        <source>Time remaining in chapter</source>
+        <translation>Time remaining in chapter</translation>
+    </message>
+    <message>
+        <source>Try to exclude end matter from progress:</source>
+        <translation>Try to exclude end matter from progress:</translation>
+    </message>
+    <message>
+        <source>WATER DETECTION</source>
+        <translation>WATER DETECTION</translation>
+    </message>
+</context>

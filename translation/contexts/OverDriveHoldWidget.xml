@@ -1,0 +1,51 @@
+<context>
+    <name>OverDriveHoldWidget</name>
+    <message numerus="yes">
+        <source>%n day(s) left</source>
+        <translation>
+            <numerusform>%n day(s) left</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n hour(s) left</source>
+        <translation>
+            <numerusform>%n hour(s) left</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n min(s) left</source>
+        <translation>
+            <numerusform>%n min(s) left</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n sec(s) left</source>
+        <translation>
+            <numerusform>%n sec(s) left</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Available in %n day(s)</source>
+        <translation>
+            <numerusform>Available in %n day(s)</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Available in %n week(s)</source>
+        <translation>
+            <numerusform>Available in %n week(s)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Available soon</source>
+        <translation>Available soon</translation>
+    </message>
+    <message>
+        <source>Borrow</source>
+        <translation>Borrow</translation>
+    </message>
+    <message>
+        <source>Remove hold</source>
+        <translation>Remove hold</translation>
+    </message>
+</context>

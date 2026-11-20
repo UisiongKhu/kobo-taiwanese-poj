@@ -1,0 +1,27 @@
+<context>
+    <name>DragonSimilarLibraryController</name>
+    <message>
+        <source>Check for more related reads</source>
+        <translation>Check for more related reads</translation>
+    </message>
+    <message>
+        <source>Included with Kobo Plus</source>
+        <translation>Included with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Renew</source>
+        <translation>Renew</translation>
+    </message>
+    <message>
+        <source>Start free trial</source>
+        <translation>Start free trial</translation>
+    </message>
+    <message>
+        <source>Upgrade</source>
+        <translation>Upgrade</translation>
+    </message>
+    <message>
+        <source>We didn't find any related reads.</source>
+        <translation>We didn't find any related reads.</translation>
+    </message>
+</context>

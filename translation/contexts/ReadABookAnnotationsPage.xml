@@ -1,0 +1,11 @@
+<context>
+    <name>ReadABookAnnotationsPage</name>
+    <message>
+        <source>Add annotations</source>
+        <translation>Add annotations</translation>
+    </message>
+    <message>
+        <source>To select a passage, press and hold on the beginning and drag your finger to the end. You can then highlight it and add notes.</source>
+        <translation>To select a passage, press and hold on the beginning and drag your finger to the end. You can then highlight it and add notes.</translation>
+    </message>
+</context>

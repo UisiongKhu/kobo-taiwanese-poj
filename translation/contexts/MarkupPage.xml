@@ -1,0 +1,16 @@
+<context>
+    <name>MarkupPage</name>
+    <message>
+        <source>Mark up your eBooks and PDFs</source>
+        <translation>Mark up your eBooks and PDFs</translation>
+    </message>
+    <message>
+        <source>Use the %1 Stylus to underline, circle words, or write notes in the margins. %2 saves all your annotations, even if you change the size or style of your text.</source>
+        <translation>Use the %1 Stylus to underline, circle words, or write notes in the margins. %2 saves all your annotations, even if you change the size or style of your text.</translation>
+    </message>
+    <message>
+        <source>Use the %1 to underline, circle words, or write notes in the margins. %2 saves all your annotations, even if you change the size or style of your text.</source>
+        <translation>Use the %1 to underline, circle words, or write notes in the margins. %2 saves all your annotations, even if you change the size or style of your text.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

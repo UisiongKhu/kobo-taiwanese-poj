@@ -1,0 +1,23 @@
+<context>
+    <name>NotebookListMenuController</name>
+    <message>
+        <source>Cancel all downloads</source>
+        <translation>Cancel all downloads</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Download all</source>
+        <translation>Download all</translation>
+    </message>
+    <message>
+        <source>Move</source>
+        <translation>Move</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Rename</translation>
+    </message>
+</context>

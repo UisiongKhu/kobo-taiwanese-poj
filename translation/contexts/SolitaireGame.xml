@@ -1,0 +1,47 @@
+<context>
+    <name>SolitaireGame</name>
+    <message>
+        <source>Congratulations, you won!</source>
+        <translation>Congratulations, you won!</translation>
+    </message>
+    <message>
+        <source>Demon</source>
+        <translation>Demon</translation>
+    </message>
+    <message>
+        <source>Double Klondike</source>
+        <translation>Double Klondike</translation>
+    </message>
+    <message>
+        <source>Freecell</source>
+        <translation>Freecell</translation>
+    </message>
+    <message>
+        <source>Klondike</source>
+        <translation>Klondike</translation>
+    </message>
+    <message>
+        <source>New Game</source>
+        <translation>New Game</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quit</translation>
+    </message>
+    <message>
+        <source>Solitaire</source>
+        <translation>Solitaire</translation>
+    </message>
+    <message>
+        <source>Spider</source>
+        <translation>Spider</translation>
+    </message>
+    <message>
+        <source>Spiderette</source>
+        <translation>Spiderette</translation>
+    </message>
+    <message>
+        <source>Winner!</source>
+        <translation>Winner!</translation>
+    </message>
+</context>

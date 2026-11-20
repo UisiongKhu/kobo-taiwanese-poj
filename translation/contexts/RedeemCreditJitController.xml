@@ -1,0 +1,19 @@
+<context>
+    <name>RedeemCreditJitController</name>
+    <message numerus="yes">
+        <source>Available for %n credit(s)</source>
+        <translation>
+            <numerusform>Available for %n credit(s)</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Kobo Audiobooks subscribers can save by using credits to purchase. Visit kobo.com on your desktop, tablet, or smartphone to get this title for %n credit(s), or start your free trial.&lt;br/&gt;&lt;br/&gt;Once it's yours, sync your eReader to download.</source>
+        <translation>
+            <numerusform>Kobo Audiobooks subscribers can save by using credits to purchase. Visit kobo.com on your desktop, tablet, or smartphone to get this title for %n credit(s), or start your free trial.&lt;br/&gt;&lt;br/&gt;Once it's yours, sync your eReader to download.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>OK, got it</source>
+        <translation>OK, got it</translation>
+    </message>
+</context>

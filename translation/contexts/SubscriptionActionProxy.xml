@@ -1,0 +1,15 @@
+<context>
+    <name>SubscriptionActionProxy</name>
+    <message>
+        <source>Listen with Kobo Plus</source>
+        <translation>Listen with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Read with Kobo Plus</source>
+        <translation>Read with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Renew Kobo Plus subscription</source>
+        <translation>Renew Kobo Plus subscription</translation>
+    </message>
+</context>

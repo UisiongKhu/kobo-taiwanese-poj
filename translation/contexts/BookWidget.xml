@@ -1,0 +1,81 @@
+<context>
+    <name>BookWidget</name>
+    <message>
+        <source>%1 B</source>
+        <translation>%1 B</translation>
+    </message>
+    <message>
+        <source>%1 EB</source>
+        <translation>%1 EB</translation>
+    </message>
+    <message>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <source>%1 KB</source>
+        <translation>%1 KB</translation>
+    </message>
+    <message>
+        <source>%1 MB</source>
+        <translation>%1 MB</translation>
+    </message>
+    <message>
+        <source>%1 PB</source>
+        <translation>%1 PB</translation>
+    </message>
+    <message>
+        <source>%1 TB</source>
+        <translation>%1 TB</translation>
+    </message>
+    <message>
+        <source>%1% Played</source>
+        <translation>%1% Played</translation>
+    </message>
+    <message>
+        <source>%1% Read</source>
+        <translation>%1% Read</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n MIN READ</source>
+        <translation>
+            <numerusform>%n MIN READ</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Added %1</source>
+        <translation>Added %1</translation>
+    </message>
+    <message>
+        <source>Closed</source>
+        <translation>Closed</translation>
+    </message>
+    <message>
+        <source>Finished</source>
+        <translation>Finished</translation>
+    </message>
+    <message>
+        <source>IN DOWNLOAD QUEUE</source>
+        <translation>IN DOWNLOAD QUEUE</translation>
+    </message>
+    <message>
+        <source>Reading</source>
+        <translation>Reading</translation>
+    </message>
+    <message>
+        <source>TAP TO DOWNLOAD</source>
+        <translation>TAP TO DOWNLOAD</translation>
+    </message>
+    <message>
+        <source>Unknown Author</source>
+        <translation>Unknown Author</translation>
+    </message>
+    <message>
+        <source>Unplayed</source>
+        <translation>Unplayed</translation>
+    </message>
+    <message>
+        <source>Unread</source>
+        <translation>Unread</translation>
+    </message>
+</context>

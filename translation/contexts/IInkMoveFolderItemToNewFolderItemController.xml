@@ -1,0 +1,35 @@
+<context>
+    <name>IInkMoveFolderItemToNewFolderItemController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Create a name for your folder e.g. "Meetings".</source>
+        <translation>Create a name for your folder e.g. "Meetings".</translation>
+    </message>
+    <message>
+        <source>Folder Name e.g. Meetings</source>
+        <translation>Folder Name e.g. Meetings</translation>
+    </message>
+    <message>
+        <source>Moved to %1.</source>
+        <translation>Moved to %1.</translation>
+    </message>
+    <message>
+        <source>New folder</source>
+        <translation>New folder</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>Sorry. A folder cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</source>
+        <translation>Sorry. A folder cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</translation>
+    </message>
+    <message>
+        <source>Sorry. A folder with this name already exists.</source>
+        <translation>Sorry. A folder with this name already exists.</translation>
+    </message>
+</context>

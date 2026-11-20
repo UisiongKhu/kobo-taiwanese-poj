@@ -1,0 +1,65 @@
+<context>
+    <name>ThisBookMenuController</name>
+    <message>
+        <source>Annotations</source>
+        <translation>Annotations</translation>
+    </message>
+    <message>
+        <source>Archive</source>
+        <translation>Archive</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Export</translation>
+    </message>
+    <message>
+        <source>Export Annotations</source>
+        <translation>Export Annotations</translation>
+    </message>
+    <message>
+        <source>Favourite</source>
+        <translation>Favourite</translation>
+    </message>
+    <message>
+        <source>Like</source>
+        <translation>Like</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Move</source>
+        <translation>Move</translation>
+    </message>
+    <message>
+        <source>Re-add to list</source>
+        <translation>Re-add to list</translation>
+    </message>
+    <message>
+        <source>Reading stats</source>
+        <translation>Reading stats</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Rename</translation>
+    </message>
+    <message>
+        <source>Unfavourite</source>
+        <translation>Unfavourite</translation>
+    </message>
+    <message>
+        <source>Unlike</source>
+        <translation>Unlike</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

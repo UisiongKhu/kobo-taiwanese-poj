@@ -1,0 +1,11 @@
+<context>
+    <name>RecommendationsHomeWidget</name>
+    <message>
+        <source>BASED ON YOUR BOOKS</source>
+        <translation>BASED ON YOUR BOOKS</translation>
+    </message>
+    <message>
+        <source>Recommended</source>
+        <translation>Recommended</translation>
+    </message>
+</context>

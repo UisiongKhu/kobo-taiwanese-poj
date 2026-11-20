@@ -1,0 +1,11 @@
+<context>
+    <name>WirelessNetworkMenuController</name>
+    <message>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <source>Network info</source>
+        <translation>Network info</translation>
+    </message>
+</context>

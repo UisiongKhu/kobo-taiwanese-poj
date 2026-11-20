@@ -1,0 +1,19 @@
+<context>
+    <name>SyncReminderDialog</name>
+    <message>
+        <source>Close</source>
+        <translation>Close</translation>
+    </message>
+    <message>
+        <source>Got time to sync?</source>
+        <translation>Got time to sync?</translation>
+    </message>
+    <message>
+        <source>Sync now</source>
+        <translation>Sync now</translation>
+    </message>
+    <message>
+        <source>Syncing saves your bookmarks, gets you new recommendations, and keeps your eReader up to date.</source>
+        <translation>Syncing saves your bookmarks, gets you new recommendations, and keeps your eReader up to date.</translation>
+    </message>
+</context>

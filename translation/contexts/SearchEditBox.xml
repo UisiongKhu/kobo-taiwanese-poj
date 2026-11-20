@@ -1,0 +1,23 @@
+<context>
+    <name>SearchEditBox</name>
+    <message>
+        <source>Annotations</source>
+        <translation>Annotations</translation>
+    </message>
+    <message>
+        <source>Current notebook</source>
+        <translation>Current notebook</translation>
+    </message>
+    <message>
+        <source>Current read</source>
+        <translation>Current read</translation>
+    </message>
+    <message>
+        <source>Dictionary</source>
+        <translation>Dictionary</translation>
+    </message>
+    <message>
+        <source>OverDrive</source>
+        <translation>OverDrive</translation>
+    </message>
+</context>

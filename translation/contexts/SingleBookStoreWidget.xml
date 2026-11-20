@@ -1,0 +1,23 @@
+<context>
+    <name>SingleBookStoreWidget</name>
+    <message>
+        <source>&lt;i&gt;Read more&lt;/i&gt;</source>
+        <translation>&lt;i&gt;Read more&lt;/i&gt;</translation>
+    </message>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+    <message>
+        <source>Included with Kobo Plus</source>
+        <translation>Included with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>No synopsis available for this item.</source>
+        <translation>No synopsis available for this item.</translation>
+    </message>
+    <message>
+        <source>WAS &lt;a style='text-decoration:line-through;'&gt;%1&lt;/a&gt;</source>
+        <translation>WAS &lt;a style='text-decoration:line-through;'&gt;%1&lt;/a&gt;</translation>
+    </message>
+</context>

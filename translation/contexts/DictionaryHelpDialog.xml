@@ -1,0 +1,11 @@
+<context>
+    <name>DictionaryHelpDialog</name>
+    <message>
+        <source>Quick dictionary lookup</source>
+        <translation>Quick dictionary lookup</translation>
+    </message>
+    <message>
+        <source>While reading, you can press and hold on a word to see its definition.</source>
+        <translation>While reading, you can press and hold on a word to see its definition.</translation>
+    </message>
+</context>

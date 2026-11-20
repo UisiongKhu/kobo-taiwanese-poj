@@ -1,0 +1,23 @@
+<context>
+    <name>AddToShelfView</name>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>Sort: Collection name</source>
+        <translation>Sort: Collection name</translation>
+    </message>
+    <message>
+        <source>Sort: Date created</source>
+        <translation>Sort: Date created</translation>
+    </message>
+    <message>
+        <source>Sort: Number of books</source>
+        <translation>Sort: Number of books</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+</context>

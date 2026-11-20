@@ -1,0 +1,23 @@
+<context>
+    <name>InstapaperEmptyState</name>
+    <message>
+        <source>Find something you want to view later? Save it in Instapaper and enjoy it on your Kobo eReader, phone, tablet and computer whenever you're ready - even offline.</source>
+        <translation>Find something you want to view later? Save it in Instapaper and enjoy it on your Kobo eReader, phone, tablet and computer whenever you're ready - even offline.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Link with Instapaper</source>
+        <translation>Link with Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Read articles on your eReader with Instapaper</source>
+        <translation>Read articles on your eReader with Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

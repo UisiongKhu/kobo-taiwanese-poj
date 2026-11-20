@@ -1,0 +1,27 @@
+<context>
+    <name>DragonAnnotationItem</name>
+    <message>
+        <source>%1% into chapter</source>
+        <translation>%1% into chapter</translation>
+    </message>
+    <message>
+        <source>%2 · %1% INTO CHAPTER</source>
+        <translation>%2 · %1% INTO CHAPTER</translation>
+    </message>
+    <message>
+        <source>BOOKMARK</source>
+        <translation>BOOKMARK</translation>
+    </message>
+    <message>
+        <source>HIGHLIGHT</source>
+        <translation>HIGHLIGHT</translation>
+    </message>
+    <message>
+        <source>NOTE</source>
+        <translation>NOTE</translation>
+    </message>
+    <message>
+        <source>PAGE</source>
+        <translation>PAGE</translation>
+    </message>
+</context>

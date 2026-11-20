@@ -1,0 +1,11 @@
+<context>
+    <name>MarkAsFinishedActionProxy</name>
+    <message>
+        <source>Mark as finished</source>
+        <translation>Mark as finished</translation>
+    </message>
+    <message>
+        <source>Marked as finished</source>
+        <translation>Marked as finished</translation>
+    </message>
+</context>

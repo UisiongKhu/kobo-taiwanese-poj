@@ -1,0 +1,19 @@
+<context>
+    <name>MarkupPreviewDialogController</name>
+    <message>
+        <source>Are you sure you want to delete this markup?</source>
+        <translation>Are you sure you want to delete this markup?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Delete markup?</source>
+        <translation>Delete markup?</translation>
+    </message>
+</context>

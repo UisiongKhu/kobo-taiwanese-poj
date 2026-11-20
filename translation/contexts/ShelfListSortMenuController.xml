@@ -1,0 +1,15 @@
+<context>
+    <name>ShelfListSortMenuController</name>
+    <message>
+        <source>Collection name</source>
+        <translation>Collection name</translation>
+    </message>
+    <message>
+        <source>Date created</source>
+        <translation>Date created</translation>
+    </message>
+    <message>
+        <source>Number of books</source>
+        <translation>Number of books</translation>
+    </message>
+</context>

@@ -1,0 +1,27 @@
+<context>
+    <name>ArticlesViewMenuController</name>
+    <message>
+        <source>Cancel all downloads</source>
+        <translation>Cancel all downloads</translation>
+    </message>
+    <message>
+        <source>Download all</source>
+        <translation>Download all</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>List view</translation>
+    </message>
+    <message>
+        <source>Manage downloads</source>
+        <translation>Manage downloads</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Refresh</translation>
+    </message>
+    <message>
+        <source>Tile view</source>
+        <translation>Tile view</translation>
+    </message>
+</context>

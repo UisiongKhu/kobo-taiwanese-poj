@@ -1,0 +1,19 @@
+<context>
+    <name>WifiReminderDialog</name>
+    <message>
+        <source>Add books directly to your eReader, sync more easily, and get software updates right away when you add a Wi Fi network.</source>
+        <translation>Add books directly to your eReader, sync more easily, and get software updates right away when you add a Wi Fi network.</translation>
+    </message>
+    <message>
+        <source>Add Wi Fi network</source>
+        <translation>Add Wi Fi network</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Close</translation>
+    </message>
+    <message>
+        <source>Connect to Wi Fi</source>
+        <translation>Connect to Wi Fi</translation>
+    </message>
+</context>

@@ -1,0 +1,37 @@
+<context>
+    <name>ChooseSetupTypeView</name>
+    <message>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let's begin by setting up your eReader. The first thing we need to do is connect to your Wi&amp;nbsp;Fi network.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let's begin by setting up your eReader. The first thing we need to do is connect to your Wi&amp;nbsp;Fi network.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <source>Don't have a Wi Fi network?</source>
+        <translation>Don't have a Wi Fi network?</translation>
+    </message>
+    <message>
+        <source>Let's get started</source>
+        <translation>Let's get started</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>No Wi-Fi? Set up eReader later.</source>
+        <translation>No Wi-Fi? Set up eReader later.</translation>
+    </message>
+    <message>
+        <source>No WiFi? Set up eReader later.</source>
+        <translation>No WiFi? Set up eReader later.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Set up over Wi Fi</source>
+        <translation>Set up over Wi Fi</translation>
+    </message>
+    <message>
+        <source>Welcome to %1</source>
+        <translation>Welcome to %1</translation>
+    </message>
+    <message>
+        <source>Welcome to Kobo!</source>
+        <translation>Welcome to Kobo!</translation>
+    </message>
+</context>

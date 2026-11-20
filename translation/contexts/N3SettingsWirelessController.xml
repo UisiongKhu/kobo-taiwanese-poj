@@ -1,0 +1,31 @@
+<context>
+    <name>N3SettingsWirelessController</name>
+    <message>
+        <source>Disabling Wi Fi will cancel the sync currently in progress. Are you sure you want to turn Wi-Fi off?</source>
+        <translation>Disabling Wi Fi will cancel the sync currently in progress. Are you sure you want to turn Wi-Fi off?</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Sync in Progress</source>
+        <translation>Sync in Progress</translation>
+    </message>
+    <message>
+        <source>Wi Fi connection</source>
+        <translation>Wi Fi connection</translation>
+    </message>
+    <message>
+        <source>Wi Fi Connection</source>
+        <translation>Wi Fi Connection</translation>
+    </message>
+    <message>
+        <source>Wi Fi is disabled. Would you like to enable it and connect to the internet?</source>
+        <translation>Wi Fi is disabled. Would you like to enable it and connect to the internet?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+</context>

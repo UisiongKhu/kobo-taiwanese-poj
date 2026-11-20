@@ -1,0 +1,19 @@
+<context>
+    <name>ReadBookActionProxyWorker</name>
+    <message>
+        <source>Download failed</source>
+        <translation>Download failed</translation>
+    </message>
+    <message>
+        <source>Loading book</source>
+        <translation>Loading book</translation>
+    </message>
+    <message>
+        <source>Loading preview</source>
+        <translation>Loading preview</translation>
+    </message>
+    <message>
+        <source>Please try again.</source>
+        <translation>Please try again.</translation>
+    </message>
+</context>

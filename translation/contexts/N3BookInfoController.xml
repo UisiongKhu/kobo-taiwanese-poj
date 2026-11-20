@@ -1,0 +1,71 @@
+<context>
+    <name>N3BookInfoController</name>
+    <message>
+        <source>%1 - %2 hours to read</source>
+        <translation>%1 - %2 hours to read</translation>
+    </message>
+    <message>
+        <source>%1 hours</source>
+        <translation>%1 hours</translation>
+    </message>
+    <message>
+        <source>%1 pages</source>
+        <translation>%1 pages</translation>
+    </message>
+    <message>
+        <source>%1 total words</source>
+        <translation>%1 total words</translation>
+    </message>
+    <message>
+        <source>%1k total words</source>
+        <translation>%1k total words</translation>
+    </message>
+    <message>
+        <source>%1m total words</source>
+        <translation>%1m total words</translation>
+    </message>
+    <message>
+        <source>Abridged</source>
+        <translation>Abridged</translation>
+    </message>
+    <message>
+        <source>File Format: %1</source>
+        <translation>File Format: %1</translation>
+    </message>
+    <message>
+        <source>File format: %1 (%2)</source>
+        <translation>File format: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>File Name: %1</source>
+        <translation>File Name: %1</translation>
+    </message>
+    <message>
+        <source>File Size: %1</source>
+        <translation>File Size: %1</translation>
+    </message>
+    <message>
+        <source>ISBN: %1</source>
+        <translation>ISBN: %1</translation>
+    </message>
+    <message>
+        <source>Language: %1</source>
+        <translation>Language: %1</translation>
+    </message>
+    <message>
+        <source>No synopsis available for this item.</source>
+        <translation>No synopsis available for this item.</translation>
+    </message>
+    <message>
+        <source>Path: %1</source>
+        <translation>Path: %1</translation>
+    </message>
+    <message>
+        <source>Publisher: %1</source>
+        <translation>Publisher: %1</translation>
+    </message>
+    <message>
+        <source>Unabridged</source>
+        <translation>Unabridged</translation>
+    </message>
+</context>

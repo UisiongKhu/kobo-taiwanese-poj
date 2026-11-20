@@ -1,0 +1,95 @@
+<context>
+    <name>N3SettingsDeviceInformationView</name>
+    <message>
+        <source>%1 GB of %2 GB available</source>
+        <translation>%1 GB of %2 GB available</translation>
+    </message>
+    <message>
+        <source>ADVANCED</source>
+        <translation>ADVANCED</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Check for updates</translation>
+    </message>
+    <message>
+        <source>Factory reset</source>
+        <translation>Factory reset</translation>
+    </message>
+    <message>
+        <source>Factory reset your eReader:</source>
+        <translation>Factory reset your eReader:</translation>
+    </message>
+    <message>
+        <source>Firmware information:</source>
+        <translation>Firmware information:</translation>
+    </message>
+    <message>
+        <source>HARDWARE DETAILS</source>
+        <translation>HARDWARE DETAILS</translation>
+    </message>
+    <message>
+        <source>IP address:</source>
+        <translation>IP address:</translation>
+    </message>
+    <message>
+        <source>Legal:</source>
+        <translation>Legal:</translation>
+    </message>
+    <message>
+        <source>MAC address:</source>
+        <translation>MAC address:</translation>
+    </message>
+    <message>
+        <source>Onboard storage:</source>
+        <translation>Onboard storage:</translation>
+    </message>
+    <message>
+        <source>Repair</source>
+        <translation>Repair</translation>
+    </message>
+    <message>
+        <source>Repair your account</source>
+        <translation>Repair your account</translation>
+    </message>
+    <message>
+        <source>Repair your Kobo account:</source>
+        <translation>Repair your Kobo account:</translation>
+    </message>
+    <message>
+        <source>Serial number:</source>
+        <translation>Serial number:</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>SOFTWARE DETAILS</source>
+        <translation>SOFTWARE DETAILS</translation>
+    </message>
+    <message>
+        <source>Software version:</source>
+        <translation>Software version:</translation>
+    </message>
+    <message>
+        <source>Update check:</source>
+        <translation>Update check:</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>View</translation>
+    </message>
+    <message>
+        <source>View release notes</source>
+        <translation>View release notes</translation>
+    </message>
+    <message>
+        <source>Warranty:</source>
+        <translation>Warranty:</translation>
+    </message>
+    <message>
+        <source>What's new:</source>
+        <translation>What's new:</translation>
+    </message>
+</context>

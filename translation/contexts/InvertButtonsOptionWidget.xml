@@ -1,0 +1,19 @@
+<context>
+    <name>InvertButtonsOptionWidget</name>
+    <message>
+        <source>Default</source>
+        <translation>Default</translation>
+    </message>
+    <message>
+        <source>Inverted</source>
+        <translation>Inverted</translation>
+    </message>
+    <message>
+        <source>NEXT</source>
+        <translation>NEXT</translation>
+    </message>
+    <message>
+        <source>PREVIOUS</source>
+        <translation>PREVIOUS</translation>
+    </message>
+</context>

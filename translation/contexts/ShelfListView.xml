@@ -1,0 +1,39 @@
+<context>
+    <name>ShelfListView</name>
+    <message>
+        <source>Create a collection</source>
+        <translation>Create a collection</translation>
+    </message>
+    <message>
+        <source>Create and name collections to organize your books. For example, you could put all books in a favourite genre into one collection.</source>
+        <translation>Create and name collections to organize your books. For example, you could put all books in a favourite genre into one collection.</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>Library</translation>
+    </message>
+    <message>
+        <source>Manage your books</source>
+        <translation>Manage your books</translation>
+    </message>
+    <message>
+        <source>My Books</source>
+        <translation>My Books</translation>
+    </message>
+    <message>
+        <source>Sort: Collection name</source>
+        <translation>Sort: Collection name</translation>
+    </message>
+    <message>
+        <source>Sort: Date created</source>
+        <translation>Sort: Date created</translation>
+    </message>
+    <message>
+        <source>Sort: Number of books</source>
+        <translation>Sort: Number of books</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+</context>

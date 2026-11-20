@@ -1,0 +1,13 @@
+<context>
+    <name>InstapaperFinishedMenuController</name>
+    <message>
+        <source>Archived</source>
+        <translation>Archived</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Re-added to list</source>
+        <translation>Re-added to list</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

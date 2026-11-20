@@ -1,0 +1,55 @@
+<context>
+    <name>BookInfoReviewController</name>
+    <message>
+        <source>Close screen</source>
+        <translation>Close screen</translation>
+    </message>
+    <message>
+        <source>Finish your review?</source>
+        <translation>Finish your review?</translation>
+    </message>
+    <message>
+        <source>Keep writing</source>
+        <translation>Keep writing</translation>
+    </message>
+    <message>
+        <source>Names must be at least 2 characters long.</source>
+        <translation>Names must be at least 2 characters long.</translation>
+    </message>
+    <message>
+        <source>Please enter your name.</source>
+        <translation>Please enter your name.</translation>
+    </message>
+    <message>
+        <source>Please provide a star rating for this book.</source>
+        <translation>Please provide a star rating for this book.</translation>
+    </message>
+    <message>
+        <source>Please provide a title for your review.</source>
+        <translation>Please provide a title for your review.</translation>
+    </message>
+    <message>
+        <source>Review Incomplete</source>
+        <translation>Review Incomplete</translation>
+    </message>
+    <message>
+        <source>Reviews must be at least 50 characters long.</source>
+        <translation>Reviews must be at least 50 characters long.</translation>
+    </message>
+    <message>
+        <source>Submit</source>
+        <translation>Submit</translation>
+    </message>
+    <message>
+        <source>Write your review</source>
+        <translation>Write your review</translation>
+    </message>
+    <message>
+        <source>Your review title must be at least 4 characters long.</source>
+        <translation>Your review title must be at least 4 characters long.</translation>
+    </message>
+    <message>
+        <source>You’ve started reviewing a book. If you close this screen, your review will be lost. Are you sure you want to do this?</source>
+        <translation>You’ve started reviewing a book. If you close this screen, your review will be lost. Are you sure you want to do this?</translation>
+    </message>
+</context>

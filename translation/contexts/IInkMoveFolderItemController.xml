@@ -1,0 +1,15 @@
+<context>
+    <name>IInkMoveFolderItemController</name>
+    <message>
+        <source>Folder Error</source>
+        <translation>Folder Error</translation>
+    </message>
+    <message>
+        <source>Moved to %1.</source>
+        <translation>Moved to %1.</translation>
+    </message>
+    <message>
+        <source>Sorry. A folder with this name already exists.</source>
+        <translation>Sorry. A folder with this name already exists.</translation>
+    </message>
+</context>

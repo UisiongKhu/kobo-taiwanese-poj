@@ -1,0 +1,7 @@
+<context>
+    <name>KepubBookReaderBase</name>
+    <message>
+        <source>Loading %1</source>
+        <translation>Loading %1</translation>
+    </message>
+</context>

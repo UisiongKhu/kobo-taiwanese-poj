@@ -1,0 +1,15 @@
+<context>
+    <name>OverDriveExpiredActionWidget</name>
+    <message>
+        <source>Borrow</source>
+        <translation>Borrow</translation>
+    </message>
+    <message>
+        <source>Buy now</source>
+        <translation>Buy now</translation>
+    </message>
+    <message>
+        <source>Save preview</source>
+        <translation>Save preview</translation>
+    </message>
+</context>

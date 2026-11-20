@@ -1,0 +1,23 @@
+<context>
+    <name>ReturnActionProxy</name>
+    <message>
+        <source>Not now</source>
+        <translation>Not now</translation>
+    </message>
+    <message>
+        <source>Return</source>
+        <translation>Return</translation>
+    </message>
+    <message>
+        <source>Return early?</source>
+        <translation>Return early?</translation>
+    </message>
+    <message>
+        <source>Return this item early to make it available for other readers, or to make room if you've reached your checkout limit.</source>
+        <translation>Return this item early to make it available for other readers, or to make room if you've reached your checkout limit.</translation>
+    </message>
+    <message>
+        <source>Thank you for returning this item.</source>
+        <translation>Thank you for returning this item.</translation>
+    </message>
+</context>

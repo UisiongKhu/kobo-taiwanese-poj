@@ -1,0 +1,35 @@
+<context>
+    <name>ReturningReaderDialog</name>
+    <message>
+        <source>Flip back and forth between pages without losing your place</source>
+        <translation>Flip back and forth between pages without losing your place</translation>
+    </message>
+    <message>
+        <source>Navigate and see where you are in the book using the progress bar.</source>
+        <translation>Navigate and see where you are in the book using the progress bar.</translation>
+    </message>
+    <message>
+        <source>OK, got it</source>
+        <translation>OK, got it</translation>
+    </message>
+    <message>
+        <source>Previous location</source>
+        <translation>Previous location</translation>
+    </message>
+    <message>
+        <source>Search for keywords and characters</source>
+        <translation>Search for keywords and characters</translation>
+    </message>
+    <message>
+        <source>Table of Contents</source>
+        <translation>Table of Contents</translation>
+    </message>
+    <message>
+        <source>Your annotations</source>
+        <translation>Your annotations</translation>
+    </message>
+    <message>
+        <source>Your current location</source>
+        <translation>Your current location</translation>
+    </message>
+</context>

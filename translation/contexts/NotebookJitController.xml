@@ -1,0 +1,44 @@
+<context>
+    <name>NotebookJitController</name>
+    <message>
+        <source>Convert your handwriting to text with a double tap of your finger.</source>
+        <translation>Convert your handwriting to text with a double tap of your finger.</translation>
+    </message>
+    <message>
+        <source>Create diagrams</source>
+        <translation>Create diagrams</translation>
+    </message>
+    <message>
+        <source>Create formulas or calculations</source>
+        <translation>Create formulas or calculations</translation>
+    </message>
+    <message>
+        <source>Double tap to convert to text</source>
+        <translation>Double tap to convert to text</translation>
+    </message>
+    <message>
+        <source>Double tap to edit text</source>
+        <translation>Double tap to edit text</translation>
+    </message>
+    <message>
+        <source>Draw shapes, arrows, and text, then double tap to convert into diagram blocks that you can resize and arrange.</source>
+        <translation>Draw shapes, arrows, and text, then double tap to convert into diagram blocks that you can resize and arrange.</translation>
+    </message>
+    <message>
+        <source>Effortless editing</source>
+        <translation>Effortless editing</translation>
+    </message>
+    <message>
+        <source>Enlarge text with a double tap so that it’s easy to edit with the %1 Stylus.</source>
+        <translation>Enlarge text with a double tap so that it’s easy to edit with the %1 Stylus.</translation>
+    </message>
+    <message>
+        <source>Enlarge text with a double tap so that it’s easy to edit with the %1.</source>
+        <translation>Enlarge text with a double tap so that it’s easy to edit with the %1.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Write an equation, then double tap to convert it to formatted text.&lt;br&gt;&lt;br&gt;Tip: You can also use this section as a calculator. Write calculations naturally,  include an equals sign (=), then double tap to convert and show the answer.</source>
+        <translation>Write an equation, then double tap to convert it to formatted text.&lt;br&gt;&lt;br&gt;Tip: You can also use this section as a calculator. Write calculations naturally,  include an equals sign (=), then double tap to convert and show the answer.</translation>
+    </message>
+</context>

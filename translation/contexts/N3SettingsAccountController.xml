@@ -1,0 +1,165 @@
+<context>
+    <name>N3SettingsAccountController</name>
+    <message>
+        <source>%1 eReader</source>
+        <translation>%1 eReader</translation>
+    </message>
+    <message>
+        <source>Accounts</source>
+        <translation>Accounts</translation>
+    </message>
+    <message>
+        <source>All books, documents and custom settings will be deleted from this device.</source>
+        <translation>All books, documents and custom settings will be deleted from this device.</translation>
+    </message>
+    <message>
+        <source>All books, documents and custom settings will be deleted from this device.&lt;br/&gt;&lt;br/&gt;Your software version will remain up to date.</source>
+        <translation>All books, documents and custom settings will be deleted from this device.&lt;br/&gt;&lt;br/&gt;Your software version will remain up to date.</translation>
+    </message>
+    <message>
+        <source>All of your Instapaper articles will be removed from your eReader, but they’ll remain in your Instapaper account.</source>
+        <translation>All of your Instapaper articles will be removed from your eReader, but they’ll remain in your Instapaper account.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>All of your Pocket articles will be removed from your eReader, but they’ll remain in your Pocket account.</source>
+        <translation>All of your Pocket articles will be removed from your eReader, but they’ll remain in your Pocket account.</translation>
+    </message>
+    <message>
+        <source>Any reading progress, highlights, or notes since your last sync on %1 will be lost.</source>
+        <translation>Any reading progress, highlights, or notes since your last sync on %1 will be lost.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to sign out?</source>
+        <translation>Are you sure you want to sign out?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Ended %1</source>
+        <translation>Ended %1</translation>
+    </message>
+    <message>
+        <source>Expires on %1</source>
+        <translation>Expires on %1</translation>
+    </message>
+    <message>
+        <source>Factory reset your eReader?</source>
+        <translation>Factory reset your eReader?</translation>
+    </message>
+    <message>
+        <source>Factory resetting...</source>
+        <translation>Factory resetting...</translation>
+    </message>
+    <message>
+        <source>Got a Digital Card as a gift? To redeem, go to www.kobo.com/redeem.</source>
+        <translation>Got a Digital Card as a gift? To redeem, go to www.kobo.com/redeem.</translation>
+    </message>
+    <message>
+        <source>Kobo Plus Listen</source>
+        <translation>Kobo Plus Listen</translation>
+    </message>
+    <message>
+        <source>Kobo Plus Read</source>
+        <translation>Kobo Plus Read</translation>
+    </message>
+    <message>
+        <source>Kobo Plus Read &amp; Listen</source>
+        <translation>Kobo Plus Read &amp; Listen</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Loading...</source>
+        <translation>Loading...</translation>
+    </message>
+    <message>
+        <source>Next billing date %1</source>
+        <translation>Next billing date %1</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Redeem a Digital Card</source>
+        <translation>Redeem a Digital Card</translation>
+    </message>
+    <message>
+        <source>Removing Instapaper content. This may take a minute.</source>
+        <translation>Removing Instapaper content. This may take a minute.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Removing Pocket content. This may take a minute.</source>
+        <translation>Removing Pocket content. This may take a minute.</translation>
+    </message>
+    <message>
+        <source>Renew</source>
+        <translation>Renew</translation>
+    </message>
+    <message>
+        <source>Reset now</source>
+        <translation>Reset now</translation>
+    </message>
+    <message>
+        <source>Resetting device...</source>
+        <translation>Resetting device...</translation>
+    </message>
+    <message>
+        <source>Resetting your eReader to its factory default state erases your books, documents and custom settings.</source>
+        <translation>Resetting your eReader to its factory default state erases your books, documents and custom settings.</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Sign out</translation>
+    </message>
+    <message>
+        <source>Sign out of Dropbox?</source>
+        <translation>Sign out of Dropbox?</translation>
+    </message>
+    <message>
+        <source>Sign out of Google Drive?</source>
+        <translation>Sign out of Google Drive?</translation>
+    </message>
+    <message>
+        <source>Signing out</source>
+        <translation>Signing out</translation>
+    </message>
+    <message>
+        <source>Signing out...</source>
+        <translation>Signing out...</translation>
+    </message>
+    <message>
+        <source>unlimited reading</source>
+        <translation>unlimited reading</translation>
+    </message>
+    <message>
+        <source>Upgrade</source>
+        <translation>Upgrade</translation>
+    </message>
+    <message>
+        <source>You haven't synced your eReader. Any reading progress, highlights, or notes you've made will be lost.</source>
+        <translation>You haven't synced your eReader. Any reading progress, highlights, or notes you've made will be lost.</translation>
+    </message>
+    <message>
+        <source>You will no longer be able to read any books protected by Adobe Digital Rights Management (DRM) that you imported using Adobe Digital Editions (ADE). Please visit %1 for more information.</source>
+        <translation>You will no longer be able to read any books protected by Adobe Digital Rights Management (DRM) that you imported using Adobe Digital Editions (ADE). Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>Your downloaded Dropbox items will remain on your eReader.</source>
+        <translation>Your downloaded Dropbox items will remain on your eReader.</translation>
+    </message>
+    <message>
+        <source>Your downloaded Google Drive items will remain on your eReader.</source>
+        <translation>Your downloaded Google Drive items will remain on your eReader.</translation>
+    </message>
+    <message>
+        <source>Your eReader has been deauthorized</source>
+        <translation>Your eReader has been deauthorized</translation>
+    </message>
+</context>

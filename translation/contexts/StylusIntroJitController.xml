@@ -1,0 +1,45 @@
+<context>
+    <name>StylusIntroJitController</name>
+    <message>
+        <source>About %1</source>
+        <translation>About %1</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Activate %1</source>
+        <translation>Activate %1</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Activate %1 for full notebook access</source>
+        <translation>Activate %1 for full notebook access</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Create and organize notebooks easily. Use %1 to write directly in your notebooks, eBooks, or documents.</source>
+        <translation>Create and organize notebooks easily. Use %1 to write directly in your notebooks, eBooks, or documents.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Create Notebooks with the %1</source>
+        <translation>Create Notebooks with the %1</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Create Notebooks with the %1 Stylus</source>
+        <translation>Create Notebooks with the %1 Stylus</translation>
+    </message>
+    <message>
+        <source>OK, got it</source>
+        <translation>OK, got it</translation>
+    </message>
+    <message>
+        <source>The %1 allows you to handwrite in notebooks and export as needed. Try the Advanced Notebook to convert to typed text, edit, calculate and more.</source>
+        <translation>The %1 allows you to handwrite in notebooks and export as needed. Try the Advanced Notebook to convert to typed text, edit, calculate and more.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>The %1 Stylus allows you to handwrite in notebooks and export as needed. Try the Advanced Notebook to convert to typed text, edit, calculate and more.</source>
+        <translation>The %1 Stylus allows you to handwrite in notebooks and export as needed. Try the Advanced Notebook to convert to typed text, edit, calculate and more.</translation>
+    </message>
+</context>

@@ -1,0 +1,105 @@
+<context>
+    <name>DragonLibraryView</name>
+    <message>
+        <source>Add books</source>
+        <translation>Add books</translation>
+    </message>
+    <message>
+        <source>Add eBooks from your computer by connecting with the USB cable.</source>
+        <translation>Add eBooks from your computer by connecting with the USB cable.</translation>
+    </message>
+    <message>
+        <source>Books</source>
+        <translation>Books</translation>
+    </message>
+    <message>
+        <source>Collection</source>
+        <translation>Collection</translation>
+    </message>
+    <message>
+        <source>Collections</source>
+        <translation>Collections</translation>
+    </message>
+    <message>
+        <source>Filter: %0</source>
+        <translation>Filter: %0</translation>
+    </message>
+    <message>
+        <source>Good news!</source>
+        <translation>Good news!</translation>
+    </message>
+    <message>
+        <source>Here’s where you’ll find all of your books. Looking for something to read?</source>
+        <translation>Here’s where you’ll find all of your books. Looking for something to read?</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>Library</translation>
+    </message>
+    <message>
+        <source>More by this author</source>
+        <translation>More by this author</translation>
+    </message>
+    <message>
+        <source>More in this series</source>
+        <translation>More in this series</translation>
+    </message>
+    <message>
+        <source>Show all books</source>
+        <translation>Show all books</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+    <message numerus="yes">
+        <source>We found %n previews for titles included with your Kobo Plus subscription. You have full access to these books now.</source>
+        <translation>
+            <numerusform>We found %n previews for titles included with your Kobo Plus subscription. You have full access to these books now.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>You are not currently reading any books in this collection</source>
+        <translation>You are not currently reading any books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no books in this collection</source>
+        <translation>You have no books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no books yet</source>
+        <translation>You have no books yet</translation>
+    </message>
+    <message>
+        <source>You have no finished books in this collection</source>
+        <translation>You have no finished books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no imported books in this collection</source>
+        <translation>You have no imported books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no Kobo Plus books in this collection</source>
+        <translation>You have no Kobo Plus books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no previews in this collection</source>
+        <translation>You have no previews in this collection</translation>
+    </message>
+    <message>
+        <source>You have no purchased books in this collection</source>
+        <translation>You have no purchased books in this collection</translation>
+    </message>
+    <message>
+        <source>You have no unread books in this collection</source>
+        <translation>You have no unread books in this collection</translation>
+    </message>
+</context>

@@ -1,0 +1,48 @@
+<context>
+    <name>MoreView</name>
+    <message>
+        <source>Activity</source>
+        <translation>Activity</translation>
+    </message>
+    <message>
+        <source>Beta Features</source>
+        <translation>Beta Features</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>Help</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>More</translation>
+    </message>
+    <message>
+        <source>My Articles</source>
+        <translation>My Articles</translation>
+    </message>
+    <message>
+        <source>My Dropbox</source>
+        <translation>My Dropbox</translation>
+    </message>
+    <message>
+        <source>My Google Drive</source>
+        <translation>My Google Drive</translation>
+    </message>
+    <message>
+        <source>My Notebooks</source>
+        <translation>My Notebooks</translation>
+    </message>
+    <message>
+        <source>My Notebooks (View only)</source>
+        <translation>My Notebooks (View only)</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>My Wishlist</source>
+        <translation>My Wishlist</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Settings</translation>
+    </message>
+</context>

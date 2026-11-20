@@ -1,0 +1,67 @@
+<context>
+    <name>N3SettingsOverDriveView</name>
+    <message>
+        <source>ACCOUNT</source>
+        <translation>ACCOUNT</translation>
+    </message>
+    <message>
+        <source>Add a library card</source>
+        <translation>Add a library card</translation>
+    </message>
+    <message>
+        <source>CARD DETAILS</source>
+        <translation>CARD DETAILS</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>COMMUNICATION</source>
+        <translation>COMMUNICATION</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>Get started</source>
+        <translation>Get started</translation>
+    </message>
+    <message>
+        <source>If you can't remember your library card number or PIN, or you're having trouble signing in, please contact your library directly for support.</source>
+        <translation>If you can't remember your library card number or PIN, or you're having trouble signing in, please contact your library directly for support.</translation>
+    </message>
+    <message>
+        <source>Library card added</source>
+        <translation>Library card added</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Not signed in to OverDrive</source>
+        <translation>Not signed in to OverDrive</translation>
+    </message>
+    <message>
+        <source>OVERDRIVE ACCOUNT</source>
+        <translation>OVERDRIVE ACCOUNT</translation>
+    </message>
+    <message>
+        <source>PREFERENCES</source>
+        <translation>PREFERENCES</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Sign out</translation>
+    </message>
+    <message>
+        <source>With OverDrive, you can borrow books from your public library directly from your %1.</source>
+        <translation>With OverDrive, you can borrow books from your public library directly from your %1.</translation>
+    </message>
+</context>

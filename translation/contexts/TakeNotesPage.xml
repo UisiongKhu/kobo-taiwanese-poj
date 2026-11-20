@@ -1,0 +1,34 @@
+<context>
+    <name>TakeNotesPage</name>
+    <message>
+        <source>%1 is compatible with the %2</source>
+        <translation>%1 is compatible with the %2</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>%1 is compatible with the %2 Stylus</source>
+        <translation>%1 is compatible with the %2 Stylus</translation>
+    </message>
+    <message>
+        <source>Enhance your experience and annotate as you read. With the %1 Stylus, you can write notes in the margins, highlight, underline, and even create your own notebooks to capture all of your ideas.</source>
+        <translation>Enhance your experience and annotate as you read. With the %1 Stylus, you can write notes in the margins, highlight, underline, and even create your own notebooks to capture all of your ideas.</translation>
+    </message>
+    <message>
+        <source>Enhance your experience and annotate as you read. With the %1, you can write notes in the margins, highlight, underline, and even create your own notebooks to capture all of your ideas.</source>
+        <translation>Enhance your experience and annotate as you read. With the %1, you can write notes in the margins, highlight, underline, and even create your own notebooks to capture all of your ideas.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Take notes in your eBooks and PDFs</source>
+        <translation>Take notes in your eBooks and PDFs</translation>
+    </message>
+    <message>
+        <source>Underline, circle, or highlight with the %1 Stylus. When an idea sparks, write it down in the margins.</source>
+        <translation>Underline, circle, or highlight with the %1 Stylus. When an idea sparks, write it down in the margins.</translation>
+    </message>
+    <message>
+        <source>Underline, circle, or highlight with the %1. When an idea sparks, write it down in the margins.</source>
+        <translation>Underline, circle, or highlight with the %1. When an idea sparks, write it down in the margins.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

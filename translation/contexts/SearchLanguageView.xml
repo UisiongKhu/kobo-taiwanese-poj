@@ -1,0 +1,17 @@
+<context>
+    <name>SearchLanguageView</name>
+    <message numerus="yes">
+        <source>%n language(s) selected</source>
+        <translation>
+            <numerusform>%n language(s) selected</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Add to filters</source>
+        <translation>Add to filters</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+</context>

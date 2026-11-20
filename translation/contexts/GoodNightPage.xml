@@ -1,0 +1,23 @@
+<context>
+    <name>GoodNightPage</name>
+    <message>
+        <source>Keep your battery charged</source>
+        <translation>Keep your battery charged</translation>
+    </message>
+    <message>
+        <source>Sleep and power off</source>
+        <translation>Sleep and power off</translation>
+    </message>
+    <message>
+        <source>To put your eReader to sleep temporarily, press the power button. To power off for a longer period, press and hold for a few seconds.</source>
+        <translation>To put your eReader to sleep temporarily, press the power button. To power off for a longer period, press and hold for a few seconds.</translation>
+    </message>
+    <message>
+        <source>To put your eReader to sleep temporarily, pull the power slider to the right and release it quickly. To power off for a longer period, slide and hold for a few seconds.</source>
+        <translation>To put your eReader to sleep temporarily, pull the power slider to the right and release it quickly. To power off for a longer period, slide and hold for a few seconds.</translation>
+    </message>
+    <message>
+        <source>While you're not using your eReader, press the power button to put it to sleep. To turn it off completely, press and hold the button until you see "Powered off" on the screen. To charge the battery, insert your USB cable and connect to a power source.</source>
+        <translation>While you're not using your eReader, press the power button to put it to sleep. To turn it off completely, press and hold the button until you see "Powered off" on the screen. To charge the battery, insert your USB cable and connect to a power source.</translation>
+    </message>
+</context>

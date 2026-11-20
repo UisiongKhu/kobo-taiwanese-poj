@@ -1,0 +1,27 @@
+<context>
+    <name>MyWordsView</name>
+    <message>
+        <source>Build your own vocabulary list</source>
+        <translation>Build your own vocabulary list</translation>
+    </message>
+    <message>
+        <source>My Books</source>
+        <translation>My Books</translation>
+    </message>
+    <message>
+        <source>MyWordsView</source>
+        <translation>MyWordsView</translation>
+    </message>
+    <message>
+        <source>Sort: A-Z</source>
+        <translation>Sort: A-Z</translation>
+    </message>
+    <message>
+        <source>Sort: Recently added</source>
+        <translation>Sort: Recently added</translation>
+    </message>
+    <message>
+        <source>While reading, you can press and hold on unfamiliar words to read their definitions and add them to this list (so you don't forget them).</source>
+        <translation>While reading, you can press and hold on unfamiliar words to read their definitions and add them to this list (so you don't forget them).</translation>
+    </message>
+</context>

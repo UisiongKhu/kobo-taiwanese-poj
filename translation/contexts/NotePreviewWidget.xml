@@ -1,0 +1,11 @@
+<context>
+    <name>NotePreviewWidget</name>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>Note</source>
+        <translation>Note</translation>
+    </message>
+</context>

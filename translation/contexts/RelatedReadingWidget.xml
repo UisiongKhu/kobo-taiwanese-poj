@@ -1,0 +1,19 @@
+<context>
+    <name>RelatedReadingWidget</name>
+    <message>
+        <source>Next from the Series</source>
+        <translation>Next from the Series</translation>
+    </message>
+    <message>
+        <source>Recommended</source>
+        <translation>Recommended</translation>
+    </message>
+    <message>
+        <source>Related Reads</source>
+        <translation>Related Reads</translation>
+    </message>
+    <message>
+        <source>View all</source>
+        <translation>View all</translation>
+    </message>
+</context>

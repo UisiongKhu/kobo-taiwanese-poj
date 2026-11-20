@@ -1,0 +1,15 @@
+<context>
+    <name>KoboPlusDetailsWidget</name>
+    <message>
+        <source>Available with Kobo Plus Subscription  </source>
+        <translation>Available with Kobo Plus Subscription  </translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>See Publisher Price</source>
+        <translation>See Publisher Price</translation>
+    </message>
+</context>

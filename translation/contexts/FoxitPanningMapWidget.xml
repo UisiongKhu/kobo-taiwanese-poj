@@ -1,0 +1,11 @@
+<context>
+    <name>FoxitPanningMapWidget</name>
+    <message>
+        <source>Page: %1 of %2</source>
+        <translation>Page: %1 of %2</translation>
+    </message>
+    <message>
+        <source>Zoom: %1%</source>
+        <translation>Zoom: %1%</translation>
+    </message>
+</context>

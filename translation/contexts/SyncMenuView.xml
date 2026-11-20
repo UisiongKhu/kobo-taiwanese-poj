@@ -1,0 +1,71 @@
+<context>
+    <name>SyncMenuView</name>
+    <message>
+        <source>%0 %1.</source>
+        <translation>%0 %1.</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n article(s) added.</source>
+        <translation>
+            <numerusform>%n article(s) added.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n book(s) added.</source>
+        <translation>
+            <numerusform>%n book(s) added.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Cancel repair</source>
+        <translation>Cancel repair</translation>
+    </message>
+    <message>
+        <source>Cancel sync</source>
+        <translation>Cancel sync</translation>
+    </message>
+    <message>
+        <source>LAST SYNC: %1</source>
+        <translation>LAST SYNC: %1</translation>
+    </message>
+    <message>
+        <source>Repair complete. Hopefully this solved the issue.</source>
+        <translation>Repair complete. Hopefully this solved the issue.</translation>
+    </message>
+    <message>
+        <source>Retry sync</source>
+        <translation>Retry sync</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Sign in</translation>
+    </message>
+    <message>
+        <source>Sync complete.</source>
+        <translation>Sync complete.</translation>
+    </message>
+    <message>
+        <source>Sync complete. Sign in for extra features.</source>
+        <translation>Sync complete. Sign in for extra features.</translation>
+    </message>
+    <message>
+        <source>Sync Failed. No internet access.&lt;br&gt;&lt;br&gt;Please check your Wi Fi and try again.</source>
+        <translation>Sync Failed. No internet access.&lt;br&gt;&lt;br&gt;Please check your Wi Fi and try again.</translation>
+    </message>
+    <message>
+        <source>Sync Failed. Please try again.</source>
+        <translation>Sync Failed. Please try again.</translation>
+    </message>
+    <message>
+        <source>Sync now</source>
+        <translation>Sync now</translation>
+    </message>
+    <message>
+        <source>Sync to download new items and software updates.</source>
+        <translation>Sync to download new items and software updates.</translation>
+    </message>
+    <message>
+        <source>Unable to connect to Kobo services.&lt;br&gt;&lt;br&gt;Sync may not currently be available in your region</source>
+        <translation>Unable to connect to Kobo services.&lt;br&gt;&lt;br&gt;Sync may not currently be available in your region</translation>
+    </message>
+</context>

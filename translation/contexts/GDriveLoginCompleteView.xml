@@ -1,0 +1,19 @@
+<context>
+    <name>GDriveLoginCompleteView</name>
+    <message>
+        <source>eBooks and documents in your Google Drive folder will also now appear on your eReader under More &gt; My Google Drive. Once you download an item from My Google Drive, you'll find it under My Books.</source>
+        <translation>eBooks and documents in your Google Drive folder will also now appear on your eReader under More &gt; My Google Drive. Once you download an item from My Google Drive, you'll find it under My Books.</translation>
+    </message>
+    <message>
+        <source>If you make annotations in PDFs, we’ll sync them back to Google Drive.</source>
+        <translation>If you make annotations in PDFs, we’ll sync them back to Google Drive.</translation>
+    </message>
+    <message>
+        <source>You can now export notebooks from your eReader to Google Drive.</source>
+        <translation>You can now export notebooks from your eReader to Google Drive.</translation>
+    </message>
+    <message>
+        <source>Your Kobo eReader is now linked with Google Drive</source>
+        <translation>Your Kobo eReader is now linked with Google Drive</translation>
+    </message>
+</context>

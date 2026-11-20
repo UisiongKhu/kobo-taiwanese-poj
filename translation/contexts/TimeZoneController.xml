@@ -1,0 +1,11 @@
+<context>
+    <name>TimeZoneController</name>
+    <message>
+        <source>Set your time zone</source>
+        <translation>Set your time zone</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Settings</translation>
+    </message>
+</context>

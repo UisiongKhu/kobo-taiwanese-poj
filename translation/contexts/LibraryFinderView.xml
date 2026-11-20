@@ -1,0 +1,15 @@
+<context>
+    <name>LibraryFinderView</name>
+    <message>
+        <source>Before setting up your OverDrive account, please select the library you'd like to borrow from.</source>
+        <translation>Before setting up your OverDrive account, please select the library you'd like to borrow from.</translation>
+    </message>
+    <message>
+        <source>City, region, or library</source>
+        <translation>City, region, or library</translation>
+    </message>
+    <message>
+        <source>SUGGESTED LIBRARIES</source>
+        <translation>SUGGESTED LIBRARIES</translation>
+    </message>
+</context>

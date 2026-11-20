@@ -1,0 +1,63 @@
+<context>
+    <name>HighlightMenuController</name>
+    <message>
+        <source>Add note</source>
+        <translation>Add note</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete this markup?</source>
+        <translation>Are you sure you want to delete this markup?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Delete annotation</source>
+        <translation>Delete annotation</translation>
+    </message>
+    <message>
+        <source>Edit note</source>
+        <translation>Edit note</translation>
+    </message>
+    <message>
+        <source>Remove annotation</source>
+        <translation>Remove annotation</translation>
+    </message>
+    <message>
+        <source>Remove bookmark</source>
+        <translation>Remove bookmark</translation>
+    </message>
+    <message>
+        <source>Remove highlight</source>
+        <translation>Remove highlight</translation>
+    </message>
+    <message>
+        <source>Remove markup</source>
+        <translation>Remove markup</translation>
+    </message>
+    <message>
+        <source>Share on Facebook</source>
+        <translation>Share on Facebook</translation>
+    </message>
+    <message>
+        <source>Show in book</source>
+        <translation>Show in book</translation>
+    </message>
+    <message>
+        <source>This bookmark has a note attached to it. Are you sure you want to delete it?</source>
+        <translation>This bookmark has a note attached to it. Are you sure you want to delete it?</translation>
+    </message>
+    <message>
+        <source>This highlight has a note attached to it. Are you sure you want to delete it?</source>
+        <translation>This highlight has a note attached to it. Are you sure you want to delete it?</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>View details</translation>
+    </message>
+</context>

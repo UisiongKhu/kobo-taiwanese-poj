@@ -1,0 +1,43 @@
+<context>
+    <name>StoreVolumeListView</name>
+    <message>
+        <source>Filter: All books</source>
+        <translation>Filter: All books</translation>
+    </message>
+    <message>
+        <source>Filter: Eligible for promo code</source>
+        <translation>Filter: Eligible for promo code</translation>
+    </message>
+    <message>
+        <source>Filter: Kobo Plus</source>
+        <translation>Filter: Kobo Plus</translation>
+    </message>
+    <message>
+        <source>No Kobo Plus books available</source>
+        <translation>No Kobo Plus books available</translation>
+    </message>
+    <message>
+        <source>Remove filter</source>
+        <translation>Remove filter</translation>
+    </message>
+    <message>
+        <source>Renew subscription</source>
+        <translation>Renew subscription</translation>
+    </message>
+    <message>
+        <source>Similar to %1</source>
+        <translation>Similar to %1</translation>
+    </message>
+    <message>
+        <source>Start free trial</source>
+        <translation>Start free trial</translation>
+    </message>
+    <message>
+        <source>Sub-categories</source>
+        <translation>Sub-categories</translation>
+    </message>
+    <message>
+        <source>Upgrade</source>
+        <translation>Upgrade</translation>
+    </message>
+</context>

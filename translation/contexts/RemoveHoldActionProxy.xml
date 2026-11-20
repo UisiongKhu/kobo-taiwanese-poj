@@ -1,0 +1,27 @@
+<context>
+    <name>RemoveHoldActionProxy</name>
+    <message>
+        <source>Are you sure you want to remove this hold &lt;i&gt;%0&lt;/i&gt;?</source>
+        <translation>Are you sure you want to remove this hold &lt;i&gt;%0&lt;/i&gt;?</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Remove hold</source>
+        <translation>Remove hold</translation>
+    </message>
+    <message>
+        <source>Remove hold with OverDrive</source>
+        <translation>Remove hold with OverDrive</translation>
+    </message>
+    <message>
+        <source>Remove hold?</source>
+        <translation>Remove hold?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+</context>

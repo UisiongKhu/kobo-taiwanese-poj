@@ -1,0 +1,19 @@
+<context>
+    <name>IInkDeleteFolderItemController</name>
+    <message>
+        <source>Are you sure you want to delete the folder "%1"?&lt;br&gt;This will also delete the contents of the folder.</source>
+        <translation>Are you sure you want to delete the folder "%1"?&lt;br&gt;This will also delete the contents of the folder.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Delete Folder?</source>
+        <translation>Delete Folder?</translation>
+    </message>
+</context>

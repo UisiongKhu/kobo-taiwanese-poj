@@ -1,0 +1,19 @@
+<context>
+    <name>StoreListView</name>
+    <message>
+        <source>No Results</source>
+        <translation>No Results</translation>
+    </message>
+    <message>
+        <source>Please wait...</source>
+        <translation>Please wait...</translation>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+    <message>
+        <source>Sub-categories</source>
+        <translation>Sub-categories</translation>
+    </message>
+</context>

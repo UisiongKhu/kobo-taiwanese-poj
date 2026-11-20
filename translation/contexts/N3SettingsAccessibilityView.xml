@@ -1,0 +1,23 @@
+<context>
+    <name>N3SettingsAccessibilityView</name>
+    <message>
+        <source>A system update is required for early access to optional features like Read Aloud (text-to-speech), Display &amp; Text Size (large print), and Screen Reader.</source>
+        <translation>A system update is required for early access to optional features like Read Aloud (text-to-speech), Display &amp; Text Size (large print), and Screen Reader.</translation>
+    </message>
+    <message>
+        <source>Enable</source>
+        <translation>Enable</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>SYSTEM UPDATE REQUIRED</source>
+        <translation>SYSTEM UPDATE REQUIRED</translation>
+    </message>
+    <message>
+        <source>Update to enable accessibility features</source>
+        <translation>Update to enable accessibility features</translation>
+    </message>
+</context>

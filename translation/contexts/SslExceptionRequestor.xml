@@ -1,0 +1,19 @@
+<context>
+    <name>SslExceptionRequestor</name>
+    <message>
+        <source>Certificate is not trusted</source>
+        <translation>Certificate is not trusted</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Go Back</source>
+        <translation>Go Back</translation>
+    </message>
+    <message>
+        <source>The host %1:%2 uses an invalid security certificate. We cannot guarantee that your connection is secure. This may be caused by a server misconfiguration or something more serious like another site trying to impersonate %1.</source>
+        <translation>The host %1:%2 uses an invalid security certificate. We cannot guarantee that your connection is secure. This may be caused by a server misconfiguration or something more serious like another site trying to impersonate %1.</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>BookReviewAndRatingWidget</name>
+    <message>
+        <source>Did you enjoy reading?</source>
+        <translation>Did you enjoy reading?</translation>
+    </message>
+    <message>
+        <source>Write a review</source>
+        <translation>Write a review</translation>
+    </message>
+</context>

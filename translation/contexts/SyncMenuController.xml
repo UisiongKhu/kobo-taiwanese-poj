@@ -1,0 +1,19 @@
+<context>
+    <name>SyncMenuController</name>
+    <message>
+        <source>Hopefully this solved the issue you were experiencing. If it didn't, please visit the Help section for more suggestions.</source>
+        <translation>Hopefully this solved the issue you were experiencing. If it didn't, please visit the Help section for more suggestions.</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Repair complete</source>
+        <translation>Repair complete</translation>
+    </message>
+    <message>
+        <source>Your eReader is up to date!</source>
+        <translation>Your eReader is up to date!</translation>
+    </message>
+</context>

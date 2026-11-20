@@ -1,0 +1,19 @@
+<context>
+    <name>QuickTurnHelpDialog</name>
+    <message>
+        <source>Enhanced page-turn speed</source>
+        <translation>Enhanced page-turn speed</translation>
+    </message>
+    <message>
+        <source>Hold the bottom corner of your screen or a page-turn button to quickly flip through pages in either direction.</source>
+        <translation>Hold the bottom corner of your screen or a page-turn button to quickly flip through pages in either direction.</translation>
+    </message>
+    <message>
+        <source>Hold the bottom corner of your screen to quickly flip through pages in either direction.</source>
+        <translation>Hold the bottom corner of your screen to quickly flip through pages in either direction.</translation>
+    </message>
+    <message>
+        <source>OK, got it</source>
+        <translation>OK, got it</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>CategoryFeaturedListsMenuController</name>
+    <message>
+        <source>All books</source>
+        <translation>All books</translation>
+    </message>
+    <message>
+        <source>Eligible for promo code</source>
+        <translation>Eligible for promo code</translation>
+    </message>
+    <message>
+        <source>Top Picks</source>
+        <translation>Top Picks</translation>
+    </message>
+</context>

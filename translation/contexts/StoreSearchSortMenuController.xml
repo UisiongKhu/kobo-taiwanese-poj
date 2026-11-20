@@ -1,0 +1,31 @@
+<context>
+    <name>StoreSearchSortMenuController</name>
+    <message>
+        <source>Bestsellers</source>
+        <translation>Bestsellers</translation>
+    </message>
+    <message>
+        <source>Date: Newest to Oldest</source>
+        <translation>Date: Newest to Oldest</translation>
+    </message>
+    <message>
+        <source>Date: Oldest to Newest</source>
+        <translation>Date: Oldest to Newest</translation>
+    </message>
+    <message>
+        <source>Highest Rated</source>
+        <translation>Highest Rated</translation>
+    </message>
+    <message>
+        <source>Price: Low to High</source>
+        <translation>Price: Low to High</translation>
+    </message>
+    <message>
+        <source>Title: A to Z</source>
+        <translation>Title: A to Z</translation>
+    </message>
+    <message>
+        <source>Title: Z to A</source>
+        <translation>Title: Z to A</translation>
+    </message>
+</context>

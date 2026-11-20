@@ -1,0 +1,15 @@
+<context>
+    <name>MissingBooksRepairPage</name>
+    <message>
+        <source>If you're signed into the correct account and the issue persists, try repairing it. This refreshes all of your books. If you have a lot of books, this may take a while.</source>
+        <translation>If you're signed into the correct account and the issue persists, try repairing it. This refreshes all of your books. If you have a lot of books, this may take a while.</translation>
+    </message>
+    <message>
+        <source>Repair account</source>
+        <translation>Repair account</translation>
+    </message>
+    <message>
+        <source>Step 3. Repair your account</source>
+        <translation>Step 3. Repair your account</translation>
+    </message>
+</context>

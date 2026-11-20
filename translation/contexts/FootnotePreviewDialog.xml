@@ -1,0 +1,15 @@
+<context>
+    <name>FootnotePreviewDialog</name>
+    <message>
+        <source>Close</source>
+        <translation>Close</translation>
+    </message>
+    <message>
+        <source>Footnote preview</source>
+        <translation>Footnote preview</translation>
+    </message>
+    <message>
+        <source>See more</source>
+        <translation>See more</translation>
+    </message>
+</context>

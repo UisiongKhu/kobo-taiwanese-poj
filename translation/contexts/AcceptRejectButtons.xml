@@ -1,0 +1,11 @@
+<context>
+    <name>AcceptRejectButtons</name>
+    <message>
+        <source>Accept</source>
+        <translation>Hó</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Chhú siau</translation>
+    </message>
+</context>

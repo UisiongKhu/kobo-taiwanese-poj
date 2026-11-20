@@ -1,0 +1,63 @@
+<context>
+    <name>DropboxView</name>
+    <message>
+        <source>Add eBooks and documents to your eReader with a free Dropbox account.</source>
+        <translation>Add eBooks and documents to your eReader with a free Dropbox account.</translation>
+    </message>
+    <message>
+        <source>Date added</source>
+        <translation>Date added</translation>
+    </message>
+    <message>
+        <source>File size</source>
+        <translation>File size</translation>
+    </message>
+    <message>
+        <source>File type</source>
+        <translation>File type</translation>
+    </message>
+    <message>
+        <source>Files in My Dropbox</source>
+        <translation>Files in My Dropbox</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>Get Started</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>Library</translation>
+    </message>
+    <message>
+        <source>My Dropbox</source>
+        <translation>My Dropbox</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Name</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Refresh</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message>
+        <source>Sync eBooks and documents to your eReader with a free Dropbox account.</source>
+        <translation>Sync eBooks and documents to your eReader with a free Dropbox account.</translation>
+    </message>
+    <message>
+        <source>There are currently no files in your Dropbox folder.</source>
+        <translation>There are currently no files in your Dropbox folder.</translation>
+    </message>
+    <message>
+        <source>To add eBooks or documents to Dropbox, visit dropbox.com on your phone or computer and drag items into Dropbox &gt; Apps &gt; Rakuten Kobo.</source>
+        <translation>To add eBooks or documents to Dropbox, visit dropbox.com on your phone or computer and drag items into Dropbox &gt; Apps &gt; Rakuten Kobo.</translation>
+    </message>
+    <message>
+        <source>You have no files in this folder.</source>
+        <translation>You have no files in this folder.</translation>
+    </message>
+</context>

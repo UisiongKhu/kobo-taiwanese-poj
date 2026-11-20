@@ -1,0 +1,11 @@
+<context>
+    <name>SubscriptionCancelledDialogWidget</name>
+    <message>
+        <source>Buy now</source>
+        <translation>Buy now</translation>
+    </message>
+    <message>
+        <source>Redeem points</source>
+        <translation>Redeem points</translation>
+    </message>
+</context>

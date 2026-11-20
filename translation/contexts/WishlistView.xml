@@ -1,0 +1,67 @@
+<context>
+    <name>WishlistView</name>
+    <message numerus="yes">
+        <source>%n book(s)</source>
+        <translation>
+            <numerusform>%n book(s)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Browse</source>
+        <translation>Browse</translation>
+    </message>
+    <message>
+        <source>Filter: %0</source>
+        <translation>Filter: %0</translation>
+    </message>
+    <message>
+        <source>Good news!</source>
+        <translation>Good news!</translation>
+    </message>
+    <message>
+        <source>My Wishlist</source>
+        <translation>My Wishlist</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>On Sale</source>
+        <translation>On Sale</translation>
+    </message>
+    <message>
+        <source>Sorry, this item is no longer available.</source>
+        <translation>Sorry, this item is no longer available.</translation>
+    </message>
+    <message>
+        <source>Sorry, we can't find any books with those filters.</source>
+        <translation>Sorry, we can't find any books with those filters.</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message numerus="yes">
+        <source>There are %n books in your Wishlist that are included with your Kobo Plus subscription. Add them to your books to get full access.</source>
+        <translation>
+            <numerusform>There are %n books in your Wishlist that are included with your Kobo Plus subscription. Add them to your books to get full access.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>To pre-order this book, visit www.kobo.com.</source>
+        <translation>To pre-order this book, visit www.kobo.com.</translation>
+    </message>
+    <message>
+        <source>You can add items to it from the catalogue any time.</source>
+        <translation>You can add items to it from the catalogue any time.</translation>
+    </message>
+    <message>
+        <source>You can add items to it from the Kobo catalogue any time.</source>
+        <translation>You can add items to it from the Kobo catalogue any time.</translation>
+    </message>
+    <message>
+        <source>Your Wishlist is empty</source>
+        <translation>Your Wishlist is empty</translation>
+    </message>
+</context>

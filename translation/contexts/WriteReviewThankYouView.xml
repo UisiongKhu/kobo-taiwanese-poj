@@ -1,0 +1,23 @@
+<context>
+    <name>WriteReviewThankYouView</name>
+    <message>
+        <source>Rate other books you’ve read</source>
+        <translation>Rate other books you’ve read</translation>
+    </message>
+    <message>
+        <source>Rate:</source>
+        <translation>Rate:</translation>
+    </message>
+    <message>
+        <source>Thank you for your review</source>
+        <translation>Thank you for your review</translation>
+    </message>
+    <message>
+        <source>Write a review</source>
+        <translation>Write a review</translation>
+    </message>
+    <message>
+        <source>Your review will be submitted the next time you sync. We’ll email you once we’ve published it, and you’ll be able to share it with friends.</source>
+        <translation>Your review will be submitted the next time you sync. We’ll email you once we’ve published it, and you’ll be able to share it with friends.</translation>
+    </message>
+</context>

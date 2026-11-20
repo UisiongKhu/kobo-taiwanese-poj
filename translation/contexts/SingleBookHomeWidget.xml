@@ -1,0 +1,37 @@
+<context>
+    <name>SingleBookHomeWidget</name>
+    <message>
+        <source>%0h %1m left</source>
+        <translation>%0h %1m left</translation>
+    </message>
+    <message>
+        <source>%1% Played</source>
+        <translation>%1% Played</translation>
+    </message>
+    <message>
+        <source>%1% Read</source>
+        <translation>%1% Read</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n hour(s) to go</source>
+        <translation>
+            <numerusform>%n hour(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n min(s) to go</source>
+        <translation>
+            <numerusform>%n min(s) to go</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%nm left</source>
+        <translation>
+            <numerusform>%nm left</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Preview</source>
+        <translation>Preview</translation>
+    </message>
+</context>

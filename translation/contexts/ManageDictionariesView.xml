@@ -1,0 +1,11 @@
+<context>
+    <name>ManageDictionariesView</name>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+</context>

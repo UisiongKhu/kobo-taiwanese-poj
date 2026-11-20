@@ -1,0 +1,11 @@
+<context>
+    <name>MissingBooksIntroPage</name>
+    <message>
+        <source>If you think there are purchased books missing from your My Books section, please try the following steps in order. Swipe to the next page to get started.</source>
+        <translation>If you think there are purchased books missing from your My Books section, please try the following steps in order. Swipe to the next page to get started.</translation>
+    </message>
+    <message>
+        <source>Troubleshooting missing books</source>
+        <translation>Troubleshooting missing books</translation>
+    </message>
+</context>

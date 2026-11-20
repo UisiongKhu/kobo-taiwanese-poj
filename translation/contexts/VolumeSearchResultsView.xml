@@ -1,0 +1,11 @@
+<context>
+    <name>VolumeSearchResultsView</name>
+    <message>
+        <source>Sorry, we can’t suggest anything. &lt;br&gt;Remove filters or try different search term.</source>
+        <translation>Sorry, we can’t suggest anything. &lt;br&gt;Remove filters or try different search term.</translation>
+    </message>
+    <message>
+        <source>We didn't find any results.&lt;br&gt;Try a new search term.</source>
+        <translation>We didn't find any results.&lt;br&gt;Try a new search term.</translation>
+    </message>
+</context>

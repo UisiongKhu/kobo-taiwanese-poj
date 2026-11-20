@@ -1,0 +1,11 @@
+<context>
+    <name>AddToCollectionDialog</name>
+    <message>
+        <source>Add to collection</source>
+        <translation>Add to collection</translation>
+    </message>
+    <message>
+        <source>New collection</source>
+        <translation>New collection</translation>
+    </message>
+</context>

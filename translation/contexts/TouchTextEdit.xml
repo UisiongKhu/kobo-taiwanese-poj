@@ -1,0 +1,19 @@
+<context>
+    <name>TouchTextEdit</name>
+    <message>
+        <source>%1/%2</source>
+        <translation>%1/%2</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n MORE CHARACTER(S) REQUIRED</source>
+        <translation>
+            <numerusform>%n MORE CHARACTER(S) REQUIRED</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>MINIMUM %n CHARACTER(S)</source>
+        <translation>
+            <numerusform>MINIMUM %n CHARACTER(S)</numerusform>
+        </translation>
+    </message>
+</context>

@@ -1,0 +1,27 @@
+<context>
+    <name>SkipWifiSetupDialog</name>
+    <message>
+        <source>Can't connect</source>
+        <translation>Can't connect</translation>
+    </message>
+    <message>
+        <source>Go back</source>
+        <translation>Go back</translation>
+    </message>
+    <message>
+        <source>It looks like kobo.com or your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;You can skip setup, but some features like Store and Sync support will not be available until you sign in. You can sign in later in More &gt; Settings &gt; Accounts.</source>
+        <translation>It looks like kobo.com or your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;You can skip setup, but some features like Store and Sync support will not be available until you sign in. You can sign in later in More &gt; Settings &gt; Accounts.</translation>
+    </message>
+    <message>
+        <source>It looks like your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;You can skip setup, but some features like Store and Sync support will not be available until you sign in. You can sign in later in More &gt; Settings &gt; Accounts.</source>
+        <translation>It looks like your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;You can skip setup, but some features like Store and Sync support will not be available until you sign in. You can sign in later in More &gt; Settings &gt; Accounts.</translation>
+    <extracomment>4.43.23418</extracomment></message>
+    <message>
+        <source>Retry</source>
+        <translation>Retry</translation>
+    </message>
+    <message>
+        <source>Skip Wi Fi Setup</source>
+        <translation>Skip Wi Fi Setup</translation>
+    </message>
+</context>

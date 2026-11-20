@@ -1,0 +1,19 @@
+<context>
+    <name>FindABookPage</name>
+    <message>
+        <source>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse our eBook catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on kobo.com, bol.com, or in one of our apps.</source>
+        <translation>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse our eBook catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on kobo.com, bol.com, or in one of our apps.</translation>
+    </message>
+    <message>
+        <source>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse our eBook catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on walmart.com or in one of our apps.</source>
+        <translation>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse our eBook catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on walmart.com or in one of our apps.</translation>
+    </message>
+    <message>
+        <source>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse the Kobo catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on kobo.com or in one of our apps.</source>
+        <translation>&lt;img src=":/images/fte/quicktour_texticon_search.png" /&gt; Search or browse the Kobo catalogue from your eReader. Purchase books right away with a credit card or add them to your Wishlist. You can also browse and purchase books on kobo.com or in one of our apps.</translation>
+    </message>
+    <message>
+        <source>Find your next great read</source>
+        <translation>Find your next great read</translation>
+    </message>
+</context>

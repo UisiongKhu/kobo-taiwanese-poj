@@ -1,0 +1,15 @@
+<context>
+    <name>GetTestsCommand</name>
+    <message>
+        <source>Biography</source>
+        <translation>Biography</translation>
+    </message>
+    <message>
+        <source>Fiction</source>
+        <translation>Fiction</translation>
+    </message>
+    <message>
+        <source>Romance</source>
+        <translation>Romance</translation>
+    </message>
+</context>

@@ -1,0 +1,27 @@
+<context>
+    <name>WirelessNetworksView</name>
+    <message>
+        <source>Add network</source>
+        <translation>Add network</translation>
+    </message>
+    <message>
+        <source>Connecting...</source>
+        <translation>Connecting...</translation>
+    </message>
+    <message>
+        <source>No Wi Fi networks found.</source>
+        <translation>No Wi Fi networks found.</translation>
+    </message>
+    <message>
+        <source>Re-scan</source>
+        <translation>Re-scan</translation>
+    </message>
+    <message>
+        <source>Scanning for networks...</source>
+        <translation>Scanning for networks...</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Skip</translation>
+    </message>
+</context>

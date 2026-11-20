@@ -1,0 +1,23 @@
+<context>
+    <name>AddLibraryView</name>
+    <message>
+        <source>Add a library card</source>
+        <translation>Add a library card</translation>
+    </message>
+    <message>
+        <source>Need a library card?</source>
+        <translation>Need a library card?</translation>
+    </message>
+    <message>
+        <source>Not now</source>
+        <translation>Not now</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Sign in</translation>
+    </message>
+    <message>
+        <source>To borrow books from %1 on your eReader, sign in with a valid library card.</source>
+        <translation>To borrow books from %1 on your eReader, sign in with a valid library card.</translation>
+    </message>
+</context>

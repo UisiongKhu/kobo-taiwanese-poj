@@ -1,0 +1,23 @@
+<context>
+    <name>SearchResultsView</name>
+    <message>
+        <source>0 results found.&lt;br&gt;Please try a different search term.</source>
+        <translation>0 results found.&lt;br&gt;Please try a different search term.</translation>
+    </message>
+    <message>
+        <source>OTHER SUGGESTIONS</source>
+        <translation>OTHER SUGGESTIONS</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>Search results</source>
+        <translation>Search results</translation>
+    </message>
+    <message>
+        <source>Searching. Please wait...</source>
+        <translation>Searching. Please wait...</translation>
+    </message>
+</context>

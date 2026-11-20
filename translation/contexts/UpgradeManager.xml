@@ -1,0 +1,63 @@
+<context>
+    <name>UpgradeManager</name>
+    <message>
+        <source>A new version of your eReader's software is ready to be installed.</source>
+        <translation>A new version of your eReader's software is ready to be installed.</translation>
+    </message>
+    <message>
+        <source>Battery too low to install update</source>
+        <translation>Battery too low to install update</translation>
+    </message>
+    <message>
+        <source>Download</source>
+        <translation>Download</translation>
+    </message>
+    <message>
+        <source>In order to complete this sync, a new version of your eReader's software must be installed.</source>
+        <translation>In order to complete this sync, a new version of your eReader's software must be installed.</translation>
+    </message>
+    <message>
+        <source>In order to update your software, your battery must be above %1%. Please connect your eReader to a power source.</source>
+        <translation>In order to update your software, your battery must be above %1%. Please connect your eReader to a power source.</translation>
+    </message>
+    <message>
+        <source>Ok</source>
+        <translation>Ok</translation>
+    </message>
+    <message>
+        <source>Please remove some books or dictionaries to make space for this update to complete.</source>
+        <translation>Please remove some books or dictionaries to make space for this update to complete.</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Skip</translation>
+    </message>
+    <message>
+        <source>Unable to complete update</source>
+        <translation>Unable to complete update</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Update available</translation>
+    </message>
+    <message>
+        <source>Update later</source>
+        <translation>Update later</translation>
+    </message>
+    <message>
+        <source>Update now</source>
+        <translation>Update now</translation>
+    </message>
+    <message>
+        <source>Update ready</source>
+        <translation>Update ready</translation>
+    </message>
+    <message>
+        <source>Update required</source>
+        <translation>Update required</translation>
+    </message>
+    <message>
+        <source>Your %1 eReader works best when software is up to date. Find out &lt;i&gt;&lt;a href='openReleaseNotes'&gt;What's New&lt;/a&gt;&lt;/i&gt;.</source>
+        <translation>Your %1 eReader works best when software is up to date. Find out &lt;i&gt;&lt;a href='openReleaseNotes'&gt;What's New&lt;/a&gt;&lt;/i&gt;.</translation>
+    </message>
+</context>

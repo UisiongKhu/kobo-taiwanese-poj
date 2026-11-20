@@ -1,0 +1,31 @@
+<context>
+    <name>SyncManagerErrorProxy</name>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Oops, you don't have enough space left to finish your update. Try deleting some books to make more room.</source>
+        <translation>Oops, you don't have enough space left to finish your update. Try deleting some books to make more room.</translation>
+    </message>
+    <message>
+        <source>Something happened to your Wi&amp;nbsp;Fi connection and we couldn't completely sync your eReader. Please check your Wi&amp;nbsp;Fi and try again.</source>
+        <translation>Something happened to your Wi&amp;nbsp;Fi connection and we couldn't completely sync your eReader. Please check your Wi&amp;nbsp;Fi and try again.</translation>
+    </message>
+    <message>
+        <source>Something went wrong and we couldn't completely sync your eReader. Please try again.</source>
+        <translation>Something went wrong and we couldn't completely sync your eReader. Please try again.</translation>
+    </message>
+    <message>
+        <source>Sync failed</source>
+        <translation>Sync failed</translation>
+    </message>
+    <message>
+        <source>Unable to connect to %1 services.&lt;br&gt;&lt;br&gt;Sync may not currently be available in your region</source>
+        <translation>Unable to connect to %1 services.&lt;br&gt;&lt;br&gt;Sync may not currently be available in your region</translation>
+    </message>
+    <message>
+        <source>Your eReader is Full</source>
+        <translation>Your eReader is Full</translation>
+    </message>
+</context>

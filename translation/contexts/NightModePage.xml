@@ -1,0 +1,31 @@
+<context>
+    <name>NightModePage</name>
+    <message>
+        <source>%1 adjusts the screen’s light colour according to the time of day, which can help you fall asleep more easily if you read before bed.</source>
+        <translation>%1 adjusts the screen’s light colour according to the time of day, which can help you fall asleep more easily if you read before bed.</translation>
+    </message>
+    <message>
+        <source>Go easy on your eyes</source>
+        <translation>Go easy on your eyes</translation>
+    </message>
+    <message>
+        <source>Read at night</source>
+        <translation>Read at night</translation>
+    </message>
+    <message>
+        <source>Tap the center of the screen, then the light icon, to adjust the brightness to your preferred level.</source>
+        <translation>Tap the center of the screen, then the light icon, to adjust the brightness to your preferred level.</translation>
+    </message>
+    <message>
+        <source>To turn on the light, press the button next to the power slider. Tap the &lt;img src="%1" /&gt; light icon on the screen to adjust brightness. Press the button again to turn the light off.</source>
+        <translation>To turn on the light, press the button next to the power slider. Tap the &lt;img src="%1" /&gt; light icon on the screen to adjust brightness. Press the button again to turn the light off.</translation>
+    </message>
+    <message>
+        <source>While reading, scroll up or down on the left side of the screen to adjust the brightness to your preferred level.</source>
+        <translation>While reading, scroll up or down on the left side of the screen to adjust the brightness to your preferred level.</translation>
+    </message>
+    <message>
+        <source>Your eReader senses how much light is available, and will automatically adjust the brightness level for you. %1 also adjusts the screen's light colour according to the time of day, which can help you fall asleep more easily if you read before bed.</source>
+        <translation>Your eReader senses how much light is available, and will automatically adjust the brightness level for you. %1 also adjusts the screen's light colour according to the time of day, which can help you fall asleep more easily if you read before bed.</translation>
+    </message>
+</context>

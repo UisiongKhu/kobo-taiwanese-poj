@@ -1,0 +1,11 @@
+<context>
+    <name>FindReadHomeWidget</name>
+    <message>
+        <source>GET %1 OFF YOUR FIRST eBOOK</source>
+        <translation>GET %1 OFF YOUR FIRST eBOOK</translation>
+    </message>
+    <message>
+        <source>Need something to read?</source>
+        <translation>Need something to read?</translation>
+    </message>
+</context>

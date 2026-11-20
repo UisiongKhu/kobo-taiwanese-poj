@@ -1,0 +1,37 @@
+<context>
+    <name>ManageBooksController</name>
+    <message numerus="yes">
+        <source>%n book(s) added to %1.</source>
+        <translation>
+            <numerusform>%n book(s) added to %1.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n book(s) marked as finished.</source>
+        <translation>
+            <numerusform>%n book(s) marked as finished.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n book(s) marked as unread.</source>
+        <translation>
+            <numerusform>%n book(s) marked as unread.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n book(s) removed.</source>
+        <translation>
+            <numerusform>%n book(s) removed.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n download(s) removed.</source>
+        <translation>
+            <numerusform>%n download(s) removed.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Manage Books</source>
+        <translation>Manage Books</translation>
+    </message>
+</context>

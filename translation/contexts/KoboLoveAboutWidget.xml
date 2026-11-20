@@ -1,0 +1,15 @@
+<context>
+    <name>KoboLoveAboutWidget</name>
+    <message>
+        <source>or </source>
+        <translation>or </translation>
+    </message>
+    <message>
+        <source>Redeem %0 Kobo Super Points</source>
+        <translation>Redeem %0 Kobo Super Points</translation>
+    </message>
+    <message>
+        <source>Upgrade %0/year</source>
+        <translation>Upgrade %0/year</translation>
+    </message>
+</context>

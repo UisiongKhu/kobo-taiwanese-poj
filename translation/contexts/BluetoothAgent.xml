@@ -1,0 +1,39 @@
+<context>
+    <name>BluetoothAgent</name>
+    <message>
+        <source>"%0" wants to pair with your eReader.</source>
+        <translation>"%0" wants to pair with your eReader.</translation>
+    </message>
+    <message>
+        <source>%0 wants to authorize a service (%1)</source>
+        <translation>%0 wants to authorize a service (%1)</translation>
+    </message>
+    <message>
+        <source>Authorize pairing request?</source>
+        <translation>Authorize pairing request?</translation>
+    </message>
+    <message>
+        <source>Authorize?</source>
+        <translation>Authorize?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Confirm bluetooth connection</source>
+        <translation>Confirm bluetooth connection</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Please confirm that %0 is the code shown on "%1".</source>
+        <translation>Please confirm that %0 is the code shown on "%1".</translation>
+    </message>
+    <message>
+        <source>Please type %0 on "%1", followed by the return or enter key.</source>
+        <translation>Please type %0 on "%1", followed by the return or enter key.</translation>
+    </message>
+</context>

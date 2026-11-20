@@ -1,0 +1,47 @@
+<context>
+    <name>ReadingMenuInfoPage</name>
+    <message>
+        <source>Access other tools and settings</source>
+        <translation>Access other tools and settings</translation>
+    </message>
+    <message>
+        <source>Annotations</source>
+        <translation>Annotations</translation>
+    </message>
+    <message>
+        <source>Brightness</source>
+        <translation>Brightness</translation>
+    </message>
+    <message>
+        <source>Change the font size or style</source>
+        <translation>Change the font size or style</translation>
+    </message>
+    <message>
+        <source>Chapter Skip</source>
+        <translation>Chapter Skip</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Done</translation>
+    </message>
+    <message>
+        <source>Just in case you're not familiar with the menu icons, here's a quick overview.</source>
+        <translation>Just in case you're not familiar with the menu icons, here's a quick overview.</translation>
+    </message>
+    <message>
+        <source>Reading menu</source>
+        <translation>Reading menu</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Settings</translation>
+    </message>
+    <message>
+        <source>Table of Contents</source>
+        <translation>Table of Contents</translation>
+    </message>
+    <message>
+        <source>Zoom in and out of images</source>
+        <translation>Zoom in and out of images</translation>
+    </message>
+</context>

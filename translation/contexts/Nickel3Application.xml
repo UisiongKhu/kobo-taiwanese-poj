@@ -1,0 +1,35 @@
+<context>
+    <name>Nickel3Application</name>
+    <message>
+        <source>Critical Error</source>
+        <translation>Critical Error</translation>
+    </message>
+    <message>
+        <source>Ok, got it</source>
+        <translation>Ok, got it</translation>
+    </message>
+    <message>
+        <source>Please recharge the stylus battery soon.</source>
+        <translation>Please recharge the stylus battery soon.</translation>
+    </message>
+    <message>
+        <source>Please recharge/replace the battery soon.</source>
+        <translation>Please recharge/replace the battery soon.</translation>
+    </message>
+    <message>
+        <source>Please replace the stylus battery soon.</source>
+        <translation>Please replace the stylus battery soon.</translation>
+    </message>
+    <message>
+        <source>Replace your stylus tip</source>
+        <translation>Replace your stylus tip</translation>
+    </message>
+    <message>
+        <source>Stylus battery is low</source>
+        <translation>Stylus battery is low</translation>
+    </message>
+    <message>
+        <source>Your stylus tip has worn out and should be replaced.</source>
+        <translation>Your stylus tip has worn out and should be replaced.</translation>
+    </message>
+</context>

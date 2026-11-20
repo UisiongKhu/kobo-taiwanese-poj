@@ -1,0 +1,15 @@
+<context>
+    <name>FTEParentalControlsView</name>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Set parental controls</source>
+        <translation>Set parental controls</translation>
+    </message>
+    <message>
+        <source>You can also set controls later in &lt;b&gt;More - Settings - Accounts.&lt;/b&gt;</source>
+        <translation>You can also set controls later in &lt;b&gt;More - Settings - Accounts.&lt;/b&gt;</translation>
+    </message>
+</context>

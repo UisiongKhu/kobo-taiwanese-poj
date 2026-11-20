@@ -1,0 +1,56 @@
+<context>
+    <name>SelectionMenuController</name>
+    <message>
+        <source>Add Note</source>
+        <translation>Add Note</translation>
+    </message>
+    <message>
+        <source>Back</source>
+        <translation>Back</translation>
+    </message>
+    <message>
+        <source>Delete Annotation</source>
+        <translation>Delete Annotation</translation>
+    </message>
+    <message>
+        <source>Edit Note</source>
+        <translation>Edit Note</translation>
+    </message>
+    <message>
+        <source>Highlight</source>
+        <translation>Highlight</translation>
+    </message>
+    <message>
+        <source>Remove Highlight</source>
+        <translation>Remove Highlight</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>Search Baidu</source>
+        <translation>Search Baidu</translation>
+    </message>
+    <message>
+        <source>Search Google</source>
+        <translation>Search Google</translation>
+    </message>
+    <message>
+        <source>Search in book</source>
+        <translation>Search in book</translation>
+    </message>
+    <message>
+        <source>Search the web</source>
+        <translation>Search the web</translation>
+        <extracomment>4.45.23640</extracomment>
+    </message>
+    <message>
+        <source>Search Wikipedia</source>
+        <translation>Search Wikipedia</translation>
+    </message>
+    <message>
+        <source>Undo Highlight</source>
+        <translation>Undo Highlight</translation>
+    </message>
+</context>

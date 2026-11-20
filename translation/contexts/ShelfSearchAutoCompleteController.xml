@@ -1,0 +1,11 @@
+<context>
+    <name>ShelfSearchAutoCompleteController</name>
+    <message>
+        <source>Search Library</source>
+        <translation>Search Library</translation>
+    </message>
+    <message>
+        <source>title, author, or series</source>
+        <translation>title, author, or series</translation>
+    </message>
+</context>

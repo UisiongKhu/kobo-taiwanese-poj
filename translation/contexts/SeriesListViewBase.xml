@@ -1,0 +1,43 @@
+<context>
+    <name>SeriesListViewBase</name>
+    <message>
+        <source>Add eBooks from your computer by connecting with the USB cable.</source>
+        <translation>Add eBooks from your computer by connecting with the USB cable.</translation>
+    </message>
+    <message>
+        <source>Here's where you'll find all your Series. Looking for something to read?</source>
+        <translation>Here's where you'll find all your Series. Looking for something to read?</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>Library</translation>
+    </message>
+    <message>
+        <source>My Books</source>
+        <translation>My Books</translation>
+    </message>
+    <message>
+        <source>Number of books</source>
+        <translation>Number of books</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+    <message>
+        <source>Series Title</source>
+        <translation>Series Title</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Sort: %0</translation>
+    </message>
+    <message>
+        <source>You have no series yet</source>
+        <translation>You have no series yet</translation>
+    </message>
+</context>

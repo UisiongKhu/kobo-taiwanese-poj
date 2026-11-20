@@ -1,0 +1,151 @@
+<context>
+    <name>BackgroundOptionsWidget</name>
+    <message>
+        <source>Calligraphy</source>
+        <translation>Calligraphy</translation>
+    </message>
+    <message>
+        <source>Calligraphy Narrow</source>
+        <translation>Calligraphy Narrow</translation>
+    </message>
+    <message>
+        <source>Calligraphy Wide</source>
+        <translation>Calligraphy Wide</translation>
+    </message>
+    <message>
+        <source>Columns x3</source>
+        <translation>Columns x3</translation>
+    </message>
+    <message>
+        <source>Columns x4</source>
+        <translation>Columns x4</translation>
+    </message>
+    <message>
+        <source>Columns x5</source>
+        <translation>Columns x5</translation>
+    </message>
+    <message>
+        <source>Cornell</source>
+        <translation>Cornell</translation>
+    </message>
+    <message>
+        <source>Cornell Narrow</source>
+        <translation>Cornell Narrow</translation>
+    </message>
+    <message>
+        <source>Cornell Wide</source>
+        <translation>Cornell Wide</translation>
+    </message>
+    <message>
+        <source>Dots</source>
+        <translation>Dots</translation>
+    </message>
+    <message>
+        <source>Dots Narrow</source>
+        <translation>Dots Narrow</translation>
+    </message>
+    <message>
+        <source>Dots Wide</source>
+        <translation>Dots Wide</translation>
+    </message>
+    <message>
+        <source>Grid</source>
+        <translation>Grid</translation>
+    </message>
+    <message>
+        <source>Grid Wide</source>
+        <translation>Grid Wide</translation>
+    </message>
+    <message>
+        <source>Guitar Tabs</source>
+        <translation>Guitar Tabs</translation>
+    </message>
+    <message>
+        <source>Handwriting Mi Zi</source>
+        <translation>Handwriting Mi Zi</translation>
+    </message>
+    <message>
+        <source>Handwriting Tian Zi</source>
+        <translation>Handwriting Tian Zi</translation>
+    </message>
+    <message>
+        <source>Isometric Dot</source>
+        <translation>Isometric Dot</translation>
+    </message>
+    <message>
+        <source>Isometric Grid</source>
+        <translation>Isometric Grid</translation>
+    </message>
+    <message>
+        <source>Margin</source>
+        <translation>Margin</translation>
+    </message>
+    <message>
+        <source>Margin Narrow</source>
+        <translation>Margin Narrow</translation>
+    </message>
+    <message>
+        <source>Margin Wide</source>
+        <translation>Margin Wide</translation>
+    </message>
+    <message>
+        <source>Meal Planner</source>
+        <translation>Meal Planner</translation>
+    </message>
+    <message>
+        <source>Music</source>
+        <translation>Music</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>None</translation>
+    </message>
+    <message>
+        <source>Plan Daily</source>
+        <translation>Plan Daily</translation>
+    </message>
+    <message>
+        <source>Plan Monthly</source>
+        <translation>Plan Monthly</translation>
+    </message>
+    <message>
+        <source>Plan Weekly</source>
+        <translation>Plan Weekly</translation>
+    </message>
+    <message>
+        <source>Ruled</source>
+        <translation>Ruled</translation>
+    </message>
+    <message>
+        <source>Ruled Narrow</source>
+        <translation>Ruled Narrow</translation>
+    </message>
+    <message>
+        <source>Ruled Wide</source>
+        <translation>Ruled Wide</translation>
+    </message>
+    <message>
+        <source>Seyes</source>
+        <translation>Seyes</translation>
+    </message>
+    <message>
+        <source>Storyboard App</source>
+        <translation>Storyboard App</translation>
+    </message>
+    <message>
+        <source>Storyboard x1</source>
+        <translation>Storyboard x1</translation>
+    </message>
+    <message>
+        <source>Storyboard x2</source>
+        <translation>Storyboard x2</translation>
+    </message>
+    <message>
+        <source>Storyboard x4</source>
+        <translation>Storyboard x4</translation>
+    </message>
+    <message>
+        <source>To Do</source>
+        <translation>To Do</translation>
+    </message>
+</context>

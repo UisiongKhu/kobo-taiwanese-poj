@@ -1,0 +1,11 @@
+<context>
+    <name>MissingBooksHelpController</name>
+    <message>
+        <source>Are you sure you want to sign out?</source>
+        <translation>Are you sure you want to sign out?</translation>
+    </message>
+    <message>
+        <source>Troubleshooting missing books</source>
+        <translation>Troubleshooting missing books</translation>
+    </message>
+</context>

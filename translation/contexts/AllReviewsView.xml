@@ -1,0 +1,23 @@
+<context>
+    <name>AllReviewsView</name>
+    <message>
+        <source>Loading reviews...</source>
+        <translation>Loading reviews...</translation>
+    </message>
+    <message>
+        <source>Sort: Highest rated</source>
+        <translation>Sort: Highest rated</translation>
+    </message>
+    <message>
+        <source>Sort: Lowest rated</source>
+        <translation>Sort: Lowest rated</translation>
+    </message>
+    <message>
+        <source>Sort: Most helpful</source>
+        <translation>Sort: Most helpful</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+</context>

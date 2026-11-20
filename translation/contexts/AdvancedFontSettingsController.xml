@@ -1,0 +1,11 @@
+<context>
+    <name>AdvancedFontSettingsController</name>
+    <message>
+        <source>Advanced</source>
+        <translation>Advanced</translation>
+    </message>
+    <message>
+        <source>Font Settings</source>
+        <translation>Font Settings</translation>
+    </message>
+</context>

@@ -1,0 +1,51 @@
+<context>
+    <name>BluetoothDevicesWidget</name>
+    <message>
+        <source>:/images/spinner/spinner_medium.mng</source>
+        <translation>:/images/spinner/spinner_medium.mng</translation>
+    </message>
+    <message>
+        <source>Authentication Failed</source>
+        <translation>Authentication Failed</translation>
+    </message>
+    <message>
+        <source>Connected</source>
+        <translation>Connected</translation>
+    </message>
+    <message>
+        <source>Connected As Audio</source>
+        <translation>Connected As Audio</translation>
+    </message>
+    <message>
+        <source>Connecting To Audio...</source>
+        <translation>Connecting To Audio...</translation>
+    </message>
+    <message>
+        <source>Connecting...</source>
+        <translation>Connecting...</translation>
+    </message>
+    <message>
+        <source>Connection Failed</source>
+        <translation>Connection Failed</translation>
+    </message>
+    <message>
+        <source>Could Not Connect To Audio</source>
+        <translation>Could Not Connect To Audio</translation>
+    </message>
+    <message>
+        <source>Disconnecting...</source>
+        <translation>Disconnecting...</translation>
+    </message>
+    <message>
+        <source>Forgetting...</source>
+        <translation>Forgetting...</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>Saved</translation>
+    </message>
+    <message>
+        <source>Saved, Available</source>
+        <translation>Saved, Available</translation>
+    </message>
+</context>

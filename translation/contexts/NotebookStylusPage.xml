@@ -1,0 +1,15 @@
+<context>
+    <name>NotebookStylusPage</name>
+    <message>
+        <source>Highlight and erase with %1 shortcuts</source>
+        <translation>Highlight and erase with %1 shortcuts</translation>
+    <extracomment>4.43.23418</extracomment></message>
+    <message>
+        <source>Highlight and erase with %1 Stylus shortcuts</source>
+        <translation>Highlight and erase with %1 Stylus shortcuts</translation>
+    </message>
+    <message>
+        <source>Hold down the button near the stylus tip to quickly switch to highlighter mode, and the button towards the back to erase.</source>
+        <translation>Hold down the button near the stylus tip to quickly switch to highlighter mode, and the button towards the back to erase.</translation>
+    </message>
+</context>

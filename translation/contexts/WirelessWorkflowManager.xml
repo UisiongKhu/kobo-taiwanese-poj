@@ -1,0 +1,92 @@
+<context>
+    <name>WirelessWorkflowManager</name>
+    <message>
+        <source>Can't connect</source>
+        <translation>Can't connect</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Cancel Sync?</source>
+        <translation>Cancel Sync?</translation>
+    </message>
+    <message>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Go back</source>
+        <translation>Go back</translation>
+    </message>
+    <message>
+        <source>Hotspot detected</source>
+        <translation>Hotspot detected</translation>
+    </message>
+    <message>
+        <source>It looks like kobo.com or your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;Would you like to retry?</source>
+        <translation>It looks like kobo.com or your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;Would you like to retry?</translation>
+    </message>
+    <message>
+        <source>It looks like the network you have selected is a public hotspot.
+
+Would you like to continue?</source>
+        <translation>It looks like the network you have selected is a public hotspot.
+
+Would you like to continue?</translation>
+    </message>
+    <message>
+        <source>It looks like your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;Would you like to retry?</source>
+        <translation>It looks like your Internet connection is currently unavailable.&lt;br&gt;&lt;br&gt;Would you like to retry?</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Low Battery</source>
+        <translation>Low Battery</translation>
+    </message>
+    <message>
+        <source>Network Error</source>
+        <translation>Network Error</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Oops, something happened to your internet connection. Please check your connection and try again.</source>
+        <translation>Oops, something happened to your internet connection. Please check your connection and try again.</translation>
+    </message>
+    <message>
+        <source>Retry</source>
+        <translation>Retry</translation>
+    </message>
+    <message>
+        <source>Turning off Wi-Fi will stop your eReader from syncing. Do you want to continue?</source>
+        <translation>Turning off Wi-Fi will stop your eReader from syncing. Do you want to continue?</translation>
+    </message>
+    <message>
+        <source>Wi Fi is currently disabled</source>
+        <translation>Wi Fi is currently disabled</translation>
+    </message>
+    <message>
+        <source>Would you like to enable Wi Fi and connect to the Internet?</source>
+        <translation>Would you like to enable Wi Fi and connect to the Internet?</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+    <message>
+        <source>Your eReader is low on power and can't connect to wireless networks at this time. Please recharge your eReader and try again.</source>
+        <translation>Your eReader is low on power and can't connect to wireless networks at this time. Please recharge your eReader and try again.</translation>
+    </message>
+</context>

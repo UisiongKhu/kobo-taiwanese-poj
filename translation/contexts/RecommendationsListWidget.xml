@@ -1,0 +1,19 @@
+<context>
+    <name>RecommendationsListWidget</name>
+    <message>
+        <source>Included with Kobo Plus</source>
+        <translation>Included with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Renew</source>
+        <translation>Renew</translation>
+    </message>
+    <message>
+        <source>Start free trial</source>
+        <translation>Start free trial</translation>
+    </message>
+    <message>
+        <source>Upgrade</source>
+        <translation>Upgrade</translation>
+    </message>
+</context>

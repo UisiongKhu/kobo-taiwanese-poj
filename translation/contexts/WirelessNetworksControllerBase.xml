@@ -1,0 +1,15 @@
+<context>
+    <name>WirelessNetworksControllerBase</name>
+    <message>
+        <source>Error</source>
+        <translation>Error</translation>
+    </message>
+    <message>
+        <source>Network info</source>
+        <translation>Network info</translation>
+    </message>
+    <message>
+        <source>Unable to join "%1". Please try another network.</source>
+        <translation>Unable to join "%1". Please try another network.</translation>
+    </message>
+</context>

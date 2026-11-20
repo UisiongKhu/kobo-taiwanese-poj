@@ -1,0 +1,36 @@
+<context>
+    <name>ParentalControlSettingsWidget</name>
+    <message>
+        <source>Block store, web browser, and external sources</source>
+        <translation>Block store, web browser, and external sources</translation>
+    </message>
+    <message>
+        <source>Learn more about parental controls</source>
+        <translation>Learn more about parental controls</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>PARENTAL CONTROLS</source>
+        <translation>PARENTAL CONTROLS</translation>
+    </message>
+    <message>
+        <source>Read more</source>
+        <translation>Read more</translation>
+    </message>
+    <message>
+        <source>This feature will hide the store and web browser, prevent sideloading, and block access to Instapaper, OverDrive, Dropbox, and Google Drive. You can activate parental controls by setting a 4-digit PIN.</source>
+        <translation>This feature will hide the store and web browser, prevent sideloading, and block access to Instapaper, OverDrive, Dropbox, and Google Drive. You can activate parental controls by setting a 4-digit PIN.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>This feature will hide the store and web browser, prevent sideloading, and block access to Pocket, OverDrive, Dropbox, and Google Drive. You can activate parental controls by setting a 4-digit PIN.</source>
+        <translation>This feature will hide the store and web browser, prevent sideloading, and block access to Pocket, OverDrive, Dropbox, and Google Drive. You can activate parental controls by setting a 4-digit PIN.</translation>
+    </message>
+</context>

@@ -1,0 +1,144 @@
+<context>
+    <name>N3SettingsPowerView</name>
+    <message>
+        <source>"intelligent" protection case</source>
+        <translation>"intelligent" protection case</translation>
+    </message>
+    <message>
+        <source>10 mins</source>
+        <translation>10 mins</translation>
+    </message>
+    <message>
+        <source>15 mins</source>
+        <translation>15 mins</translation>
+    </message>
+    <message>
+        <source>30 mins</source>
+        <translation>30 mins</translation>
+    </message>
+    <message>
+        <source>45 mins</source>
+        <translation>45 mins</translation>
+    </message>
+    <message>
+        <source>5 mins</source>
+        <translation>5 mins</translation>
+    </message>
+    <message>
+        <source>60 mins</source>
+        <translation>60 mins</translation>
+    </message>
+    <message>
+        <source>Ask for PIN on wake up or power on:</source>
+        <translation>Ask for PIN on wake up or power on:</translation>
+    </message>
+    <message>
+        <source>Automatically go to sleep after:</source>
+        <translation>Automatically go to sleep after:</translation>
+    </message>
+    <message>
+        <source>Automatically power off after:</source>
+        <translation>Automatically power off after:</translation>
+    </message>
+    <message>
+        <source>Automatically share data about the features you use:</source>
+        <translation>Automatically share data about the features you use:</translation>
+    </message>
+    <message>
+        <source>Automatically sleep and wake up:</source>
+        <translation>Automatically sleep and wake up:</translation>
+    </message>
+    <message>
+        <source>Automatically turn off light in bright sunlight:</source>
+        <translation>Automatically turn off light in bright sunlight:</translation>
+    </message>
+    <message>
+        <source>Change PIN</source>
+        <translation>Change PIN</translation>
+    </message>
+    <message>
+        <source>Change your 4-digit PIN:</source>
+        <translation>Change your 4-digit PIN:</translation>
+    </message>
+    <message>
+        <source>Discover Tab</source>
+        <translation>Discover Tab</translation>
+    </message>
+    <message>
+        <source>Enabling PIN lock helps protect your content and information by requiring a 4-digit PIN to use your eReader.</source>
+        <translation>Enabling PIN lock helps protect your content and information by requiring a 4-digit PIN to use your eReader.</translation>
+    </message>
+    <message>
+        <source>ENERGY SAVING</source>
+        <translation>ENERGY SAVING</translation>
+    </message>
+    <message>
+        <source>HELP IMPROVE OUR APP</source>
+        <translation>HELP IMPROVE OUR APP</translation>
+    </message>
+    <message>
+        <source>Indicator light while charging:</source>
+        <translation>Indicator light while charging:</translation>
+    </message>
+    <message>
+        <source>Never</source>
+        <translation>Never</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>PIN LOCK</source>
+        <translation>PIN LOCK</translation>
+    </message>
+    <message>
+        <source>Reading progress will continue to be sent for your Kobo Plus subscription books.</source>
+        <translation>Reading progress will continue to be sent for your Kobo Plus subscription books.</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Show book covers full screen:</source>
+        <translation>Show book covers full screen:</translation>
+    </message>
+    <message>
+        <source>Show current read:</source>
+        <translation>Show current read:</translation>
+    </message>
+    <message>
+        <source>Show info panel on full screen covers:</source>
+        <translation>Show info panel on full screen covers:</translation>
+    </message>
+    <message>
+        <source>Show list of recently viewed ebooks:</source>
+        <translation>Show list of recently viewed ebooks:</translation>
+    </message>
+    <message>
+        <source>SLEEP AND POWER OFF</source>
+        <translation>SLEEP AND POWER OFF</translation>
+    </message>
+    <message>
+        <source>SLEEPCOVER</source>
+        <translation>SLEEPCOVER</translation>
+    </message>
+    <message>
+        <source>The "intelligent" protection case (sold separately) automatically puts your eReader to sleep when you close it and wakes it up when you open it.</source>
+        <translation>The "intelligent" protection case (sold separately) automatically puts your eReader to sleep when you close it and wakes it up when you open it.</translation>
+    </message>
+    <message>
+        <source>The Kobo SleepCover (sold separately) automatically puts your eReader to sleep when you close it and wakes it up when you open it.</source>
+        <translation>The Kobo SleepCover (sold separately) automatically puts your eReader to sleep when you close it and wakes it up when you open it.</translation>
+    </message>
+    <message>
+        <source>To access your privacy settings, please visit: %1</source>
+        <translation>To access your privacy settings, please visit: %1</translation>
+    </message>
+    <message>
+        <source>Wake up device with page turn button:</source>
+        <translation>Wake up device with page turn button:</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

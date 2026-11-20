@@ -1,0 +1,35 @@
+<context>
+    <name>NotebookBackupPrompt</name>
+    <message>
+        <source>Back up notebooks</source>
+        <translation>Back up notebooks</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>Confirm</translation>
+    </message>
+    <message>
+        <source>Notebook Auto-Sync &amp; Backup</source>
+        <translation>Notebook Auto-Sync &amp; Backup</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>You can also change this in Settings &gt; Syncing and Updates.</source>
+        <translation>You can also change this in Settings &gt; Syncing and Updates.</translation>
+    </message>
+    <message>
+        <source>Your notebooks can now automatically sync and backup to your account.</source>
+        <translation>Your notebooks can now automatically sync and backup to your account.</translation>
+    </message>
+    <message>
+        <source>Your notebooks can now automatically sync and backup to your Kobo account.</source>
+        <translation>Your notebooks can now automatically sync and backup to your Kobo account.</translation>
+    </message>
+</context>

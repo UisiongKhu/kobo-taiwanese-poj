@@ -1,0 +1,31 @@
+<context>
+    <name>OptionalQT6UpgradeDialog</name>
+    <message>
+        <source>Accessibility features</source>
+        <translation>Accessibility features</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Close</translation>
+    </message>
+    <message>
+        <source>Enable</source>
+        <translation>Enable</translation>
+    </message>
+    <message>
+        <source>Enabling these will require a system update. This will delete all files, documents, and custom settings, and some features may be missing at this stage. Find out more at &lt;b&gt;kobo.com/update&lt;/b&gt;.&lt;br&gt;&lt;br&gt;You can revert back later if you change your mind.</source>
+        <translation>Enabling these will require a system update. This will delete all files, documents, and custom settings, and some features may be missing at this stage. Find out more at &lt;b&gt;kobo.com/update&lt;/b&gt;.&lt;br&gt;&lt;br&gt;You can revert back later if you change your mind.</translation>
+    </message>
+    <message>
+        <source>If you require accessibility support, you now have early access to optional features like Read Aloud (text-to-speech), Display &amp; Text Size (large print), and Screen Reader.&lt;br&gt;&lt;br&gt;Enabling these will require a system update; some features may be missing at this stage. Find out more at &lt;b&gt;kobo.com/update&lt;/b&gt;.&lt;br&gt;&lt;br&gt;You can revert back later if you change your mind.</source>
+        <translation>If you require accessibility support, you now have early access to optional features like Read Aloud (text-to-speech), Display &amp; Text Size (large print), and Screen Reader.&lt;br&gt;&lt;br&gt;Enabling these will require a system update; some features may be missing at this stage. Find out more at &lt;b&gt;kobo.com/update&lt;/b&gt;.&lt;br&gt;&lt;br&gt;You can revert back later if you change your mind.</translation>
+    </message>
+    <message>
+        <source>Optional accessibility features</source>
+        <translation>Optional accessibility features</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>Skip</translation>
+    </message>
+</context>

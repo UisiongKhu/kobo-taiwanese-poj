@@ -1,0 +1,31 @@
+<context>
+    <name>ReadingMenuController</name>
+    <message>
+        <source>Back</source>
+        <translation>Back</translation>
+    </message>
+    <message>
+        <source>Back to %1</source>
+        <translation>Back to %1</translation>
+    </message>
+    <message>
+        <source>Back to Home</source>
+        <translation>Back to Home</translation>
+    </message>
+    <message>
+        <source>Back to My Articles</source>
+        <translation>Back to My Articles</translation>
+    </message>
+    <message>
+        <source>Back to My Books</source>
+        <translation>Back to My Books</translation>
+    </message>
+    <message>
+        <source>Hints and Tips</source>
+        <translation>Hints and Tips</translation>
+    </message>
+    <message>
+        <source>Related Books</source>
+        <translation>Related Books</translation>
+    </message>
+</context>

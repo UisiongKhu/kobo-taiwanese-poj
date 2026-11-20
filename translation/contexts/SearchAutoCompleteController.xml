@@ -1,0 +1,27 @@
+<context>
+    <name>SearchAutoCompleteController</name>
+    <message>
+        <source>look up a term</source>
+        <translation>look up a term</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>title, author, or series</source>
+        <translation>title, author, or series</translation>
+    </message>
+    <message>
+        <source>title, author, series, or ISBN</source>
+        <translation>title, author, series, or ISBN</translation>
+    </message>
+    <message>
+        <source>title, website, or tag</source>
+        <translation>title, website, or tag</translation>
+    </message>
+    <message>
+        <source>word or phrase</source>
+        <translation>word or phrase</translation>
+    </message>
+</context>

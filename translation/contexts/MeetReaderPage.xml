@@ -1,0 +1,43 @@
+<context>
+    <name>MeetReaderPage</name>
+    <message>
+        <source>Locate the controls</source>
+        <translation>Locate the controls</translation>
+    </message>
+    <message>
+        <source>Meet your eReader</source>
+        <translation>Meet your eReader</translation>
+    </message>
+    <message>
+        <source>Welcome to %1! We'd like to show you the basics of your new eReader so that you can get the most out of your reading experience. Let's get started...</source>
+        <translation>Welcome to %1! We'd like to show you the basics of your new eReader so that you can get the most out of your reading experience. Let's get started...</translation>
+    </message>
+    <message>
+        <source>You'll find a home button on the front of your eReader. The power slider is on the top, and slots for the USB cable and a Micro SD card are at the bottom and left.</source>
+        <translation>You'll find a home button on the front of your eReader. The power slider is on the top, and slots for the USB cable and a Micro SD card are at the bottom and left.</translation>
+    </message>
+    <message>
+        <source>You'll find controls for the light and power at the top of your eReader. Slots for the USB cable and a Micro SD card can be found along the bottom and left edges.</source>
+        <translation>You'll find controls for the light and power at the top of your eReader. Slots for the USB cable and a Micro SD card can be found along the bottom and left edges.</translation>
+    </message>
+    <message>
+        <source>You'll find controls for the light and power at the top of your eReader. Slots for the USB cable and a Micro SD card can be found along the bottom edge.</source>
+        <translation>You'll find controls for the light and power at the top of your eReader. Slots for the USB cable and a Micro SD card can be found along the bottom edge.</translation>
+    </message>
+    <message>
+        <source>You'll find the power button at the top of your eReader. Slots for the USB cable and a Micro SD card can be found at the bottom, behind the port cover.</source>
+        <translation>You'll find the power button at the top of your eReader. Slots for the USB cable and a Micro SD card can be found at the bottom, behind the port cover.</translation>
+    </message>
+    <message>
+        <source>You'll find the power slider at the top of your eReader. The slot for the USB cable can be found along the bottom edge.</source>
+        <translation>You'll find the power slider at the top of your eReader. The slot for the USB cable can be found along the bottom edge.</translation>
+    </message>
+    <message>
+        <source>You’ll find the power button at the back of your eReader. The port for the USB cable can be found along the bottom edge.</source>
+        <translation>You’ll find the power button at the back of your eReader. The port for the USB cable can be found along the bottom edge.</translation>
+    </message>
+    <message>
+        <source>You’ll find the power button at the top of your eReader. The port for the USB cable can be found along the bottom edge.</source>
+        <translation>You’ll find the power button at the top of your eReader. The port for the USB cable can be found along the bottom edge.</translation>
+    </message>
+</context>

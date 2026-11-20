@@ -1,0 +1,15 @@
+<context>
+    <name>ReadABookStartPage</name>
+    <message>
+        <source>Start reading</source>
+        <translation>Start reading</translation>
+    </message>
+    <message>
+        <source>To turn pages, tap or swipe the sides of the screen. Tap the center of the screen to bring up the reading menu.</source>
+        <translation>To turn pages, tap or swipe the sides of the screen. Tap the center of the screen to bring up the reading menu.</translation>
+    </message>
+    <message>
+        <source>To turn pages, tap the page turn buttons or swipe the sides of the screen. Tap the center of the screen to bring up the reading menu.</source>
+        <translation>To turn pages, tap the page turn buttons or swipe the sides of the screen. Tap the center of the screen to bring up the reading menu.</translation>
+    </message>
+</context>

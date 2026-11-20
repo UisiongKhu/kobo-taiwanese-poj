@@ -1,0 +1,11 @@
+<context>
+    <name>N3SettingsPinCodeInputController</name>
+    <message>
+        <source>Please enter a 4-digit PIN&lt;br/&gt;you'll easily remember.</source>
+        <translation>Please enter a 4-digit PIN&lt;br/&gt;you'll easily remember.</translation>
+    </message>
+    <message>
+        <source>Please enter a new 4-digit PIN&lt;br/&gt;you'll easily remember.</source>
+        <translation>Please enter a new 4-digit PIN&lt;br/&gt;you'll easily remember.</translation>
+    </message>
+</context>

@@ -1,0 +1,19 @@
+<context>
+    <name>DragonAnnotationDetailsView</name>
+    <message>
+        <source>Bookmark</source>
+        <translation>Bookmark</translation>
+    </message>
+    <message>
+        <source>Highlight</source>
+        <translation>Highlight</translation>
+    </message>
+    <message>
+        <source>Note</source>
+        <translation>Note</translation>
+    </message>
+    <message>
+        <source>Page %1 &lt;i&gt;of&lt;/i&gt; %2</source>
+        <translation>Page %1 &lt;i&gt;of&lt;/i&gt; %2</translation>
+    </message>
+</context>

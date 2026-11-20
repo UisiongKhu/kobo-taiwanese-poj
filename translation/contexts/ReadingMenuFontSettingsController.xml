@@ -1,0 +1,47 @@
+<context>
+    <name>ReadingMenuFontSettingsController</name>
+    <message>
+        <source>A maximum of %1 supplementary fonts can be selected</source>
+        <translation>A maximum of %1 supplementary fonts can be selected</translation>
+    </message>
+    <message>
+        <source>AR Ming</source>
+        <translation>AR Ming</translation>
+    </message>
+    <message>
+        <source>AR ShuYuanSongG30 BD</source>
+        <translation>AR ShuYuanSongG30 BD</translation>
+    </message>
+    <message>
+        <source>AR UDJingxihei</source>
+        <translation>AR UDJingxihei</translation>
+    </message>
+    <message>
+        <source>Avenir Next</source>
+        <translation>Avenir Next</translation>
+    </message>
+    <message>
+        <source>default</source>
+        <translation>default</translation>
+    </message>
+    <message>
+        <source>If a character cannot be rendered by the main font selected for the book, we try to render it using the supplemental font.&lt;br&gt;&lt;br&gt;If you are seeing some blank characters in your book, try a different font.</source>
+        <translation>If a character cannot be rendered by the main font selected for the book, we try to render it using the supplemental font.&lt;br&gt;&lt;br&gt;If you are seeing some blank characters in your book, try a different font.</translation>
+    </message>
+    <message>
+        <source>KBJ-TsukuMin Pr6N RB</source>
+        <translation>KBJ-TsukuMin Pr6N RB</translation>
+    </message>
+    <message>
+        <source>KBJ-UDKakugo Pr6N M</source>
+        <translation>KBJ-UDKakugo Pr6N M</translation>
+    </message>
+    <message>
+        <source>Open Dyslexic</source>
+        <translation>Open Dyslexic</translation>
+    </message>
+    <message>
+        <source>Supplemental font face</source>
+        <translation>Supplemental font face</translation>
+    </message>
+</context>

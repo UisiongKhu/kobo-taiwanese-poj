@@ -1,0 +1,27 @@
+<context>
+    <name>FirstPdfSyncInfoController</name>
+    <message>
+        <source>Syncing your PDF annotations to Dropbox</source>
+        <translation>Syncing your PDF annotations to Dropbox</translation>
+    </message>
+    <message>
+        <source>Syncing your PDF annotations to Google Drive</source>
+        <translation>Syncing your PDF annotations to Google Drive</translation>
+    </message>
+    <message>
+        <source>We’ll automatically sync the annotations you make to PDF files to Dropbox. You can also manually sync by tapping here.
+
+You can check version history and restore previous versions on Dropbox.</source>
+        <translation>We’ll automatically sync the annotations you make to PDF files to Dropbox. You can also manually sync by tapping here.
+
+You can check version history and restore previous versions on Dropbox.</translation>
+    </message>
+    <message>
+        <source>We’ll automatically sync the annotations you make to PDF files to Google Drive. You can also manually sync by tapping here.
+
+You can check version history and download previous versions on Google Drive.</source>
+        <translation>We’ll automatically sync the annotations you make to PDF files to Google Drive. You can also manually sync by tapping here.
+
+You can check version history and download previous versions on Google Drive.</translation>
+    </message>
+</context>

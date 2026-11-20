@@ -1,0 +1,23 @@
+<context>
+    <name>PreviewActionWidget</name>
+    <message>
+        <source>Add to Wishlist</source>
+        <translation>Add to Wishlist</translation>
+    </message>
+    <message>
+        <source>Borrow</source>
+        <translation>Borrow</translation>
+    </message>
+    <message>
+        <source>Buy now</source>
+        <translation>Buy now</translation>
+    </message>
+    <message>
+        <source>Close Preview</source>
+        <translation>Close Preview</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>View details</translation>
+    </message>
+</context>

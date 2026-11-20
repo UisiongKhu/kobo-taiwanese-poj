@@ -1,0 +1,11 @@
+<context>
+    <name>AnnotationsSortMenuController</name>
+    <message>
+        <source>Location</source>
+        <translation>Location</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+</context>

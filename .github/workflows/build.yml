@@ -1,0 +1,50 @@
+name: Build KoboRoot.tgz
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build NickelHook plugin (libtaigipoj.so)
+        run: |
+          docker run --rm \
+            --volume="$PWD:$PWD" \
+            --workdir="$PWD" \
+            --entrypoint=make \
+            ghcr.io/pgaskin/nickeltc:1.0 clean all koboroot
+
+      - name: Install Qt lrelease and uv
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qttools5-dev-tools
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+
+      - name: Build KoboRoot.tgz
+        env:
+          LRELEASE: /usr/bin/lrelease
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          uv sync
+          BUILD_TYPE="dev"
+          if [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            BUILD_TYPE="release"
+          fi
+          uv run python build-translations.py --build "$BUILD_TYPE"
+
+      - name: Upload KoboRoot.tgz artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kobo-taiwanese-poj
+          path: |
+            dist/KoboRoot.tgz
+            dist/VERSION.txt

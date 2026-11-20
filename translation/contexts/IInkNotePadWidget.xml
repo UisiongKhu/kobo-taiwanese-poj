@@ -1,0 +1,47 @@
+<context>
+    <name>IInkNotePadWidget</name>
+    <message>
+        <source>Converting...</source>
+        <translation>Converting...</translation>
+    </message>
+    <message>
+        <source>Double-tap to edit.</source>
+        <translation>Double-tap to edit.</translation>
+    </message>
+    <message>
+        <source>Editing...</source>
+        <translation>Editing...</translation>
+    </message>
+    <message>
+        <source>Processing...</source>
+        <translation>Processing...</translation>
+    </message>
+    <message>
+        <source>Try double-tapping a block instead.</source>
+        <translation>Try double-tapping a block instead.</translation>
+    </message>
+    <message>
+        <source>Try making your writing larger.</source>
+        <translation>Try making your writing larger.</translation>
+    </message>
+    <message>
+        <source>Try making your writing smaller.</source>
+        <translation>Try making your writing smaller.</translation>
+    </message>
+    <message>
+        <source>Try writing within the lines.</source>
+        <translation>Try writing within the lines.</translation>
+    </message>
+    <message>
+        <source>Update Later</source>
+        <translation>Update Later</translation>
+    </message>
+    <message>
+        <source>Updating notebook</source>
+        <translation>Updating notebook</translation>
+    </message>
+    <message>
+        <source>We’re updating your notebook to add new features like Search and Lasso. You can also choose to update later and keep using the older version without these features.</source>
+        <translation>We’re updating your notebook to add new features like Search and Lasso. You can also choose to update later and keep using the older version without these features.</translation>
+    </message>
+</context>

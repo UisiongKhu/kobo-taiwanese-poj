@@ -1,0 +1,35 @@
+<context>
+    <name>DragonQuiltedView</name>
+    <message>
+        <source>%1% complete</source>
+        <translation>%1% complete</translation>
+    </message>
+    <message>
+        <source>Connected and charged</source>
+        <translation>Connected and charged</translation>
+    </message>
+    <message>
+        <source>Connected and charging</source>
+        <translation>Connected and charging</translation>
+    </message>
+    <message>
+        <source>Importing content</source>
+        <translation>Importing content</translation>
+    </message>
+    <message>
+        <source>Please charge your eReader</source>
+        <translation>Please charge your eReader</translation>
+    </message>
+    <message>
+        <source>Please don't forget to eject your eReader before unplugging the USB cable.</source>
+        <translation>Please don't forget to eject your eReader before unplugging the USB cable.</translation>
+    </message>
+    <message>
+        <source>To recharge your eReader, connect it to a power source.</source>
+        <translation>To recharge your eReader, connect it to a power source.</translation>
+    </message>
+    <message>
+        <source>Use the USB cable, that was included in the box, to connect your eReader to your computer.</source>
+        <translation>Use the USB cable, that was included in the box, to connect your eReader to your computer.</translation>
+    </message>
+</context>

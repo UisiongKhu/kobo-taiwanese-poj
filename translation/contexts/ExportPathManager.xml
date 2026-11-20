@@ -1,0 +1,11 @@
+<context>
+    <name>ExportPathManager</name>
+    <message>
+        <source>Exported Annotations</source>
+        <translation>Exported Annotations</translation>
+    </message>
+    <message>
+        <source>Exported Notebooks</source>
+        <translation>Exported Notebooks</translation>
+    </message>
+</context>

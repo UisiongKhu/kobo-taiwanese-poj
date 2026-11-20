@@ -1,0 +1,15 @@
+<context>
+    <name>SwipeHelpDialog</name>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>Swipe to change pages</source>
+        <translation>Swipe to change pages</translation>
+    </message>
+    <message>
+        <source>To move to the next or previous page, swipe across the screen with one finger.</source>
+        <translation>To move to the next or previous page, swipe across the screen with one finger.</translation>
+    </message>
+</context>

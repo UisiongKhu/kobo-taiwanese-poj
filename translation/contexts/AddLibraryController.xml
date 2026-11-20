@@ -1,0 +1,19 @@
+<context>
+    <name>AddLibraryController</name>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>Need a library card?</source>
+        <translation>Need a library card?</translation>
+    </message>
+    <message>
+        <source>OverDrive</source>
+        <translation>OverDrive</translation>
+    </message>
+    <message>
+        <source>Please contact your library in person or online to find out how to sign up for a library card, renew an expired card, or manage your library account.</source>
+        <translation>Please contact your library in person or online to find out how to sign up for a library card, renew an expired card, or manage your library account.</translation>
+    </message>
+</context>

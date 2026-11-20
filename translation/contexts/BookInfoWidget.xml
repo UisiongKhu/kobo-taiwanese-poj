@@ -1,0 +1,19 @@
+<context>
+    <name>BookInfoWidget</name>
+    <message>
+        <source>DETAILS</source>
+        <translation>DETAILS</translation>
+    </message>
+    <message>
+        <source>Preview</source>
+        <translation>Preview</translation>
+    </message>
+    <message>
+        <source>Rate:</source>
+        <translation>Rate:</translation>
+    </message>
+    <message>
+        <source>Redeem Kobo Super Points</source>
+        <translation>Redeem Kobo Super Points</translation>
+    </message>
+</context>

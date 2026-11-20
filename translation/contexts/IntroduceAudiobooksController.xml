@@ -1,0 +1,11 @@
+<context>
+    <name>IntroduceAudiobooksController</name>
+    <message>
+        <source>Introducing Audiobooks</source>
+        <translation>Introducing Audiobooks</translation>
+    </message>
+    <message>
+        <source>Try audiobooks in the %1 and listen to stories with your headphones, car stereo, or speaker equipped with Bluetooth® wireless technology.</source>
+        <translation>Try audiobooks in the %1 and listen to stories with your headphones, car stereo, or speaker equipped with Bluetooth® wireless technology.</translation>
+    </message>
+</context>

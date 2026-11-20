@@ -1,0 +1,31 @@
+<context>
+    <name>StylusToolMenuWidget</name>
+    <message>
+        <source>Ballpoint Pen</source>
+        <translation>Ballpoint Pen</translation>
+    </message>
+    <message>
+        <source>Brush</source>
+        <translation>Brush</translation>
+    </message>
+    <message>
+        <source>Brush Eraser</source>
+        <translation>Brush Eraser</translation>
+    </message>
+    <message>
+        <source>Calligraphy Pen</source>
+        <translation>Calligraphy Pen</translation>
+    </message>
+    <message>
+        <source>Fountain Pen</source>
+        <translation>Fountain Pen</translation>
+    </message>
+    <message>
+        <source>Highlighter</source>
+        <translation>Highlighter</translation>
+    </message>
+    <message>
+        <source>Object Eraser</source>
+        <translation>Object Eraser</translation>
+    </message>
+</context>

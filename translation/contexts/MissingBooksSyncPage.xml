@@ -1,0 +1,15 @@
+<context>
+    <name>MissingBooksSyncPage</name>
+    <message>
+        <source>Step 1. Sync your eReader</source>
+        <translation>Step 1. Sync your eReader</translation>
+    </message>
+    <message>
+        <source>Sync now</source>
+        <translation>Sync now</translation>
+    </message>
+    <message>
+        <source>The first step in troubleshooting missing books is to sync. This will download any new purchases or books you’ve recently restored from your Archive on kobo.com.</source>
+        <translation>The first step in troubleshooting missing books is to sync. This will download any new purchases or books you’ve recently restored from your Archive on kobo.com.</translation>
+    </message>
+</context>

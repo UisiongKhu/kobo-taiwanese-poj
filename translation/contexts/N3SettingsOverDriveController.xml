@@ -1,0 +1,32 @@
+<context>
+    <name>N3SettingsOverDriveController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>OverDrive</source>
+        <translation>OverDrive</translation>
+    </message>
+    <message>
+        <source>Remove OverDrive library card?</source>
+        <translation>Remove OverDrive library card?</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Sign out</translation>
+    </message>
+    <message>
+        <source>Sign out of OverDrive?</source>
+        <translation>Sign out of OverDrive?</translation>
+    </message>
+    <message>
+        <source>You'll be able to continue reading the books you currently have checked out - until their loan periods expire.</source>
+        <translation>You'll be able to continue reading the books you currently have checked out - until their loan periods expire.</translation>
+    </message>
+    <message>
+        <source>Your email has been updated.</source>
+        <translation>Your email has been updated.</translation>
+    </message>
+</context>

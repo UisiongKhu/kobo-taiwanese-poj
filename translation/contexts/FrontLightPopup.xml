@@ -1,0 +1,23 @@
+<context>
+    <name>FrontLightPopup</name>
+    <message>
+        <source>Auto</source>
+        <translation>Auto</translation>
+    </message>
+    <message>
+        <source>Bedtime:</source>
+        <translation>Bedtime:</translation>
+    </message>
+    <message>
+        <source>Brightness</source>
+        <translation>Brightness</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Natural light</source>
+        <translation>Natural light</translation>
+    </message>
+</context>

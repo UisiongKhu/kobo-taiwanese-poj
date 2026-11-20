@@ -1,0 +1,11 @@
+<context>
+    <name>ParentalControlPinCodeInputWidget</name>
+    <message>
+        <source>Please create a 4-digit PIN for Parental Controls</source>
+        <translation>Please create a 4-digit PIN for Parental Controls</translation>
+    </message>
+    <message>
+        <source>Thank you. Please re-enter your Parental Controls PIN to confirm.</source>
+        <translation>Thank you. Please re-enter your Parental Controls PIN to confirm.</translation>
+    </message>
+</context>

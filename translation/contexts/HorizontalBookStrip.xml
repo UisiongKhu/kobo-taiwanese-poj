@@ -1,0 +1,23 @@
+<context>
+    <name>HorizontalBookStrip</name>
+    <message>
+        <source>Buy now</source>
+        <translation>Buy now</translation>
+    </message>
+    <message>
+        <source>Free</source>
+        <translation>Free</translation>
+    </message>
+    <message>
+        <source>PLAY NOW</source>
+        <translation>PLAY NOW</translation>
+    </message>
+    <message>
+        <source>READ NOW</source>
+        <translation>READ NOW</translation>
+    </message>
+    <message>
+        <source>RESTORE</source>
+        <translation>RESTORE</translation>
+    </message>
+</context>

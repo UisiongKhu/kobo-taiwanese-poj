@@ -1,0 +1,19 @@
+<context>
+    <name>ReviewSortMenuController</name>
+    <message>
+        <source>Highest rated</source>
+        <translation>Highest rated</translation>
+    </message>
+    <message>
+        <source>Lowest rated</source>
+        <translation>Lowest rated</translation>
+    </message>
+    <message>
+        <source>Most helpful</source>
+        <translation>Most helpful</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Recent</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>NotebookResponsivePage</name>
+    <message>
+        <source>Add, move, or resize content as needed. Even your handwritten notes reflow automatically.</source>
+        <translation>Add, move, or resize content as needed. Even your handwritten notes reflow automatically.</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Done</translation>
+    </message>
+    <message>
+        <source>Your notebook is responsive</source>
+        <translation>Your notebook is responsive</translation>
+    </message>
+</context>

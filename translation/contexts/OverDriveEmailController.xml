@@ -1,0 +1,19 @@
+<context>
+    <name>OverDriveEmailController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Edit your email</source>
+        <translation>Edit your email</translation>
+    </message>
+    <message>
+        <source>Please enter a valid email address.</source>
+        <translation>Please enter a valid email address.</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+</context>

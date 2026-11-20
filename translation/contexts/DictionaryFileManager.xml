@@ -1,0 +1,11 @@
+<context>
+    <name>DictionaryFileManager</name>
+    <message>
+        <source>%1 (Custom)</source>
+        <translation>%1 (Custom)</translation>
+    </message>
+    <message>
+        <source>Source: Merriam-Webster's %1 Dictionary</source>
+        <translation>Source: Merriam-Webster's %1 Dictionary</translation>
+    </message>
+</context>

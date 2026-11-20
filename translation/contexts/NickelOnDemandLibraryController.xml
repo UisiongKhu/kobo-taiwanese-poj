@@ -1,0 +1,11 @@
+<context>
+    <name>NickelOnDemandLibraryController</name>
+    <message>
+        <source>Please wait...</source>
+        <translation>Please wait...</translation>
+    </message>
+    <message>
+        <source>We're currently loading this list.</source>
+        <translation>We're currently loading this list.</translation>
+    </message>
+</context>

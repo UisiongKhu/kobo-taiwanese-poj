@@ -1,0 +1,11 @@
+<context>
+    <name>N3SettingsConstant</name>
+    <message>
+        <source>Energy saving</source>
+        <translation>Energy saving</translation>
+    </message>
+    <message>
+        <source>Energy saving and privacy</source>
+        <translation>Energy saving and privacy</translation>
+    </message>
+</context>

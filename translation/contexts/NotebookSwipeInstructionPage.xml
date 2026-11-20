@@ -1,0 +1,11 @@
+<context>
+    <name>NotebookSwipeInstructionPage</name>
+    <message>
+        <source>Swipe left to go forward a page, or swipe right to go backward.&lt;br&gt;New pages are created automatically as you write.</source>
+        <translation>Swipe left to go forward a page, or swipe right to go backward.&lt;br&gt;New pages are created automatically as you write.</translation>
+    </message>
+    <message>
+        <source>Swipe to turn pages</source>
+        <translation>Swipe to turn pages</translation>
+    </message>
+</context>

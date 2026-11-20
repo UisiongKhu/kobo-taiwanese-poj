@@ -1,0 +1,15 @@
+<context>
+    <name>BookstoreSortMenuController</name>
+    <message>
+        <source>Bestsellers</source>
+        <translation>Bestsellers</translation>
+    </message>
+    <message>
+        <source>Most Popular</source>
+        <translation>Most Popular</translation>
+    </message>
+    <message>
+        <source>What's New</source>
+        <translation>What's New</translation>
+    </message>
+</context>

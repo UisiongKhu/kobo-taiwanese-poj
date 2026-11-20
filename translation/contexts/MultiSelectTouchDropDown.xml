@@ -1,0 +1,11 @@
+<context>
+    <name>MultiSelectTouchDropDown</name>
+    <message>
+        <source>%1 selected</source>
+        <translation>%1 selected</translation>
+    </message>
+    <message>
+        <source>None selected</source>
+        <translation>None selected</translation>
+    </message>
+</context>

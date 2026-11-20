@@ -1,0 +1,11 @@
+<context>
+    <name>IconPowerView</name>
+    <message>
+        <source>Powered off</source>
+        <translation>Powered off</translation>
+    </message>
+    <message>
+        <source>Sleeping</source>
+        <translation>Sleeping</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>RotatePopup</name>
+    <message>
+        <source>Auto rotate</source>
+        <translation>Auto rotate</translation>
+    </message>
+    <message>
+        <source>Landscape</source>
+        <translation>Landscape</translation>
+    </message>
+    <message>
+        <source>Portrait</source>
+        <translation>Portrait</translation>
+    </message>
+</context>

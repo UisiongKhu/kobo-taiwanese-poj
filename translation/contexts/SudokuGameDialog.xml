@@ -1,0 +1,43 @@
+<context>
+    <name>SudokuGameDialog</name>
+    <message>
+        <source>Easy</source>
+        <translation>Easy</translation>
+    </message>
+    <message>
+        <source>Frankly, I don't think you have what it takes. But go ahead and try. I suggest starting with a simple one.</source>
+        <translation>Frankly, I don't think you have what it takes. But go ahead and try. I suggest starting with a simple one.</translation>
+    </message>
+    <message>
+        <source>Hard</source>
+        <translation>Hard</translation>
+    </message>
+    <message>
+        <source>LET'S PLAY</source>
+        <translation>LET'S PLAY</translation>
+    </message>
+    <message>
+        <source>Let's play</source>
+        <translation>Let's play</translation>
+    </message>
+    <message>
+        <source>Level:</source>
+        <translation>Level:</translation>
+    </message>
+    <message>
+        <source>Medium</source>
+        <translation>Medium</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quit</translation>
+    </message>
+    <message>
+        <source>Simple</source>
+        <translation>Simple</translation>
+    </message>
+    <message>
+        <source>You'd like to play Sudoku?</source>
+        <translation>You'd like to play Sudoku?</translation>
+    </message>
+</context>

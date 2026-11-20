@@ -1,0 +1,63 @@
+<context>
+    <name>ReadingMenuStatsView</name>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>--</source>
+        <translation>--</translation>
+    </message>
+    <message>
+        <source>hours
+to go</source>
+        <translation>hours
+to go</translation>
+    </message>
+    <message>
+        <source>hours
+to read</source>
+        <translation>hours
+to read</translation>
+    </message>
+    <message>
+        <source>minutes
+to go</source>
+        <translation>minutes
+to go</translation>
+    </message>
+    <message>
+        <source>minutes
+to read</source>
+        <translation>minutes
+to read</translation>
+    </message>
+    <message>
+        <source>Next Chapter</source>
+        <translation>Next Chapter</translation>
+    </message>
+    <message>
+        <source>read</source>
+        <translation>read</translation>
+    </message>
+    <message>
+        <source>seconds
+to go</source>
+        <translation>seconds
+to go</translation>
+    </message>
+    <message>
+        <source>seconds
+to read</source>
+        <translation>seconds
+to read</translation>
+    </message>
+    <message>
+        <source>This Book</source>
+        <translation>This Book</translation>
+    </message>
+    <message>
+        <source>This Chapter</source>
+        <translation>This Chapter</translation>
+    </message>
+</context>

@@ -1,0 +1,47 @@
+<context>
+    <name>N3SettingsLanguageView</name>
+    <message numerus="yes">
+        <source>%n Dictionaries Installed:</source>
+        <translation>
+            <numerusform>%n Dictionaries Installed:</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n dictionary downloads pending; sync to install</source>
+        <translation>
+            <numerusform>%n dictionary downloads pending; sync to install</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>DEMO SCREENSAVER</source>
+        <translation>DEMO SCREENSAVER</translation>
+    </message>
+    <message>
+        <source>DICTIONARY</source>
+        <translation>DICTIONARY</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>LANGUAGE</source>
+        <translation>LANGUAGE</translation>
+    </message>
+    <message>
+        <source>Select your Language:</source>
+        <translation>Select your Language:</translation>
+    </message>
+    <message>
+        <source>Select your Region:</source>
+        <translation>Select your Region:</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Total size:</source>
+        <translation>Total size:</translation>
+    </message>
+</context>

@@ -1,0 +1,310 @@
+<context>
+    <name>QObject</name>
+    <message>
+        <source>%1 PREVIEW</source>
+        <translation>%1 PREVIEW</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n day(s) ago</source>
+        <translation>
+            <numerusform>%n day(s) ago</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Access denied</source>
+        <translation>Access denied</translation>
+    </message>
+    <message>
+        <source>Accounts and Store are not yet available in your region</source>
+        <translation>Accounts and Store are not yet available in your region</translation>
+    </message>
+    <message>
+        <source>Activity</source>
+        <translation>Activity</translation>
+    </message>
+    <message>
+        <source>ADVANCED NOTEBOOK</source>
+        <translation>ADVANCED NOTEBOOK</translation>
+    </message>
+    <message>
+        <source>AUDIOBOOK</source>
+        <translation>AUDIOBOOK</translation>
+    </message>
+    <message>
+        <source>Available devices</source>
+        <translation>Available devices</translation>
+    </message>
+    <message>
+        <source>Background request not allowed</source>
+        <translation>Background request not allowed</translation>
+    </message>
+    <message>
+        <source>BASIC NOTEBOOK</source>
+        <translation>BASIC NOTEBOOK</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Categories</source>
+        <translation>Categories</translation>
+    </message>
+    <message>
+        <source>Connection closed</source>
+        <translation>Connection closed</translation>
+    </message>
+    <message>
+        <source>Connection refused</source>
+        <translation>Connection refused</translation>
+    </message>
+    <message>
+        <source>Connection to proxy timed out</source>
+        <translation>Connection to proxy timed out</translation>
+    </message>
+    <message>
+        <source>Content resend error</source>
+        <translation>Content resend error</translation>
+    </message>
+    <message>
+        <source>Currently unavailable in your region</source>
+        <translation>Currently unavailable in your region</translation>
+    </message>
+    <message>
+        <source>File not found</source>
+        <translation>File not found</translation>
+    </message>
+    <message>
+        <source>Finished Listening?</source>
+        <translation>Finished Listening?</translation>
+    </message>
+    <message>
+        <source>Finished Reading?</source>
+        <translation>Finished Reading?</translation>
+    </message>
+    <message>
+        <source>Finished this book?</source>
+        <translation>Finished this book?</translation>
+    </message>
+    <message>
+        <source>From %1</source>
+        <translation>From %1</translation>
+    </message>
+    <message>
+        <source>Highlight on page %1</source>
+        <translation>Highlight on page %1</translation>
+    </message>
+    <message>
+        <source>Host not found</source>
+        <translation>Host not found</translation>
+    </message>
+    <message>
+        <source>Host requires authentication</source>
+        <translation>Host requires authentication</translation>
+    </message>
+    <message>
+        <source>If the previous steps did not solve your issue, please visit &lt;b&gt;%1&lt;/b&gt; for more suggestions or contact %2 Customer Care.</source>
+        <translation>If the previous steps did not solve your issue, please visit &lt;b&gt;%1&lt;/b&gt; for more suggestions or contact %2 Customer Care.</translation>
+    </message>
+    <message>
+        <source>If the previous steps did not solve your issue, please visit &lt;b&gt;%1&lt;/b&gt; for more suggestions or contact Customer Care.</source>
+        <translation>If the previous steps did not solve your issue, please visit &lt;b&gt;%1&lt;/b&gt; for more suggestions or contact Customer Care.</translation>
+    </message>
+    <message>
+        <source>INSTAPAPER ARTICLE</source>
+        <translation>INSTAPAPER ARTICLE</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Invalid protocol operation</source>
+        <translation>Invalid protocol operation</translation>
+    </message>
+    <message>
+        <source>It looks like you've been listening on another device. Would you like to resume and continue where you left off at that time?</source>
+        <translation>It looks like you've been listening on another device. Would you like to resume and continue where you left off at that time?</translation>
+    </message>
+    <message>
+        <source>It looks like you've finished reading this book on another device. Would you like to close it and mark it as finished?</source>
+        <translation>It looks like you've finished reading this book on another device. Would you like to close it and mark it as finished?</translation>
+    </message>
+    <message>
+        <source>It looks like you’ve been reading on another device. Would you like to resume on the page you most recently opened?</source>
+        <translation>It looks like you’ve been reading on another device. Would you like to resume on the page you most recently opened?</translation>
+    </message>
+    <message>
+        <source>KOBO PREVIEW</source>
+        <translation>KOBO PREVIEW</translation>
+    </message>
+    <message>
+        <source>Kobo Store</source>
+        <translation>Kobo Store</translation>
+    </message>
+    <message>
+        <source>Mark as finished</source>
+        <translation>Mark as finished</translation>
+    </message>
+    <message>
+        <source>Mark as Finished</source>
+        <translation>Mark as Finished</translation>
+    </message>
+    <message>
+        <source>My Articles</source>
+        <translation>My Articles</translation>
+    </message>
+    <message>
+        <source>My Books</source>
+        <translation>My Books</translation>
+    </message>
+    <message>
+        <source>Network session error</source>
+        <translation>Network session error</translation>
+    </message>
+    <message>
+        <source>No, Still Listening</source>
+        <translation>No, Still Listening</translation>
+    </message>
+    <message>
+        <source>No, Still Reading</source>
+        <translation>No, Still Reading</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Older</source>
+        <translation>Older</translation>
+    </message>
+    <message>
+        <source>Operation canceled</source>
+        <translation>Operation canceled</translation>
+    </message>
+    <message>
+        <source>Operation not permitted</source>
+        <translation>Operation not permitted</translation>
+    </message>
+    <message>
+        <source>POCKET ARTICLE</source>
+        <translation>POCKET ARTICLE</translation>
+    </message>
+    <message>
+        <source>Protocol failure</source>
+        <translation>Protocol failure</translation>
+    </message>
+    <message>
+        <source>Proxy connection closed prematurely</source>
+        <translation>Proxy connection closed prematurely</translation>
+    </message>
+    <message>
+        <source>Proxy connection refused</source>
+        <translation>Proxy connection refused</translation>
+    </message>
+    <message>
+        <source>Proxy requires authentication</source>
+        <translation>Proxy requires authentication</translation>
+    </message>
+    <message>
+        <source>Proxy server not found</source>
+        <translation>Proxy server not found</translation>
+    </message>
+    <message>
+        <source>Saved devices</source>
+        <translation>Saved devices</translation>
+    </message>
+    <message>
+        <source>Shop</source>
+        <translation>Shop</translation>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+    <message>
+        <source>Socket operation timed out</source>
+        <translation>Socket operation timed out</translation>
+    </message>
+    <message>
+        <source>SSL handshake failed</source>
+        <translation>SSL handshake failed</translation>
+    </message>
+    <message>
+        <source>Store</source>
+        <translation>Store</translation>
+    </message>
+    <message>
+        <source>Sync to last page read?</source>
+        <translation>Sync to last page read?</translation>
+    </message>
+    <message>
+        <source>Sync to where you left off?</source>
+        <translation>Sync to where you left off?</translation>
+    </message>
+    <message>
+        <source>Temporary network failure</source>
+        <translation>Temporary network failure</translation>
+    </message>
+    <message>
+        <source>There might be a problem with the file. Try syncing your eReader. If you still can't open it please contact %1 Customer Care at %2</source>
+        <translation>There might be a problem with the file. Try syncing your eReader. If you still can't open it please contact %1 Customer Care at %2</translation>
+    </message>
+    <message>
+        <source>There might be a problem with the file. Try syncing your eReader. If you still can't open it please contact Customer Care at %1</source>
+        <translation>There might be a problem with the file. Try syncing your eReader. If you still can't open it please contact Customer Care at %1</translation>
+    </message>
+    <message>
+        <source>This Week</source>
+        <translation>This Week</translation>
+    </message>
+    <message>
+        <source>Today</source>
+        <translation>Today</translation>
+    </message>
+    <message>
+        <source>Top Picks</source>
+        <translation>Top Picks</translation>
+    </message>
+    <message>
+        <source>Unknown content error</source>
+        <translation>Unknown content error</translation>
+    </message>
+    <message>
+        <source>Unknown error</source>
+        <translation>Unknown error</translation>
+    </message>
+    <message>
+        <source>Unknown protocol specified</source>
+        <translation>Unknown protocol specified</translation>
+    </message>
+    <message>
+        <source>Unknown proxy error</source>
+        <translation>Unknown proxy error</translation>
+    </message>
+    <message>
+        <source>Unknown session error</source>
+        <translation>Unknown session error</translation>
+    </message>
+    <message>
+        <source>Visit %1 if you need more help, or contact %2 Customer Care.</source>
+        <translation>Visit %1 if you need more help, or contact %2 Customer Care.</translation>
+    </message>
+    <message>
+        <source>Visit %1 if you need more help, or contact Customer Care.</source>
+        <translation>Visit %1 if you need more help, or contact Customer Care.</translation>
+    </message>
+    <message>
+        <source>Would you like to mark this audiobook as finished? When you re-open the audiobook, you’ll start over at the beginning.</source>
+        <translation>Would you like to mark this audiobook as finished? When you re-open the audiobook, you’ll start over at the beginning.</translation>
+    </message>
+    <message>
+        <source>Would you like to mark this book as finished? When you re-open the book, you'll start over at the beginning.</source>
+        <translation>Would you like to mark this book as finished? When you re-open the book, you'll start over at the beginning.</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+    <message>
+        <source>Yesterday</source>
+        <translation>Yesterday</translation>
+    </message>
+</context>

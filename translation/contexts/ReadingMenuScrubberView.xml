@@ -1,0 +1,24 @@
+<context>
+    <name>ReadingMenuScrubberView</name>
+    <message>
+        <source>Archive</source>
+        <translation>Archive</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Favourite</source>
+        <translation>Favourite</translation>
+    </message>
+    <message>
+        <source>Like</source>
+        <translation>Like</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Re-add to list</source>
+        <translation>Re-add to list</translation>
+    </message>
+</context>

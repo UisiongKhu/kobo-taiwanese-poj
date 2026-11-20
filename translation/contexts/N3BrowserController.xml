@@ -1,0 +1,29 @@
+<context>
+    <name>N3BrowserController</name>
+    <message>
+        <source>Adding to Instapaper</source>
+        <translation>Adding to Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Adding to Pocket</source>
+        <translation>Adding to Pocket</translation>
+    </message>
+    <message>
+        <source>Enter</source>
+        <translation>Enter</translation>
+    </message>
+    <message>
+        <source>Failed to add to Instapaper</source>
+        <translation>Failed to add to Instapaper</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Failed to add to Pocket</source>
+        <translation>Failed to add to Pocket</translation>
+    </message>
+    <message>
+        <source>Go</source>
+        <translation>Go</translation>
+    </message>
+</context>

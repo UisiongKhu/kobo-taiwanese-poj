@@ -1,0 +1,43 @@
+<context>
+    <name>N3SettingsBluetoothView</name>
+    <message>
+        <source>:/images/spinner/spinner_sml_black.mng</source>
+        <translation>:/images/spinner/spinner_sml_black.mng</translation>
+    </message>
+    <message>
+        <source>Bluetooth</source>
+        <translation>Bluetooth</translation>
+    </message>
+    <message>
+        <source>Bluetooth device alias: </source>
+        <translation>Bluetooth device alias: </translation>
+    </message>
+    <message>
+        <source>Bluetooth Help</source>
+        <translation>Bluetooth Help</translation>
+    </message>
+    <message>
+        <source>Devices</source>
+        <translation>Devices</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <source>OPTIONS</source>
+        <translation>OPTIONS</translation>
+    </message>
+    <message>
+        <source>Scanning...</source>
+        <translation>Scanning...</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Turn on Bluetooth to connect to nearby devices.</source>
+        <translation>Turn on Bluetooth to connect to nearby devices.</translation>
+    </message>
+</context>

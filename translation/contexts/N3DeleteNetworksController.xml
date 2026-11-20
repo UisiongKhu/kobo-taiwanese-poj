@@ -1,0 +1,29 @@
+<context>
+    <name>N3DeleteNetworksController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Delete All?</source>
+        <translation>Delete All?</translation>
+    </message>
+    <message>
+        <source>Delete known networks</source>
+        <translation>Delete known networks</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Select All (%1)</source>
+        <translation>Select All (%1)</translation>
+    </message>
+    <message numerus="yes">
+        <source>This will delete all %n known network(s) in your list.</source>
+        <translation>
+            <numerusform>This will delete all %n known network(s) in your list.</numerusform>
+        </translation>
+    </message>
+</context>

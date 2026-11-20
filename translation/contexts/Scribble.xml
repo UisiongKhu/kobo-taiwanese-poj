@@ -1,0 +1,33 @@
+<context>
+    <name>Scribble</name>
+    <message>
+        <source>Are you sure you want to save
+%1?</source>
+        <translation>Are you sure you want to save
+%1?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Image saved</source>
+        <translation>Image saved</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Reset image</source>
+        <translation>Reset image</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Save image</translation>
+    </message>
+    <message>
+        <source>Would you like to start a new drawing?</source>
+        <translation>Would you like to start a new drawing?</translation>
+    </message>
+</context>

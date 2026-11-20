@@ -1,0 +1,11 @@
+<context>
+    <name>AudiobooksPage</name>
+    <message>
+        <source>Audiobooks are an easy way to fit more reading into your life. Find audiobooks in the %1, and listen with your headphones, car stereo, or speaker equipped with Bluetooth® wireless technology.</source>
+        <translation>Audiobooks are an easy way to fit more reading into your life. Find audiobooks in the %1, and listen with your headphones, car stereo, or speaker equipped with Bluetooth® wireless technology.</translation>
+    </message>
+    <message>
+        <source>Listen to %1 Audiobooks</source>
+        <translation>Listen to %1 Audiobooks</translation>
+    </message>
+</context>

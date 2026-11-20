@@ -1,0 +1,27 @@
+<context>
+    <name>N3BrowserFavouritesView</name>
+    <message>
+        <source>Are you sure you want to remove %1?</source>
+        <translation>Are you sure you want to remove %1?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Favourites</source>
+        <translation>Favourites</translation>
+    </message>
+    <message>
+        <source>Page %1 &lt;i&gt;of&lt;/i&gt; %2</source>
+        <translation>Page %1 &lt;i&gt;of&lt;/i&gt; %2</translation>
+    </message>
+    <message>
+        <source>Remove favourite</source>
+        <translation>Remove favourite</translation>
+    </message>
+</context>

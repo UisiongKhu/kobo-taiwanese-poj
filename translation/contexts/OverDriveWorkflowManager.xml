@@ -1,0 +1,61 @@
+<context>
+    <name>OverDriveWorkflowManager</name>
+    <message>
+        <source>Connecting to OverDrive</source>
+        <translation>Connecting to OverDrive</translation>
+    </message>
+    <message>
+        <source>Expired</source>
+        <translation>Expired</translation>
+    </message>
+    <message numerus="yes">
+        <source>Expires in %n days</source>
+        <translation>
+            <numerusform>Expires in %n days</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Expiring today</source>
+        <translation>Expiring today</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>Later</translation>
+    </message>
+    <message>
+        <source>Please try again. If the problem persists, please try using your public library’s website instead, and then sync your eReader.</source>
+        <translation>Please try again. If the problem persists, please try using your public library’s website instead, and then sync your eReader.</translation>
+    </message>
+    <message>
+        <source>Sync now</source>
+        <translation>Sync now</translation>
+    </message>
+    <message>
+        <source>Sync required</source>
+        <translation>Sync required</translation>
+    </message>
+    <message>
+        <source>There seems to be a problem</source>
+        <translation>There seems to be a problem</translation>
+    </message>
+    <message>
+        <source>Want to keep reading?</source>
+        <translation>Want to keep reading?</translation>
+    </message>
+    <message>
+        <source>We've noticed that your date and time settings have been changed. If you wish to continue reading your OverDrive items, please sync your eReader over Wi Fi. </source>
+        <translation>We've noticed that your date and time settings have been changed. If you wish to continue reading your OverDrive items, please sync your eReader over Wi Fi. </translation>
+    </message>
+    <message>
+        <source>Your lending period has ended. Request this item again or buy a copy to read at your leisure. </source>
+        <translation>Your lending period has ended. Request this item again or buy a copy to read at your leisure. </translation>
+    </message>
+    <message>
+        <source>Your lending period has ended. Unfortunately this book is no longer available from your Library.</source>
+        <translation>Your lending period has ended. Unfortunately this book is no longer available from your Library.</translation>
+    </message>
+    <message>
+        <source>Your lending period has ended. You can buy a copy to continue reading.</source>
+        <translation>Your lending period has ended. You can buy a copy to continue reading.</translation>
+    </message>
+</context>

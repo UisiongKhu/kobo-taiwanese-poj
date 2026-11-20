@@ -1,0 +1,35 @@
+<context>
+    <name>WirelessAddNetworkView</name>
+    <message>
+        <source> Show password</source>
+        <translation> Show password</translation>
+    </message>
+    <message>
+        <source>%1 password</source>
+        <translation>%1 password</translation>
+    </message>
+    <message>
+        <source>Enter the name and password (if required) of the network.</source>
+        <translation>Enter the name and password (if required) of the network.</translation>
+    </message>
+    <message>
+        <source>Identity</source>
+        <translation>Identity</translation>
+    </message>
+    <message>
+        <source>Network name</source>
+        <translation>Network name</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Password</translation>
+    </message>
+    <message>
+        <source>The network "%1" had trouble connecting, please try again.</source>
+        <translation>The network "%1" had trouble connecting, please try again.</translation>
+    </message>
+    <message>
+        <source>The network "%1" requires a password.</source>
+        <translation>The network "%1" requires a password.</translation>
+    </message>
+</context>

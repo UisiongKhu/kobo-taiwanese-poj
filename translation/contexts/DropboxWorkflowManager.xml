@@ -1,0 +1,45 @@
+<context>
+    <name>DropboxWorkflowManager</name>
+    <message>
+        <source> A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | /</source>
+        <translation> A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | /</translation>
+    </message>
+    <message>
+        <source>A problem with your network connection prevented Dropbox from being updated.
+
+Please check your connection and try again.</source>
+        <translation>A problem with your network connection prevented Dropbox from being updated.
+
+Please check your connection and try again.</translation>
+    </message>
+    <message>
+        <source>Dropbox Error</source>
+        <translation>Dropbox Error</translation>
+    </message>
+    <message>
+        <source>Dropbox Update Error</source>
+        <translation>Dropbox Update Error</translation>
+    </message>
+    <message>
+        <source>Loading</source>
+        <translation>Loading</translation>
+    </message>
+    <message>
+        <source>No Network Connection</source>
+        <translation>No Network Connection</translation>
+    </message>
+    <message numerus="yes">
+        <source>Sorry, %n Dropbox items could not be synced.</source>
+        <translation>
+            <numerusform>Sorry, %n Dropbox items could not be synced.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Sorry, something is preventing Dropbox from being updated right now. Please try again later.</source>
+        <translation>Sorry, something is preventing Dropbox from being updated right now. Please try again later.</translation>
+    </message>
+    <message>
+        <source>Sorry, the file "%1" could not be synced.</source>
+        <translation>Sorry, the file "%1" could not be synced.</translation>
+    </message>
+</context>

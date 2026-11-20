@@ -1,0 +1,75 @@
+<context>
+    <name>ConfirmationDialog</name>
+    <message>
+        <source>Auto natural light</source>
+        <translation>Auto natural light</translation>
+    </message>
+    <message>
+        <source>Demo Mode</source>
+        <translation>Demo Mode</translation>
+    </message>
+    <message>
+        <source>Dialog</source>
+        <translation>Dialog</translation>
+    </message>
+    <message>
+        <source>Don't forget to keep your PIN safe. If you forget it, you'll need to sign out, and may lose your recent bookmarks or annotations.</source>
+        <translation>Don't forget to keep your PIN safe. If you forget it, you'll need to sign out, and may lose your recent bookmarks or annotations.</translation>
+    </message>
+    <message>
+        <source>Enable</source>
+        <translation>Enable</translation>
+    </message>
+    <message>
+        <source>Get the best natural light throughout the day and enjoy a more comfortable night-time reading experience.</source>
+        <translation>Get the best natural light throughout the day and enjoy a more comfortable night-time reading experience.</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Not now</source>
+        <translation>Not now</translation>
+    </message>
+    <message>
+        <source>PIN changed</source>
+        <translation>PIN changed</translation>
+    </message>
+    <message>
+        <source>PIN lock enabled</source>
+        <translation>PIN lock enabled</translation>
+    </message>
+    <message>
+        <source>Please note: books cannot be purchased, downloaded, moved to the cloud or deleted when in Demo Mode.</source>
+        <translation>Please note: books cannot be purchased, downloaded, moved to the cloud or deleted when in Demo Mode.</translation>
+    </message>
+    <message>
+        <source>Please note: Markups aren't saved in Demo mode.</source>
+        <translation>Please note: Markups aren't saved in Demo mode.</translation>
+    </message>
+    <message>
+        <source>Please note: Notebooks aren't saved in Demo mode.</source>
+        <translation>Please note: Notebooks aren't saved in Demo mode.</translation>
+    </message>
+    <message>
+        <source>Please note: this feature is not accessible when in Demo Mode.</source>
+        <translation>Please note: this feature is not accessible when in Demo Mode.</translation>
+    </message>
+    <message>
+        <source>Please note: you cannot share on Facebook when in Demo Mode.</source>
+        <translation>Please note: you cannot share on Facebook when in Demo Mode.</translation>
+    </message>
+    <message>
+        <source>Quick Tip</source>
+        <translation>Quick Tip</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+</context>

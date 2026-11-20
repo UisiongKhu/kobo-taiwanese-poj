@@ -1,0 +1,31 @@
+<context>
+    <name>N3SettingsDateTimeView</name>
+    <message>
+        <source>Continue</source>
+        <translation>Continue</translation>
+    </message>
+    <message>
+        <source>Date:</source>
+        <translation>Date:</translation>
+    </message>
+    <message>
+        <source>SETTINGS</source>
+        <translation>SETTINGS</translation>
+    </message>
+    <message>
+        <source>Time zone:</source>
+        <translation>Time zone:</translation>
+    </message>
+    <message>
+        <source>Time:</source>
+        <translation>Time:</translation>
+    </message>
+    <message>
+        <source>Use 24-hour format</source>
+        <translation>Use 24-hour format</translation>
+    </message>
+    <message>
+        <source>We'll set your date and time automatically whenever you connect to a Wi Fi network. You can change your time zone by entering a nearby major city.</source>
+        <translation>We'll set your date and time automatically whenever you connect to a Wi Fi network. You can change your time zone by entering a nearby major city.</translation>
+    </message>
+</context>

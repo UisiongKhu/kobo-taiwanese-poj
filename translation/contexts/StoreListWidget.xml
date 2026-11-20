@@ -1,0 +1,19 @@
+<context>
+    <name>StoreListWidget</name>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+    <message>
+        <source>No Results</source>
+        <translation>No Results</translation>
+    </message>
+    <message>
+        <source>Similar to %1</source>
+        <translation>Similar to %1</translation>
+    </message>
+    <message>
+        <source>View all</source>
+        <translation>View all</translation>
+    </message>
+</context>

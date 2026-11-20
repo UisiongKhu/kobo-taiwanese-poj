@@ -1,0 +1,11 @@
+<context>
+    <name>SubscriptionUpgradeBanner</name>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Upgrade your Kobo Plus subscription</source>
+        <translation>Upgrade your Kobo Plus subscription</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>RedeemActionProxy</name>
+    <message>
+        <source>Redeem %0 Kobo Super Points</source>
+        <translation>Redeem %0 Kobo Super Points</translation>
+    </message>
+    <message>
+        <source>Redeem %0 pts</source>
+        <translation>Redeem %0 pts</translation>
+    </message>
+</context>

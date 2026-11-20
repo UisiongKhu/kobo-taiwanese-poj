@@ -1,0 +1,27 @@
+<context>
+    <name>ReadingMenuScrubberController</name>
+    <message>
+        <source>Archived</source>
+        <translation>Archived</translation>
+    </message>
+    <message>
+        <source>Back to page %1</source>
+        <translation>Back to page %1</translation>
+    </message>
+    <message>
+        <source>Loading...</source>
+        <translation>Loading...</translation>
+    </message>
+    <message>
+        <source>Page %1 of %2</source>
+        <translation>Page %1 of %2</translation>
+    </message>
+    <message>
+        <source>Re-added to list</source>
+        <translation>Re-added to list</translation>
+    </message>
+    <message>
+        <source>Untitled Chapter</source>
+        <translation>Untitled Chapter</translation>
+    </message>
+</context>

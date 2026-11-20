@@ -1,0 +1,11 @@
+<context>
+    <name>TopPicksHomeWidget</name>
+    <message>
+        <source>Top 50 Books</source>
+        <translation>Top 50 Books</translation>
+    </message>
+    <message>
+        <source>TOP PICKS</source>
+        <translation>TOP PICKS</translation>
+    </message>
+</context>

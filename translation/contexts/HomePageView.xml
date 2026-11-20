@@ -1,0 +1,23 @@
+<context>
+    <name>HomePageView</name>
+    <message>
+        <source>Borrow eBooks from your public library</source>
+        <translation>Borrow eBooks from your public library</translation>
+    </message>
+    <message>
+        <source>Find your next book in Kobo Plus or our store</source>
+        <translation>Find your next book in Kobo Plus or our store</translation>
+    </message>
+    <message>
+        <source>Find your next great read</source>
+        <translation>Find your next great read</translation>
+    </message>
+    <message>
+        <source>Home</source>
+        <translation>Home</translation>
+    </message>
+    <message>
+        <source>OverDrive</source>
+        <translation>OverDrive</translation>
+    </message>
+</context>

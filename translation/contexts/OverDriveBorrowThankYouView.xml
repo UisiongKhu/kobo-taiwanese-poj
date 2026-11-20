@@ -1,0 +1,35 @@
+<context>
+    <name>OverDriveBorrowThankYouView</name>
+    <message>
+        <source>&lt;i&gt;%0&lt;/i&gt; will be downloaded to your eReader. Your loan of this item expires on %1.</source>
+        <translation>&lt;i&gt;%0&lt;/i&gt; will be downloaded to your eReader. Your loan of this item expires on %1.</translation>
+    </message>
+    <message>
+        <source>Go to Books</source>
+        <translation>Go to Books</translation>
+    </message>
+    <message>
+        <source>Go to Holds</source>
+        <translation>Go to Holds</translation>
+    </message>
+    <message>
+        <source>Need to change email?</source>
+        <translation>Need to change email?</translation>
+    </message>
+    <message>
+        <source>Shop Kobo</source>
+        <translation>Shop Kobo</translation>
+    </message>
+    <message>
+        <source>You've checked out an item!</source>
+        <translation>You've checked out an item!</translation>
+    </message>
+    <message>
+        <source>You've placed &lt;i&gt;%0&lt;/i&gt; on hold with your library. We'll send an email to &lt;b&gt;%1&lt;/b&gt; when it becomes available.</source>
+        <translation>You've placed &lt;i&gt;%0&lt;/i&gt; on hold with your library. We'll send an email to &lt;b&gt;%1&lt;/b&gt; when it becomes available.</translation>
+    </message>
+    <message>
+        <source>You've placed an item on hold</source>
+        <translation>You've placed an item on hold</translation>
+    </message>
+</context>

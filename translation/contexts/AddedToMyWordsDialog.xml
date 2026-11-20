@@ -1,0 +1,15 @@
+<context>
+    <name>AddedToMyWordsDialog</name>
+    <message>
+        <source>Added to My Words</source>
+        <translation>Added to My Words</translation>
+    </message>
+    <message>
+        <source>Got it</source>
+        <translation>Got it</translation>
+    </message>
+    <message>
+        <source>We've added this word to your vocabulary list which is available under Activity in the main menu. From there, you can review all of your words, read definitions, and view examples of how they're used in your books.</source>
+        <translation>We've added this word to your vocabulary list which is available under Activity in the main menu. From there, you can review all of your words, read definitions, and view examples of how they're used in your books.</translation>
+    </message>
+</context>

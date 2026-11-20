@@ -1,0 +1,83 @@
+<context>
+    <name>N3SettingsLibraryView</name>
+    <message numerus="yes">
+        <source>%n ITEM(S)</source>
+        <translation>
+            <numerusform>%n ITEM(S)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>ARTICLE MANAGEMENT</source>
+        <translation>ARTICLE MANAGEMENT</translation>
+    </message>
+    <message>
+        <source>BOOK MANAGEMENT</source>
+        <translation>BOOK MANAGEMENT</translation>
+    </message>
+    <message>
+        <source>Downloaded %1 books</source>
+        <translation>Downloaded %1 books</translation>
+    </message>
+    <message>
+        <source>Downloaded Dropbox books</source>
+        <translation>Downloaded Dropbox books</translation>
+    </message>
+    <message>
+        <source>Downloaded Google Drive books</source>
+        <translation>Downloaded Google Drive books</translation>
+    </message>
+    <message>
+        <source>Downloaded Instapaper articles</source>
+        <translation>Downloaded Instapaper articles</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Downloaded Kobo books</source>
+        <translation>Downloaded Kobo books</translation>
+    </message>
+    <message>
+        <source>Downloaded Pocket articles</source>
+        <translation>Downloaded Pocket articles</translation>
+    </message>
+    <message>
+        <source>Downloaded previews</source>
+        <translation>Downloaded previews</translation>
+    </message>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+    <message>
+        <source>Imported items</source>
+        <translation>Imported items</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>On</translation>
+    </message>
+    <message>
+        <source>Once you’ve marked a %1 book as finished, remove the download from your eReader to free up space:</source>
+        <translation>Once you’ve marked a %1 book as finished, remove the download from your eReader to free up space:</translation>
+    </message>
+    <message>
+        <source>Once you’ve marked a Kobo book as finished, remove the download from your eReader to free up space:</source>
+        <translation>Once you’ve marked a Kobo book as finished, remove the download from your eReader to free up space:</translation>
+    </message>
+    <message>
+        <source>Remove all</source>
+        <translation>Remove all</translation>
+    </message>
+    <message>
+        <source>Remove Instapaper articles from this eReader when you archive them:</source>
+        <translation>Remove Instapaper articles from this eReader when you archive them:</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Remove Pocket articles from this eReader when you archive them:</source>
+        <translation>Remove Pocket articles from this eReader when you archive them:</translation>
+    </message>
+    <message>
+        <source>Sketches</source>
+        <translation>Sketches</translation>
+    </message>
+</context>

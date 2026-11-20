@@ -1,0 +1,27 @@
+<context>
+    <name>OverDriveSetupCompleteView</name>
+    <message>
+        <source>Browse</source>
+        <translation>Browse</translation>
+    </message>
+    <message>
+        <source>Learn more about OverDrive</source>
+        <translation>Learn more about OverDrive</translation>
+    </message>
+    <message>
+        <source>or  </source>
+        <translation>or  </translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>You can now browse or search the Kobo catalogue to find books to borrow, buy, or preview.</source>
+        <translation>You can now browse or search the Kobo catalogue to find books to borrow, buy, or preview.</translation>
+    </message>
+    <message>
+        <source>You're all set to start borrowing</source>
+        <translation>You're all set to start borrowing</translation>
+    </message>
+</context>

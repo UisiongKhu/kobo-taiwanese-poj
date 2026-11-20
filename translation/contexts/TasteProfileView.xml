@@ -1,0 +1,15 @@
+<context>
+    <name>TasteProfileView</name>
+    <message>
+        <source>0 results found.</source>
+        <translation>0 results found.</translation>
+    </message>
+    <message>
+        <source>Please try a different search term.</source>
+        <translation>Please try a different search term.</translation>
+    </message>
+    <message>
+        <source>See another question</source>
+        <translation>See another question</translation>
+    </message>
+</context>

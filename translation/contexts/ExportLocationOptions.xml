@@ -1,0 +1,39 @@
+<context>
+    <name>ExportLocationOptions</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Export Notebook</source>
+        <translation>Export Notebook</translation>
+    </message>
+    <message>
+        <source>Export to Computer</source>
+        <translation>Export to Computer</translation>
+    </message>
+    <message>
+        <source>Export to Dropbox</source>
+        <translation>Export to Dropbox</translation>
+    </message>
+    <message>
+        <source>Export to Google Drive</source>
+        <translation>Export to Google Drive</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Next</translation>
+    </message>
+    <message>
+        <source>You can access this file by connecting your eReader to your computer with a USB cable.</source>
+        <translation>You can access this file by connecting your eReader to your computer with a USB cable.</translation>
+    </message>
+    <message>
+        <source>You can access this file in the Rakuten Kobo folder of your Dropbox account.</source>
+        <translation>You can access this file in the Rakuten Kobo folder of your Dropbox account.</translation>
+    </message>
+    <message>
+        <source>You can access this file in the Rakuten Kobo folder of your Google Drive account.</source>
+        <translation>You can access this file in the Rakuten Kobo folder of your Google Drive account.</translation>
+    </message>
+</context>

@@ -1,0 +1,15 @@
+<context>
+    <name>IInkExportMenuController</name>
+    <message>
+        <source>Back</source>
+        <translation>Back</translation>
+    </message>
+    <message>
+        <source>Export full notebook</source>
+        <translation>Export full notebook</translation>
+    </message>
+    <message>
+        <source>Export this page</source>
+        <translation>Export this page</translation>
+    </message>
+</context>

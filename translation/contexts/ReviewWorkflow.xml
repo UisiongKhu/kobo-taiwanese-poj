@@ -1,0 +1,27 @@
+<context>
+    <name>ReviewWorkflow</name>
+    <message>
+        <source>Are you sure you want to delete your review?</source>
+        <translation>Are you sure you want to delete your review?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Deleting a review also clears the related star rating.</source>
+        <translation>Deleting a review also clears the related star rating.</translation>
+    </message>
+    <message>
+        <source>You need to be online to delete a review.</source>
+        <translation>You need to be online to delete a review.</translation>
+    </message>
+    <message>
+        <source>Your review has been deleted</source>
+        <translation>Your review has been deleted</translation>
+    </message>
+</context>

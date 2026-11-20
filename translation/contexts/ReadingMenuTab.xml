@@ -1,0 +1,11 @@
+<context>
+    <name>ReadingMenuTab</name>
+    <message>
+        <source>Annotations</source>
+        <translation>Annotations</translation>
+    </message>
+    <message>
+        <source>Table of Contents</source>
+        <translation>Table of Contents</translation>
+    </message>
+</context>

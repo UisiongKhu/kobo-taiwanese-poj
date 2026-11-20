@@ -1,0 +1,53 @@
+<context>
+    <name>EditShelfView</name>
+    <message numerus="yes">
+        <source>%n result(s) found for "%1"</source>
+        <translation>
+            <numerusform>%n result(s) found for "%1"</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Add Books</source>
+        <translation>Add Books</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message>
+        <source>Sort: Author</source>
+        <translation>Sort: Author</translation>
+    </message>
+    <message>
+        <source>Sort: Date Added</source>
+        <translation>Sort: Date Added</translation>
+    </message>
+    <message>
+        <source>Sort: File size</source>
+        <translation>Sort: File size</translation>
+    </message>
+    <message>
+        <source>Sort: File type</source>
+        <translation>Sort: File type</translation>
+    </message>
+    <message>
+        <source>Sort: Recent</source>
+        <translation>Sort: Recent</translation>
+    </message>
+    <message>
+        <source>Sort: Series</source>
+        <translation>Sort: Series</translation>
+    </message>
+    <message>
+        <source>Sort: Title</source>
+        <translation>Sort: Title</translation>
+    </message>
+</context>

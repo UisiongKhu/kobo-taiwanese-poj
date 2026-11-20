@@ -1,0 +1,15 @@
+<context>
+    <name>MissingBooksAccountPage</name>
+    <message>
+        <source>Change account</source>
+        <translation>Change account</translation>
+    </message>
+    <message>
+        <source>If syncing didn't help, you might have more than one account. Please confirm that %1 is the account you used to purchase the missing books.</source>
+        <translation>If syncing didn't help, you might have more than one account. Please confirm that %1 is the account you used to purchase the missing books.</translation>
+    </message>
+    <message>
+        <source>Step 2. Check your account</source>
+        <translation>Step 2. Check your account</translation>
+    </message>
+</context>

@@ -1,0 +1,84 @@
+<context>
+    <name>PlugWorkflowManager</name>
+    <message numerus="yes">
+        <source>%n book(s) not imported</source>
+        <translation>
+            <numerusform>%n book(s) not imported</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Books and dictionaries synced to this Micro SD card will not be available until you reinsert the card.</source>
+        <translation>Books and dictionaries synced to this Micro SD card will not be available until you reinsert the card.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Changing the VCOM number is only recommended during display or motherboard repairs.</source>
+        <translation>Changing the VCOM number is only recommended during display or motherboard repairs.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Computer detected</source>
+        <translation>Computer detected</translation>
+    </message>
+    <message>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <source>Critical Error</source>
+        <translation>Critical Error</translation>
+    </message>
+    <message>
+        <source>If the motherboard's stored VCOM number doesn't match the VCOM number associated with the connected E-ink display, you might see ghosting or a fuzzy / unclear picture.</source>
+        <translation>If the motherboard's stored VCOM number doesn't match the VCOM number associated with the connected E-ink display, you might see ghosting or a fuzzy / unclear picture.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>If the VCOM numbers stay mismatched for long periods of time, this may result in permanent damage to the E-ink display.</source>
+        <translation>If the VCOM numbers stay mismatched for long periods of time, this may result in permanent damage to the E-ink display.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Invalid VCOM</source>
+        <translation>Invalid VCOM</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Invalid VCOM value %1, please try again.</source>
+        <translation>Invalid VCOM value %1, please try again.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>Micro SD Card Removed</source>
+        <translation>Micro SD Card Removed</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>To read Adobe DRM books, you'll need to use Adobe Digital Editions (ADE) to import them to your eReader. Please visit %1 for more information.</source>
+        <translation>To read Adobe DRM books, you'll need to use Adobe Digital Editions (ADE) to import them to your eReader. Please visit %1 for more information.</translation>
+    </message>
+    <message>
+        <source>Update VCOM?</source>
+        <translation>Update VCOM?</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>VCOM: %1 mV detected, update? The device will be restarted.</source>
+        <translation>VCOM: %1 mV detected, update? The device will be restarted.</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>We couldn't recognize your Micro SD card. Please format it to FAT32 and try again.</source>
+        <translation>We couldn't recognize your Micro SD card. Please format it to FAT32 and try again.</translation>
+    </message>
+    <message>
+        <source>Would you like to connect your eReader to your computer to manage files?</source>
+        <translation>Would you like to connect your eReader to your computer to manage files?</translation>
+    </message>
+</context>

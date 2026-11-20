@@ -1,0 +1,47 @@
+<context>
+    <name>AdvancedFontSettingsView</name>
+    <message>
+        <source>Adjust the weight and sharpness of the currently selected font face.</source>
+        <translation>Adjust the weight and sharpness of the currently selected font face.</translation>
+    </message>
+    <message>
+        <source>AFTER</source>
+        <translation>AFTER</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>Apply</translation>
+    </message>
+    <message>
+        <source>BEFORE</source>
+        <translation>BEFORE</translation>
+    </message>
+    <message>
+        <source>Font Face:</source>
+        <translation>Font Face:</translation>
+    </message>
+    <message>
+        <source>Font Size:</source>
+        <translation>Font Size:</translation>
+    </message>
+    <message>
+        <source>Form</source>
+        <translation>Form</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Off</translation>
+    </message>
+    <message>
+        <source>Revert</source>
+        <translation>Revert</translation>
+    </message>
+    <message>
+        <source>TYPEGENIUS</source>
+        <translation>TYPEGENIUS</translation>
+    </message>
+    <message>
+        <source>Weight:</source>
+        <translation>Weight:</translation>
+    </message>
+</context>

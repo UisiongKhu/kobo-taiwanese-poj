@@ -1,0 +1,11 @@
+<context>
+    <name>OverDrivePage</name>
+    <message>
+        <source>Borrow public library books</source>
+        <translation>Borrow public library books</translation>
+    </message>
+    <message>
+        <source>With OverDrive on your %1, all you need is a library card and a Wi Fi connection to borrow eBooks from your public library. Browse, borrow, and place holds on library books directly from your eReader.</source>
+        <translation>With OverDrive on your %1, all you need is a library card and a Wi Fi connection to borrow eBooks from your public library. Browse, borrow, and place holds on library books directly from your eReader.</translation>
+    </message>
+</context>

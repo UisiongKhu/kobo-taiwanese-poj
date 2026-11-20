@@ -1,0 +1,33 @@
+<context>
+    <name>BookInfoWidgetController</name>
+    <message numerus="yes">
+        <source>Also available for %n credit(s)</source>
+        <translation>
+            <numerusform>Also available for %n credit(s)</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Book Title</source>
+        <translation>Book Title</translation>
+    </message>
+    <message>
+        <source>Included with Kobo Plus</source>
+        <translation>Included with Kobo Plus</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Learn more</translation>
+    </message>
+    <message>
+        <source>Renew</source>
+        <translation>Renew</translation>
+    </message>
+    <message>
+        <source>Start free trial</source>
+        <translation>Start free trial</translation>
+    </message>
+    <message>
+        <source>Upgrade</source>
+        <translation>Upgrade</translation>
+    </message>
+</context>

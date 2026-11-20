@@ -1,0 +1,31 @@
+<context>
+    <name>WishlistActionProxy</name>
+    <message>
+        <source>Added to Wishlist</source>
+        <translation>Added to Wishlist</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+    <message>
+        <source>Start free trial</source>
+        <translation>Start free trial</translation>
+    </message>
+    <message>
+        <source>To read the full version of this book, start your free trial subscription to Kobo Plus today!</source>
+        <translation>To read the full version of this book, start your free trial subscription to Kobo Plus today!</translation>
+    </message>
+    <message>
+        <source>We've added this book to your Wishlist.</source>
+        <translation>We've added this book to your Wishlist.</translation>
+    </message>
+    <message>
+        <source>We've removed this book from your Wishlist.</source>
+        <translation>We've removed this book from your Wishlist.</translation>
+    </message>
+    <message>
+        <source>Wishlist</source>
+        <translation>Wishlist</translation>
+    </message>
+</context>

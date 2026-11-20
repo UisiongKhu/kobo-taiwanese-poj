@@ -1,0 +1,27 @@
+<context>
+    <name>IInkRenameNoteController</name>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Create a name for your notebook e.g. "Ideas".</source>
+        <translation>Create a name for your notebook e.g. "Ideas".</translation>
+    </message>
+    <message>
+        <source>Rename Notebook</source>
+        <translation>Rename Notebook</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <source>Sorry. A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</source>
+        <translation>Sorry. A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | / ! . ( ) $</translation>
+    </message>
+    <message>
+        <source>Sorry. A notebook with this name already exists.</source>
+        <translation>Sorry. A notebook with this name already exists.</translation>
+    </message>
+</context>

@@ -1,0 +1,23 @@
+<context>
+    <name>WirelessNetworkInfoWidget</name>
+    <message>
+        <source>Authentication:</source>
+        <translation>Authentication:</translation>
+    </message>
+    <message>
+        <source>Encryption:</source>
+        <translation>Encryption:</translation>
+    </message>
+    <message>
+        <source>Security Mode:</source>
+        <translation>Security Mode:</translation>
+    </message>
+    <message>
+        <source>Service Set:</source>
+        <translation>Service Set:</translation>
+    </message>
+    <message>
+        <source>SSID:</source>
+        <translation>SSID:</translation>
+    </message>
+</context>

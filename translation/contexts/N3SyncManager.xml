@@ -1,0 +1,79 @@
+<context>
+    <name>N3SyncManager</name>
+    <message>
+        <source>"%1" was too large to sync (larger than 100MB). To continue syncing, try to make space by deleting pages.</source>
+        <translation>"%1" was too large to sync (larger than 100MB). To continue syncing, try to make space by deleting pages.</translation>
+    </message>
+    <message>
+        <source>Cannot complete Sync</source>
+        <translation>Cannot complete Sync</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>Later</translation>
+    </message>
+    <message>
+        <source>Low Battery</source>
+        <translation>Low Battery</translation>
+    </message>
+    <message>
+        <source>Manage books</source>
+        <translation>Manage books</translation>
+    </message>
+    <message>
+        <source>Micro SD Detected</source>
+        <translation>Micro SD Detected</translation>
+    </message>
+    <message>
+        <source>NO</source>
+        <translation>NO</translation>
+    </message>
+    <message>
+        <source>Notebook sync limit reached</source>
+        <translation>Notebook sync limit reached</translation>
+    </message>
+    <message>
+        <source>Notebook too large to sync</source>
+        <translation>Notebook too large to sync</translation>
+    </message>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Please reinsert the Micro SD card and tap Sync to continue downloading your items.</source>
+        <translation>Please reinsert the Micro SD card and tap Sync to continue downloading your items.</translation>
+    </message>
+    <message>
+        <source>When your eReader gets full, we will store content on your Micro SD card.</source>
+        <translation>When your eReader gets full, we will store content on your Micro SD card.</translation>
+    </message>
+    <message>
+        <source>YES</source>
+        <translation>YES</translation>
+    </message>
+    <message>
+        <source>You've reached the 10GB limit for notebook syncing. To continue syncing notebooks, try make space by deleting unused notebooks.</source>
+        <translation>You've reached the 10GB limit for notebook syncing. To continue syncing notebooks, try make space by deleting unused notebooks.</translation>
+    </message>
+    <message>
+        <source>You've used up all of your eReader's storage space. You'll need to insert a Micro SD card - or remove some downloads or imported books - to add more.</source>
+        <translation>You've used up all of your eReader's storage space. You'll need to insert a Micro SD card - or remove some downloads or imported books - to add more.</translation>
+    </message>
+    <message>
+        <source>You've used up all of your eReader's storage space. You'll need to remove some downloads or imported books to add more.</source>
+        <translation>You've used up all of your eReader's storage space. You'll need to remove some downloads or imported books to add more.</translation>
+    </message>
+    <message>
+        <source>Your eReader is Full</source>
+        <translation>Your eReader is Full</translation>
+    </message>
+    <message>
+        <source>Your eReader is low on power and can't finish updating. Please try again after you've recharged your eReader.</source>
+        <translation>Your eReader is low on power and can't finish updating. Please try again after you've recharged your eReader.</translation>
+    </message>
+    <message>
+        <source>Your eReader is low on power. If you start an update it may not be able to finish. Do you want to try anyway?</source>
+        <translation>Your eReader is low on power. If you start an update it may not be able to finish. Do you want to try anyway?</translation>
+    </message>
+</context>

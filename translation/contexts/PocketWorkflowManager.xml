@@ -1,0 +1,27 @@
+<context>
+    <name>PocketWorkflowManager</name>
+    <message>
+        <source>A problem with your network connection prevented Pocket from being updated.
+
+Please check your connection and try again.</source>
+        <translation>A problem with your network connection prevented Pocket from being updated.
+
+Please check your connection and try again.</translation>
+    </message>
+    <message>
+        <source>Loading</source>
+        <translation>Loading</translation>
+    </message>
+    <message>
+        <source>No Network Connection</source>
+        <translation>No Network Connection</translation>
+    </message>
+    <message>
+        <source>Pocket Update Error</source>
+        <translation>Pocket Update Error</translation>
+    </message>
+    <message>
+        <source>Sorry, something is preventing Pocket from being updated right now. Please try again later.</source>
+        <translation>Sorry, something is preventing Pocket from being updated right now. Please try again later.</translation>
+    </message>
+</context>

@@ -1,0 +1,11 @@
+<context>
+    <name>SideLoadingPage</name>
+    <message>
+        <source>1. Connect the USB cable to your eReader and computer.&lt;br&gt;&lt;br&gt;2. Drag eBooks from your computer into the %1 eReader’ drive. Supported eBook file formats include: EPUB, PDF, MOBI, CBZ, and CBR.&lt;br&gt;&lt;br&gt;3. Eject your eReader.</source>
+        <translation>1. Connect the USB cable to your eReader and computer.&lt;br&gt;&lt;br&gt;2. Drag eBooks from your computer into the %1 eReader’ drive. Supported eBook file formats include: EPUB, PDF, MOBI, CBZ, and CBR.&lt;br&gt;&lt;br&gt;3. Eject your eReader.</translation>
+    </message>
+    <message>
+        <source>Adding eBooks from your computer</source>
+        <translation>Adding eBooks from your computer</translation>
+    </message>
+</context>

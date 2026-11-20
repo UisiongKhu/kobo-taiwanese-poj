@@ -1,0 +1,39 @@
+<context>
+    <name>BoggleGame</name>
+    <message>
+        <source>GAME OVER</source>
+        <translation>GAME OVER</translation>
+    </message>
+    <message>
+        <source>HIGH SCORES:</source>
+        <translation>HIGH SCORES:</translation>
+    </message>
+    <message>
+        <source>NO</source>
+        <translation>NO</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quit</translation>
+    </message>
+    <message>
+        <source>Score: %1 / %2</source>
+        <translation>Score: %1 / %2</translation>
+    </message>
+    <message>
+        <source>Want to play again?</source>
+        <translation>Want to play again?</translation>
+    </message>
+    <message>
+        <source>Word Scramble</source>
+        <translation>Word Scramble</translation>
+    </message>
+    <message>
+        <source>Words found: %1 / %2</source>
+        <translation>Words found: %1 / %2</translation>
+    </message>
+    <message>
+        <source>YES</source>
+        <translation>YES</translation>
+    </message>
+</context>

@@ -1,0 +1,59 @@
+<context>
+    <name>DetailedReviewView</name>
+    <message>
+        <source>%0 of %1 people found this helpful</source>
+        <translation>%0 of %1 people found this helpful</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to report this review for inappropriate content?</source>
+        <translation>Are you sure you want to report this review for inappropriate content?</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <source>Helpful?</source>
+        <translation>Helpful?</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <source>Page %0 of %1</source>
+        <translation>Page %0 of %1</translation>
+    </message>
+    <message>
+        <source>Report</source>
+        <translation>Report</translation>
+    </message>
+    <message>
+        <source>Reported</source>
+        <translation>Reported</translation>
+    </message>
+    <message>
+        <source>Share</source>
+        <translation>Share</translation>
+    </message>
+    <message>
+        <source>Thanks for your feedback</source>
+        <translation>Thanks for your feedback</translation>
+    </message>
+    <message>
+        <source>This review has been reported</source>
+        <translation>This review has been reported</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Yes</translation>
+    </message>
+    <message>
+        <source>you</source>
+        <translation>you</translation>
+    </message>
+</context>

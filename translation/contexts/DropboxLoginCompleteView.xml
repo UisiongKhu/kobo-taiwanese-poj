@@ -1,0 +1,29 @@
+<context>
+    <name>DropboxLoginCompleteView</name>
+    <message>
+        <source>&lt;h2&gt;Your %1 eReader is now linked with Dropbox&lt;/h2&gt;</source>
+        <translation>&lt;h2&gt;Your %1 eReader is now linked with Dropbox&lt;/h2&gt;</translation>
+    </message>
+    <message>
+        <source>&lt;p style="font-family: Georgia;"&gt;eBooks and documents in your Dropbox folder will also now appear on your eReader under More &gt; My Dropbox. Once you download an item from My Dropbox, you'll find it under My Books. </source>
+        <translation>&lt;p style="font-family: Georgia;"&gt;eBooks and documents in your Dropbox folder will also now appear on your eReader under More &gt; My Dropbox. Once you download an item from My Dropbox, you'll find it under My Books. </translation>
+    </message>
+    <message>
+        <source>&lt;p style="font-family: Georgia;"&gt;You can now export notebooks from your eReader to Dropbox.&lt;/p&gt;</source>
+        <translation>&lt;p style="font-family: Georgia;"&gt;You can now export notebooks from your eReader to Dropbox.&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>eBooks and documents in your Dropbox folder will also now appear on your eReader under More &gt; My Dropbox. Once you download an item from My Dropbox, you'll find it under My Books. </source>
+        <translation>eBooks and documents in your Dropbox folder will also now appear on your eReader under More &gt; My Dropbox. Once you download an item from My Dropbox, you'll find it under My Books. </translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+    <message>
+        <source>If you make annotations in PDFs, we’ll sync them back to Dropbox.&lt;/p&gt;</source>
+        <translation>If you make annotations in PDFs, we’ll sync them back to Dropbox.&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>You can now export notebooks from your eReader to Dropbox.&lt;/p&gt;</source>
+        <translation>You can now export notebooks from your eReader to Dropbox.&lt;/p&gt;</translation>
+        <extracomment>4.43.23418</extracomment>
+    </message>
+</context>

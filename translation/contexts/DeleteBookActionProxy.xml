@@ -1,0 +1,7 @@
+<context>
+    <name>DeleteBookActionProxy</name>
+    <message>
+        <source>Remove</source>
+        <translation>Remove</translation>
+    </message>
+</context>
