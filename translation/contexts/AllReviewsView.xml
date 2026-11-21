@@ -2,22 +2,22 @@
     <name>AllReviewsView</name>
     <message>
         <source>Loading reviews...</source>
-        <translation>Loading reviews...</translation>
+        <translation>Tng teh lia̍h phêng lūn...</translation>
     </message>
     <message>
         <source>Sort: Highest rated</source>
-        <translation>Sort: Highest rated</translation>
+        <translation>Pâi: Siāng koân hun ·ê</translation>
     </message>
     <message>
         <source>Sort: Lowest rated</source>
-        <translation>Sort: Lowest rated</translation>
+        <translation>Pâi: Siāng kē hūn ·ê</translation>
     </message>
     <message>
         <source>Sort: Most helpful</source>
-        <translation>Sort: Most helpful</translation>
+        <translation>Pâi: Siāng ū lō͘ iōng ·ê</translation>
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Sort: Recent</translation>
+        <translation>Pâi: Siāng kīn</translation>
     </message>
 </context>

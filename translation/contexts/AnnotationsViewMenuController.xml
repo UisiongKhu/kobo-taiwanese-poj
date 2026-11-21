@@ -2,7 +2,7 @@
     <name>AnnotationsViewMenuController</name>
     <message>
         <source>Export Annotations</source>
-        <translation>Export Annotations</translation>
+        <translation>Chhut chù kái</translation>
     </message>
     <message>
         <source>List view</source>
@@ -18,6 +18,6 @@
     </message>
     <message>
         <source>Remove all</source>
-        <translation>Remove all</translation>
+        <translation>Lóng chóng hia̍t ka̍k</translation>
     </message>
 </context>

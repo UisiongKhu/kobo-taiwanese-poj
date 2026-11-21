@@ -2,62 +2,62 @@
     <name>ArticleLibraryView</name>
     <message>
         <source>Add articles to your Instapaper account and sync your eReader to start reading.</source>
-        <translation>Add articles to your Instapaper account and sync your eReader to start reading.</translation>
+        <translation>Thiⁿ bûn chiuⁿ ji̍p khì lí ê Instapaper kháu chō, soah ·lo̍h ·lâi sync kàu lí ê eReader lâi ka tha̍k.</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Add articles to your Pocket and sync your eReader to start reading.</source>
-        <translation>Add articles to your Pocket and sync your eReader to start reading.</translation>
+        <translation>Thiⁿ bûn chiuⁿ ji̍p khì lí ê Pocket, soah ·lo̍h ·lâi sync kàu lí ê eReader lâi ka tha̍k.</translation>
     </message>
     <message>
         <source>Articles from Instapaper</source>
-        <translation>Articles from Instapaper</translation>
+        <translation>Instapaper lâi ê bûn chiuⁿ</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Articles from Pocket</source>
-        <translation>Articles from Pocket</translation>
+        <translation>Pocket lâi ê bûn chiuⁿ</translation>
     </message>
     <message>
         <source>Filter: %0</source>
-        <translation>Filter: %0</translation>
+        <translation>Thai á: %0</translation>
     </message>
     <message>
         <source>How to add articles</source>
-        <translation>How to add articles</translation>
+        <translation>Án chóaⁿ thiⁿ bûn chiuⁿ</translation>
     </message>
     <message>
         <source>My Articles</source>
-        <translation>My Articles</translation>
+        <translation>Góa ê bûn chiuⁿ</translation>
     </message>
     <message>
         <source>Please wait while we sync your articles...</source>
-        <translation>Please wait while we sync your articles...</translation>
+        <translation>Teh sync lí ê bûn chiuⁿ, sió tán chi̍t ē...</translation>
     </message>
     <message>
         <source>Sort: %0</source>
-        <translation>Sort: %0</translation>
+        <translation>Pâi: %0</translation>
     </message>
     <message>
         <source>You have no articles in your archive</source>
-        <translation>You have no articles in your archive</translation>
+        <translation>Lí ê tóng àn khò͘ lāi bīn bô bûn chiuⁿ</translation>
     </message>
     <message>
         <source>You haven’t favourited any articles</source>
-        <translation>You haven’t favourited any articles</translation>
+        <translation>Lí 1 ê bûn chiuⁿ to bô chhi̍h siu chông</translation>
     </message>
     <message>
         <source>You haven’t liked any articles</source>
-        <translation>You haven’t liked any articles</translation>
+        <translation>Lí 1 ê bûn chiuⁿ to bô chhi̍h kah ì</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Your Instapaper account is empty</source>
-        <translation>Your Instapaper account is empty</translation>
+        <translation>Lí ê Instapeper kháu chō sī khang ·ê</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Your Pocket is empty</source>
-        <translation>Your Pocket is empty</translation>
+        <translation>Lí ê Pocket sī khang ·ê</translation>
     </message>
 </context>

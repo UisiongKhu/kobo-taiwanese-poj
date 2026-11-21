@@ -2,26 +2,26 @@
     <name>AnnotationSearchHeaderController</name>
     <message>
         <source>Filter: All</source>
-        <translation>Filter: All</translation>
+        <translation>Thai á: Lóng chóng</translation>
     </message>
     <message>
         <source>Filter: Highlights</source>
-        <translation>Filter: Highlights</translation>
+        <translation>Thai á: Phiau kì ·ê</translation>
     </message>
     <message>
         <source>Filter: Notes</source>
-        <translation>Filter: Notes</translation>
+        <translation>Thai á: Pit kì</translation>
     </message>
     <message>
         <source>Sort: Location A-Z</source>
-        <translation>Sort: Location A-Z</translation>
+        <translation>Pâi: Jī bó A-Z</translation>
     </message>
     <message>
         <source>Sort: Location Z-A</source>
-        <translation>Sort: Location Z-A</translation>
+        <translation>Pâi: Jī bó Z-A</translation>
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Sort: Recent</translation>
+        <translation>Pâi: Siāng kīn</translation>
     </message>
 </context>

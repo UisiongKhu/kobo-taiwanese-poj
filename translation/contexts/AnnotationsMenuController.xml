@@ -2,22 +2,22 @@
     <name>AnnotationsMenuController</name>
     <message>
         <source>All</source>
-        <translation>All</translation>
+        <translation>Lóng chóng</translation>
     </message>
     <message>
         <source>Bookmarks</source>
-        <translation>Bookmarks</translation>
+        <translation>Chheh seh á</translation>
     </message>
     <message>
         <source>Highlights</source>
-        <translation>Highlights</translation>
+        <translation>Phiau kì</translation>
     </message>
     <message>
         <source>Markups</source>
-        <translation>Markups</translation>
+        <translation>Kì ·lo̍h ·lâi ·ê</translation>
     </message>
     <message>
         <source>Notes</source>
-        <translation>Notes</translation>
+        <translation>Pit kì</translation>
     </message>
 </context>

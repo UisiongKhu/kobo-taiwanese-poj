@@ -2,22 +2,22 @@
     <name>ArchiveProxy</name>
     <message>
         <source>Cancel Download?</source>
-        <translation>Cancel Download?</translation>
+        <translation>Bô beh lia̍h ah?</translation>
     </message>
     <message>
         <source>If you cancel downloading "%1", you won't be able to listen to it on your eReader.</source>
-        <translation>If you cancel downloading "%1", you won't be able to listen to it on your eReader.</translation>
+        <translation>Lí nā bô beh lia̍h "%1", tio̍h bô thang tī lí ê eReader bīn téng ka thiaⁿ.</translation>
     </message>
     <message>
         <source>If you cancel downloading "%1", you won't be able to read it on your eReader.</source>
-        <translation>If you cancel downloading "%1", you won't be able to read it on your eReader.</translation>
+        <translation>Lí nā bô beh lia̍h "%1", tio̍h bô thang tī lí ê eReader bīn téng ka tha̍k.</translation>
     </message>
     <message>
         <source>No</source>
-        <translation>No</translation>
+        <translation>M̄</translation>
     </message>
     <message>
         <source>Yes</source>
-        <translation>Yes</translation>
+        <translation>Hó</translation>
     </message>
 </context>

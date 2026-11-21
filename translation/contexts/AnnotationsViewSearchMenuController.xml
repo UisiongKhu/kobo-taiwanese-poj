@@ -2,14 +2,14 @@
     <name>AnnotationsViewSearchMenuController</name>
     <message>
         <source>All</source>
-        <translation>All</translation>
+        <translation>Lóng chóng</translation>
     </message>
     <message>
         <source>Highlights</source>
-        <translation>Highlights</translation>
+        <translation>Phiau kì</translation>
     </message>
     <message>
         <source>Notes</source>
-        <translation>Notes</translation>
+        <translation>Pit kì</translation>
     </message>
 </context>

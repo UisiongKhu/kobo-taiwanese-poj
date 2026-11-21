@@ -2,18 +2,18 @@
     <name>AnnotationInputController</name>
     <message>
         <source>Bookmark: %1% into chapter</source>
-        <translation>Bookmark: %1% into chapter</translation>
+        <translation>Chheh seh á: Ji̍p tī tē %1% chiuⁿ</translation>
     </message>
     <message>
         <source>Edit Note</source>
-        <translation>Edit Note</translation>
+        <translation>Phian chi̍p pit kì</translation>
     </message>
     <message>
         <source>Note saved successfully</source>
-        <translation>Note saved successfully</translation>
+        <translation>Pit kì tú chûn sêng kong</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Tú chûn</translation>
     </message>
 </context>

@@ -2,18 +2,18 @@
     <name>AnnotationDetailsController</name>
     <message>
         <source>%1 · %2% INTO CHAPTER · %3</source>
-        <translation>%1 · %2% INTO CHAPTER · %3</translation>
+        <translation>%1 · %2% KÀU TĒ · %3 CHIUᴺ</translation>
     </message>
     <message>
         <source>Bookmark: %1% into chapter</source>
-        <translation>Bookmark: %1% into chapter</translation>
+        <translation>Chheh seh á: Ji̍p tī tē %1% chiuⁿ</translation>
     </message>
     <message>
         <source>Created: %1</source>
-        <translation>Created: %1</translation>
+        <translation>Khí chō: %1</translation>
     </message>
     <message>
         <source>Updated: %1</source>
-        <translation>Updated: %1</translation>
+        <translation>Ap tia̍t: %1</translation>
     </message>
 </context>
