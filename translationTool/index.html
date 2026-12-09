@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kobo POJ Translation Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <span class="brand-badge">POJ</span>
+          <div class="brand-text">
+            <h1>Kobo XML Translation Tool</h1>
+            <span id="folderStatus" class="folder-status">No folder opened</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="global-search-wrap">
+          <input
+            id="globalSearch"
+            type="search"
+            placeholder="Search across all XML files (source or translation)..."
+            autocomplete="off"
+          />
+          <button id="clearGlobalSearch" class="icon-btn hidden" title="Clear search">✕</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <label class="toggle-chip" title="Automatically save XML file to disk when editing (requires Chromium folder access)">
+          <input type="checkbox" id="autoSaveToggle" checked />
+          <span>Auto-save</span>
+        </label>
+
+        <button id="openFolderBtn" class="btn btn-primary" title="Open kobo-taiwanese-poj/translation/contexts">
+          Open <code>contexts</code> Folder
+        </button>
+
+        <button id="saveAllBtn" class="btn btn-secondary" disabled title="Save all modified XML files (Ctrl+Shift+S)">
+          Save All <span id="dirtyBadge" class="badge hidden">0</span>
+        </button>
+
+        <button id="themeToggleBtn" class="btn btn-ghost" title="Toggle light / dark theme">
+          ☀
+        </button>
+
+        <!-- Fallback directory input for browsers without File System Access API -->
+        <input
+          type="file"
+          id="fallbackFolderInput"
+          webkitdirectory
+          directory
+          multiple
+          class="hidden"
+        />
+      </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="workspace">
+      <!-- Left Sidebar: XML Files -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="stats-bar">
+            <div class="stats-row">
+              <span id="statsFiles">0 files</span>
+              <span id="statsMessages">0 strings</span>
+            </div>
+            <div class="progress-track">
+              <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <div class="stats-row stats-sub">
+              <span id="statsTranslated">0 translated</span>
+              <span id="statsEmpty">0 empty</span>
+            </div>
+          </div>
+
+          <input
+            id="fileSearch"
+            type="search"
+            class="sidebar-search"
+            placeholder="Filter XML files..."
+            autocomplete="off"
+          />
+
+          <div class="filter-pills" id="fileFilterPills">
+            <button class="pill active" data-filter="all">All</button>
+            <button class="pill" data-filter="empty">Empty</button>
+            <button class="pill" data-filter="same">Same</button>
+            <button class="pill" data-filter="modified">Modified</button>
+          </div>
+        </div>
+
+        <div id="fileList" class="file-list">
+          <div class="empty-state-small">
+            Click <strong>Open <code>contexts</code> Folder</strong> to load all <code>.xml</code> files.
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Main Content -->
+      <main class="main-pane">
+        <!-- Welcome Screen (shown before folder is loaded) -->
+        <section id="welcomePane" class="welcome-pane">
+          <div class="welcome-card">
+            <h2>Fast XML Translator for Kobo Taiwanese (POJ)</h2>
+            <p>
+              Open your <code>kobo-taiwanese-poj/translation/contexts</code> folder to view and edit every
+              <code>.xml</code> file in one place.
+            </p>
+            <div class="welcome-actions">
+              <button id="welcomeOpenBtn" class="btn btn-primary btn-lg">
+                Open <code>contexts</code> Folder
+              </button>
+            </div>
+            <div class="shortcut-grid">
+              <div><kbd>Ctrl</kbd> + <kbd>Enter</kbd><span>Next string (auto-advances file)</span></div>
+              <div><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd><span>Previous string</span></div>
+              <div><kbd>Ctrl</kbd> + <kbd>S</kbd><span>Save current XML file</span></div>
+              <div><kbd>Alt</kbd> + <kbd>N</kbd><span>Next empty / untranslated string</span></div>
+              <div><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd><span>Copy original to translation</span></div>
+              <div><kbd>Esc</kbd><span>Clear global search</span></div>
+            </div>
+            <p class="welcome-note">
+              <strong>Tip:</strong> For direct saving back to your <code>.xml</code> files on disk, open this tool via
+              a local server (e.g. <code>http://localhost:8000</code>) in Chrome or Edge. If opened directly via
+              <code>file://</code> or Firefox, you can still edit everything and download modified XML files.
+            </p>
+          </div>
+        </section>
+
+        <!-- Editor + Entries View (shown after folder is loaded) -->
+        <section id="editorWorkspace" class="editor-workspace hidden">
+          <!-- Active Entry Editor (2 Textareas) -->
+          <div class="editor-panel">
+            <div class="editor-header">
+              <div class="editor-title-group">
+                <span id="currentFileName" class="current-file-name">—</span>
+                <span id="currentContextName" class="context-tag">context</span>
+                <span id="currentEntryCounter" class="entry-counter">0 / 0</span>
+                <span id="currentFileDirty" class="dirty-dot hidden" title="Unsaved changes">● Unsaved</span>
+              </div>
+
+              <div class="editor-nav">
+                <button id="prevEntryBtn" class="btn btn-ghost btn-sm" title="Previous (Ctrl+Shift+Enter)">
+                  ◀ Prev
+                </button>
+                <button id="nextEntryBtn" class="btn btn-ghost btn-sm" title="Next (Ctrl+Enter)">
+                  Next ▶
+                </button>
+                <button id="nextEmptyBtn" class="btn btn-ghost btn-sm" title="Next empty string (Alt+N)">
+                  Next Empty ⏭
+                </button>
+                <button id="saveFileBtn" class="btn btn-primary btn-sm" disabled title="Save current file (Ctrl+S)">
+                  Save File
+                </button>
+              </div>
+            </div>
+
+            <!-- Optional Comment / Metadata Banner -->
+            <div id="entryMetaBar" class="entry-meta-bar hidden"></div>
+
+            <!-- Two Textareas Side by Side -->
+            <div class="textareas-grid">
+              <!-- Textarea 1: Original Text -->
+              <div class="textarea-card">
+                <div class="textarea-label-row">
+                  <label for="sourceTextarea">Original Text (<code>&lt;source&gt;</code>)</label>
+                  <div class="textarea-actions">
+                    <button id="copySourceBtn" class="btn btn-ghost btn-xs" title="Copy original text to translation (Ctrl+Shift+C)">
+                      Copy → Translation
+                    </button>
+                  </div>
+                </div>
+                <textarea
+                  id="sourceTextarea"
+                  class="editor-textarea source-textarea"
+                  readonly
+                  spellcheck="false"
+                  placeholder="Select a message below..."
+                ></textarea>
+                <div id="placeholderBar" class="helper-bar hidden">
+                  <span class="helper-label">Insert token:</span>
+                  <div id="placeholderButtons" class="helper-buttons"></div>
+                </div>
+              </div>
+
+              <!-- Textarea 2: Translation -->
+              <div class="textarea-card">
+                <div class="textarea-label-row">
+                  <label for="translationTextarea">
+                    Translation (<code>&lt;translation&gt;</code>)
+                    <span id="numerusBadge" class="badge-info hidden">Plural</span>
+                  </label>
+                  <div class="textarea-actions">
+                    <span id="charCount" class="char-count">0 chars</span>
+                    <button id="clearTranslationBtn" class="btn btn-ghost btn-xs" title="Clear translation">
+                      Clear
+                    </button>
+                  </div>
+                </div>
+                <textarea
+                  id="translationTextarea"
+                  class="editor-textarea translation-textarea"
+                  spellcheck="false"
+                  placeholder="Type your Taiwanese POJ translation here..."
+                ></textarea>
+                <!-- Extra numerusform container (only shown if message has multiple numerusforms) -->
+                <div id="extraNumerusContainer" class="extra-numerus hidden"></div>
+
+                <!-- POJ Quick Character Bar -->
+                <div class="helper-bar poj-bar">
+                  <span class="helper-label">POJ:</span>
+                  <div id="pojButtons" class="helper-buttons"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entry List for Current File (or Global Search Results) -->
+          <div class="entries-panel">
+            <div class="entries-toolbar">
+              <div class="entries-toolbar-left">
+                <h3 id="entriesListTitle">Messages in file</h3>
+                <span id="entriesCountBadge" class="count-pill">0</span>
+              </div>
+              <div class="entries-toolbar-right">
+                <input
+                  id="entrySearch"
+                  type="search"
+                  class="entry-search"
+                  placeholder="Filter strings in this file..."
+                  autocomplete="off"
+                />
+                <div class="filter-pills" id="entryFilterPills">
+                  <button class="pill active" data-filter="all">All</button>
+                  <button class="pill" data-filter="empty">Empty</button>
+                  <button class="pill" data-filter="same">Same</button>
+                  <button class="pill" data-filter="modified">Edited</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="entries-table-header">
+              <div class="col-idx">#</div>
+              <div class="col-source">Original Text</div>
+              <div class="col-trans">Translation</div>
+              <div class="col-status">Status</div>
+            </div>
+
+            <div id="entriesList" class="entries-list"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
