@@ -2,50 +2,50 @@
     <name>AuthorsListView</name>
     <message>
         <source>Add eBooks from your computer by connecting with the USB cable.</source>
-        <translation>Add eBooks from your computer by connecting with the USB cable.</translation>
+        <translation>Iōng USB ê sòaⁿ tùi lí ê tiān náu koàn tiān chú chheh ji̍p ·lâi.</translation>
     </message>
     <message>
         <source>First name</source>
-        <translation>First name</translation>
+        <translation>Miâ</translation>
     </message>
     <message>
         <source>Here's where you'll find all your authors. Looking for something to read?</source>
-        <translation>Here's where you'll find all your authors. Looking for something to read?</translation>
+        <translation>Chia thang chhōe tio̍h lóng chóng ê chok chiá. Ū beh chhōe siáⁿ mi̍h lâi tha̍k ·bô?</translation>
     </message>
     <message>
         <source>Last name</source>
-        <translation>Last name</translation>
+        <translation>Sèⁿ</translation>
     </message>
     <message>
         <source>Learn more</source>
-        <translation>Learn more</translation>
+        <translation>Khah chē</translation>
     </message>
     <message>
         <source>Library</source>
-        <translation>Library</translation>
+        <translation>Tô͘ su koán</translation>
     </message>
     <message>
         <source>My Books</source>
-        <translation>My Books</translation>
+        <translation>Góa ê chheh</translation>
     </message>
     <message>
         <source>Name</source>
-        <translation>Name</translation>
+        <translation>Miâ sèⁿ</translation>
     </message>
     <message>
         <source>Number of books</source>
-        <translation>Number of books</translation>
+        <translation>Chheh ê sò͘ liōng</translation>
     </message>
     <message>
         <source>Recent</source>
-        <translation>Recent</translation>
+        <translation>Chòe kīn</translation>
     </message>
     <message>
         <source>Sort: %0</source>
-        <translation>Sort: %0</translation>
+        <translation>Pâi: %0</translation>
     </message>
     <message>
         <source>You have no authors yet</source>
-        <translation>You have no authors yet</translation>
+        <translation>Iáu bô chok chiá</translation>
     </message>
 </context>

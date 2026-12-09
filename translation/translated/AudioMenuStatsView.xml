@@ -1,0 +1,54 @@
+<context>
+    <name>AudioMenuStatsView</name>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>--</source>
+        <translation>--</translation>
+    </message>
+    <message>
+        <source>hours</source>
+        <translation>tiám cheng</translation>
+    </message>
+    <message>
+        <source>hours
+to go</source>
+        <translation>koh ū kúi tiám cheng</translation>
+    </message>
+    <message>
+        <source>listened</source>
+        <translation>í keng thiaⁿ</translation>
+    </message>
+    <message>
+        <source>minutes</source>
+        <translation>hun</translation>
+    </message>
+    <message>
+        <source>minutes
+to go</source>
+        <translation>koh ū kúi hun</translation>
+    </message>
+    <message>
+        <source>Next Chapter</source>
+        <translation>Āu chi̍t chiuⁿ</translation>
+    </message>
+    <message>
+        <source>seconds</source>
+        <translation>bió</translation>
+    </message>
+    <message>
+        <source>seconds
+to go</source>
+        <translation>koh ū kúi bió</translation>
+    </message>
+    <message>
+        <source>This Book</source>
+        <translation>Chit pún chheh</translation>
+    </message>
+    <message>
+        <source>This Chapter</source>
+        <translation>Chit chiuⁿ</translation>
+    </message>
+</context>

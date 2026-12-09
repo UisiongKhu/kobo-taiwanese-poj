@@ -10,48 +10,45 @@
     </message>
     <message>
         <source>hours</source>
-        <translation>hours</translation>
+        <translation>tiám cheng</translation>
     </message>
     <message>
         <source>hours
 to go</source>
-        <translation>hours
-to go</translation>
+        <translation>koh ū kúi tiám cheng</translation>
     </message>
     <message>
         <source>listened</source>
-        <translation>listened</translation>
+        <translation>í keng thiaⁿ</translation>
     </message>
     <message>
         <source>minutes</source>
-        <translation>minutes</translation>
+        <translation>hun</translation>
     </message>
     <message>
         <source>minutes
 to go</source>
-        <translation>minutes
-to go</translation>
+        <translation>koh ū kúi hun</translation>
     </message>
     <message>
         <source>Next Chapter</source>
-        <translation>Next Chapter</translation>
+        <translation>Āu chi̍t chiuⁿ</translation>
     </message>
     <message>
         <source>seconds</source>
-        <translation>seconds</translation>
+        <translation>bió</translation>
     </message>
     <message>
         <source>seconds
 to go</source>
-        <translation>seconds
-to go</translation>
+        <translation>koh ū kúi bió</translation>
     </message>
     <message>
         <source>This Book</source>
-        <translation>This Book</translation>
+        <translation>Chit pún chheh</translation>
     </message>
     <message>
         <source>This Chapter</source>
-        <translation>This Chapter</translation>
+        <translation>Chit chiuⁿ</translation>
     </message>
 </context>

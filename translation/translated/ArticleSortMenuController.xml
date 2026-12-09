@@ -1,0 +1,19 @@
+<context>
+    <name>ArticleSortMenuController</name>
+    <message>
+        <source>Newest</source>
+        <translation>Siāng sin ·ê</translation>
+    </message>
+    <message>
+        <source>Oldest</source>
+        <translation>Siāng kū ·ê</translation>
+    </message>
+    <message>
+        <source>Source</source>
+        <translation>Chúi thâu</translation>
+    </message>
+    <message>
+        <source>Title</source>
+        <translation>Phiau tê</translation>
+    </message>
+</context>

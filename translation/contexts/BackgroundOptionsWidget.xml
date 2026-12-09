@@ -2,27 +2,27 @@
     <name>BackgroundOptionsWidget</name>
     <message>
         <source>Calligraphy</source>
-        <translation>Calligraphy</translation>
+        <translation>Su hoat</translation>
     </message>
     <message>
         <source>Calligraphy Narrow</source>
-        <translation>Calligraphy Narrow</translation>
+        <translation>Su hoat E̍h</translation>
     </message>
     <message>
         <source>Calligraphy Wide</source>
-        <translation>Calligraphy Wide</translation>
+        <translation>Su hoat Khoah</translation>
     </message>
     <message>
         <source>Columns x3</source>
-        <translation>Columns x3</translation>
+        <translation>Nôa x3</translation>
     </message>
     <message>
         <source>Columns x4</source>
-        <translation>Columns x4</translation>
+        <translation>Nôa x4</translation>
     </message>
     <message>
         <source>Columns x5</source>
-        <translation>Columns x5</translation>
+        <translation>Nôa x5</translation>
     </message>
     <message>
         <source>Cornell</source>
@@ -30,122 +30,122 @@
     </message>
     <message>
         <source>Cornell Narrow</source>
-        <translation>Cornell Narrow</translation>
+        <translation>Cornell E̍h</translation>
     </message>
     <message>
         <source>Cornell Wide</source>
-        <translation>Cornell Wide</translation>
+        <translation>Cornell Khoah</translation>
     </message>
     <message>
         <source>Dots</source>
-        <translation>Dots</translation>
+        <translation>Tiám</translation>
     </message>
     <message>
         <source>Dots Narrow</source>
-        <translation>Dots Narrow</translation>
+        <translation>Tiám E̍h</translation>
     </message>
     <message>
         <source>Dots Wide</source>
-        <translation>Dots Wide</translation>
+        <translation>Tiám Khoah</translation>
     </message>
     <message>
         <source>Grid</source>
-        <translation>Grid</translation>
+        <translation>Keh á</translation>
     </message>
     <message>
         <source>Grid Wide</source>
-        <translation>Grid Wide</translation>
+        <translation>Keh á E̍h</translation>
     </message>
     <message>
         <source>Guitar Tabs</source>
-        <translation>Guitar Tabs</translation>
+        <translation>Gì tah phó͘</translation>
     </message>
     <message>
         <source>Handwriting Mi Zi</source>
-        <translation>Handwriting Mi Zi</translation>
+        <translation>Chhiú siá Bí jī keh á</translation>
     </message>
     <message>
         <source>Handwriting Tian Zi</source>
-        <translation>Handwriting Tian Zi</translation>
+        <translation>Chhiú siá Chhân jī keh á</translation>
     </message>
     <message>
         <source>Isometric Dot</source>
-        <translation>Isometric Dot</translation>
+        <translation>Tùi kak Tiám</translation>
     </message>
     <message>
         <source>Isometric Grid</source>
-        <translation>Isometric Grid</translation>
+        <translation>Tùi kak Keh á</translation>
     </message>
     <message>
         <source>Margin</source>
-        <translation>Margin</translation>
+        <translation>Hun nôa Hoâiⁿ sòaⁿ</translation>
     </message>
     <message>
         <source>Margin Narrow</source>
-        <translation>Margin Narrow</translation>
+        <translation>Hun nôa Hoâiⁿ sòaⁿ E̍h</translation>
     </message>
     <message>
         <source>Margin Wide</source>
-        <translation>Margin Wide</translation>
+        <translation>Hun nôa Hoâiⁿ sòaⁿ Khoah</translation>
     </message>
     <message>
         <source>Meal Planner</source>
-        <translation>Meal Planner</translation>
+        <translation>Chia̍h si̍t Kè e̍k</translation>
     </message>
     <message>
         <source>Music</source>
-        <translation>Music</translation>
+        <translation>Im ga̍k</translation>
     </message>
     <message>
         <source>None</source>
-        <translation>None</translation>
+        <translation>Bô</translation>
     </message>
     <message>
         <source>Plan Daily</source>
-        <translation>Plan Daily</translation>
+        <translation>Ji̍t chì</translation>
     </message>
     <message>
         <source>Plan Monthly</source>
-        <translation>Plan Monthly</translation>
+        <translation>Goe̍h chì</translation>
     </message>
     <message>
         <source>Plan Weekly</source>
-        <translation>Plan Weekly</translation>
+        <translation>Lé pài chì</translation>
     </message>
     <message>
         <source>Ruled</source>
-        <translation>Ruled</translation>
+        <translation>Hoâiⁿ sòaⁿ</translation>
     </message>
     <message>
         <source>Ruled Narrow</source>
-        <translation>Ruled Narrow</translation>
+        <translation>Hoâiⁿ sòaⁿ E̍h</translation>
     </message>
     <message>
         <source>Ruled Wide</source>
-        <translation>Ruled Wide</translation>
+        <translation>Hoâiⁿ sòaⁿ Khoah</translation>
     </message>
     <message>
         <source>Seyes</source>
-        <translation>Seyes</translation>
+        <translation>Lô Má jī Keh á chóa</translation>
     </message>
     <message>
         <source>Storyboard App</source>
-        <translation>Storyboard App</translation>
+        <translation>Hun kiàⁿ keh á App</translation>
     </message>
     <message>
         <source>Storyboard x1</source>
-        <translation>Storyboard x1</translation>
+        <translation>Hun kiàⁿ keh á x1</translation>
     </message>
     <message>
         <source>Storyboard x2</source>
-        <translation>Storyboard x2</translation>
+        <translation>Hun kiàⁿ keh á x2</translation>
     </message>
     <message>
         <source>Storyboard x4</source>
-        <translation>Storyboard x4</translation>
+        <translation>Hun kiàⁿ keh á x4</translation>
     </message>
     <message>
         <source>To Do</source>
-        <translation>To Do</translation>
+        <translation>Thāi pān</translation>
     </message>
 </context>

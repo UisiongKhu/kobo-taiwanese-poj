@@ -2,18 +2,18 @@
     <name>ArticleSortMenuController</name>
     <message>
         <source>Newest</source>
-        <translation>Newest</translation>
+        <translation>Siāng sin ·ê</translation>
     </message>
     <message>
         <source>Oldest</source>
-        <translation>Oldest</translation>
+        <translation>Siāng kū ·ê</translation>
     </message>
     <message>
         <source>Source</source>
-        <translation>Source</translation>
+        <translation>Chúi thâu</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation>Title</translation>
+        <translation>Phiau tê</translation>
     </message>
 </context>

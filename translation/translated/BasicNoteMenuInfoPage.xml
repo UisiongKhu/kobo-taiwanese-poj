@@ -1,0 +1,31 @@
+<context>
+    <name>BasicNoteMenuInfoPage</name>
+    <message>
+        <source>Adjust thickness and shading, and try different pen types, from ballpoint to calligraphy.</source>
+        <translation>Tiâu chho͘ iù kap iáⁿ, chhì siá bô kâng ê pit, tùi goân chu pit kàu mô͘ pit.</translation>
+    </message>
+    <message>
+        <source>Change the page background, export your notebook and more.</source>
+        <translation>Ōaⁿ pōe kéng, chhut pit kì he̍k kap pa̍t hāng.</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Oân sêng</translation>
+    </message>
+    <message>
+        <source>Hide the menu.</source>
+        <translation>Kā chhài toaⁿ chhàng ·khí ·lâi</translation>
+    </message>
+    <message>
+        <source>Notebook menu</source>
+        <translation>Pit kì chhài toaⁿ</translation>
+    </message>
+    <message>
+        <source>Switch between object eraser to erase entire strokes, or the brush eraser for more precision.</source>
+        <translation>Òaⁿ khì jī oe̍h hú á lâi kā kui oe̍h hú ·khí ·lâi, a̍h sī iōng it poaⁿ ê hú á hú ho͘ khah chún ·ê.</translation>
+    </message>
+    <message>
+        <source>Undo or redo actions.</source>
+        <translation>Têng chò a̍h sī koh chò.</translation>
+    </message>
+</context>

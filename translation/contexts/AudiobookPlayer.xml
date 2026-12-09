@@ -2,30 +2,30 @@
     <name>AudiobookPlayer</name>
     <message>
         <source>Bluetooth is disabled</source>
-        <translation>Bluetooth is disabled</translation>
+        <translation>Bluetooth koaiⁿ teh</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
     <message>
         <source>Connecting...</source>
-        <translation>Connecting...</translation>
+        <translation>Tng teh liân chiap...</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Enable</translation>
+        <translation>Khui</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
     <message>
         <source>No Bluetooth Connected</source>
-        <translation>No Bluetooth Connected</translation>
+        <translation>Bô liân tio̍h Bluetooth</translation>
     </message>
     <message>
         <source>To play your audiobook, Bluetooth needs to be enabled. Would you like to do this now?</source>
-        <translation>To play your audiobook, Bluetooth needs to be enabled. Would you like to do this now?</translation>
+        <translation>Nā beh pàng ū siaⁿ chheh, Blutooth tio̍h ài khui teh. Lí kám beh kā i khui ·khí ·lâi?</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
 </context>

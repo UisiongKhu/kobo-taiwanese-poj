@@ -1,0 +1,51 @@
+<context>
+    <name>AuthorsListView</name>
+    <message>
+        <source>Add eBooks from your computer by connecting with the USB cable.</source>
+        <translation>Iōng USB ê sòaⁿ tùi lí ê tiān náu koàn tiān chú chheh ji̍p ·lâi.</translation>
+    </message>
+    <message>
+        <source>First name</source>
+        <translation>Miâ</translation>
+    </message>
+    <message>
+        <source>Here's where you'll find all your authors. Looking for something to read?</source>
+        <translation>Chia thang chhōe tio̍h lóng chóng ê chok chiá. Ū beh chhōe siáⁿ mi̍h lâi tha̍k ·bô?</translation>
+    </message>
+    <message>
+        <source>Last name</source>
+        <translation>Sèⁿ</translation>
+    </message>
+    <message>
+        <source>Learn more</source>
+        <translation>Khah chē</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>Tô͘ su koán</translation>
+    </message>
+    <message>
+        <source>My Books</source>
+        <translation>Góa ê chheh</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Miâ sèⁿ</translation>
+    </message>
+    <message>
+        <source>Number of books</source>
+        <translation>Chheh ê sò͘ liōng</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Chòe kīn</translation>
+    </message>
+    <message>
+        <source>Sort: %0</source>
+        <translation>Pâi: %0</translation>
+    </message>
+    <message>
+        <source>You have no authors yet</source>
+        <translation>Iáu bô chok chiá</translation>
+    </message>
+</context>

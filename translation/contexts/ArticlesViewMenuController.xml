@@ -2,26 +2,26 @@
     <name>ArticlesViewMenuController</name>
     <message>
         <source>Cancel all downloads</source>
-        <translation>Cancel all downloads</translation>
+        <translation>Kā tng teh lia̍h ·ê lóng chóng chhú siau</translation>
     </message>
     <message>
         <source>Download all</source>
-        <translation>Download all</translation>
+        <translation>Lóng chóng lia̍h</translation>
     </message>
     <message>
         <source>List view</source>
-        <translation>List view</translation>
+        <translation>Lí su to͘h pâi pán</translation>
     </message>
     <message>
         <source>Manage downloads</source>
-        <translation>Manage downloads</translation>
+        <translation>Hā chài koán lí</translation>
     </message>
     <message>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Têng kiám cha</translation>
     </message>
     <message>
         <source>Tile view</source>
-        <translation>Tile view</translation>
+        <translation>Keh á pâi pán</translation>
     </message>
 </context>

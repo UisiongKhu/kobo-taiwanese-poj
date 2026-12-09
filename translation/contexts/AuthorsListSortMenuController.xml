@@ -2,22 +2,22 @@
     <name>AuthorsListSortMenuController</name>
     <message>
         <source>First name</source>
-        <translation>First name</translation>
+        <translation>Miâ</translation>
     </message>
     <message>
         <source>Last name</source>
-        <translation>Last name</translation>
+        <translation>Sèⁿ</translation>
     </message>
     <message>
         <source>Name</source>
-        <translation>Name</translation>
+        <translation>Miâ sèⁿ</translation>
     </message>
     <message>
         <source>Number of books</source>
-        <translation>Number of books</translation>
+        <translation>Chheh ê sò͘ liōng</translation>
     </message>
     <message>
         <source>Recent</source>
-        <translation>Recent</translation>
+        <translation>Chòe kīn</translation>
     </message>
 </context>

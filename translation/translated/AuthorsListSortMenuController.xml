@@ -1,0 +1,23 @@
+<context>
+    <name>AuthorsListSortMenuController</name>
+    <message>
+        <source>First name</source>
+        <translation>Miâ</translation>
+    </message>
+    <message>
+        <source>Last name</source>
+        <translation>Sèⁿ</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Miâ sèⁿ</translation>
+    </message>
+    <message>
+        <source>Number of books</source>
+        <translation>Chheh ê sò͘ liōng</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>Chòe kīn</translation>
+    </message>
+</context>
