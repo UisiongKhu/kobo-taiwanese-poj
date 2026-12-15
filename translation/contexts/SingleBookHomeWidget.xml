@@ -2,36 +2,36 @@
     <name>SingleBookHomeWidget</name>
     <message>
         <source>%0h %1m left</source>
-        <translation>%0h %1m left</translation>
+        <translation>koh chhun %0h %1m</translation>
     </message>
     <message>
         <source>%1% Played</source>
-        <translation>%1% Played</translation>
+        <translation>pàng %1% ·ah</translation>
     </message>
     <message>
         <source>%1% Read</source>
-        <translation>Í keng tha̍k %1%</translation>
+        <translation>Í keng %1%</translation>
     </message>
     <message numerus="yes">
         <source>%n hour(s) to go</source>
         <translation>
-            <numerusform>koh %n tiám cheng</numerusform>
+            <numerusform>koh %n t.c.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n min(s) to go</source>
         <translation>
-            <numerusform> koh %n hun</numerusform>
+            <numerusform>koh %n hun</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%nm left</source>
         <translation>
-            <numerusform>%nm left</numerusform>
+            <numerusform>chhun %n hun</numerusform>
         </translation>
     </message>
     <message>
         <source>Preview</source>
-        <translation>Preview</translation>
+        <translation>Chhì tha̍k</translation>
     </message>
 </context>
