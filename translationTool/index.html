@@ -22,13 +22,19 @@
 
       <div class="topbar-center">
         <div class="global-search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
           <input
             id="globalSearch"
             type="search"
-            placeholder="Search across all XML files (source or translation)..."
+            placeholder="Global search across all XML (source &amp; translation)...  Ctrl+K"
             autocomplete="off"
           />
-          <button id="clearGlobalSearch" class="icon-btn hidden" title="Clear search">✕</button>
+          <select id="globalSearchScope" class="global-search-scope" title="Search in source, translation, or both">
+            <option value="both">Both</option>
+            <option value="source">Source</option>
+            <option value="translation">Trans</option>
+          </select>
+          <button id="clearGlobalSearch" class="icon-btn hidden" title="Clear search (Esc)">✕</button>
         </div>
       </div>
 

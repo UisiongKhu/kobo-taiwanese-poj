@@ -143,7 +143,7 @@ code {
 
 .topbar-center {
   flex: 1;
-  max-width: 480px;
+  max-width: 540px;
 }
 
 .global-search-wrap {
@@ -152,10 +152,18 @@ code {
   align-items: center;
 }
 
+.global-search-wrap .search-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 13px;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
 .global-search-wrap input {
   width: 100%;
   height: 36px;
-  padding: 0 34px 0 12px;
+  padding: 0 108px 0 32px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--bg-input);
@@ -169,9 +177,27 @@ code {
   border-color: var(--accent);
 }
 
+.global-search-scope {
+  position: absolute;
+  right: 30px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  outline: none;
+  cursor: pointer;
+}
+
+.global-search-scope:focus {
+  border-color: var(--accent);
+}
+
 .icon-btn {
   position: absolute;
-  right: 6px;
+  right: 5px;
   background: transparent;
   border: none;
   color: var(--text-muted);
@@ -184,6 +210,14 @@ code {
 .icon-btn:hover {
   color: var(--text-primary);
   background: var(--bg-hover);
+}
+
+.col-source mark,
+.col-trans mark {
+  background: var(--warning-soft);
+  color: var(--text-primary);
+  border-radius: 3px;
+  padding: 0 2px;
 }
 
 .topbar-right {

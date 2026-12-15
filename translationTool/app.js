@@ -25,6 +25,7 @@
     entryFilter: 'all',       // all | empty | same | modified
     entrySearchQuery: '',
     globalSearchQuery: '',
+    globalSearchScope: 'both', // 'both' | 'source' | 'translation'
     autoSave: true,
     autoSaveTimers: new Map(),
   };
@@ -33,6 +34,7 @@
   const el = {
     folderStatus: document.getElementById('folderStatus'),
     globalSearch: document.getElementById('globalSearch'),
+    globalSearchScope: document.getElementById('globalSearchScope'),
     clearGlobalSearch: document.getElementById('clearGlobalSearch'),
     autoSaveToggle: document.getElementById('autoSaveToggle'),
     openFolderBtn: document.getElementById('openFolderBtn'),
@@ -622,34 +624,89 @@
     }
   }
 
+  function stripPojDiacritics(str) {
+    return (str || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\u207F\u1D3A]/g, 'n')
+      .toLowerCase();
+  }
+
+  function hasDiacriticsOrSupN(str) {
+    return /[\u0300-\u036f\u207F\u1D3A]/.test((str || '').normalize('NFD'));
+  }
+
+  function matchesSearchText(text, rawQuery, foldDiacritics) {
+    if (!rawQuery) return true;
+    if (foldDiacritics) {
+      return stripPojDiacritics(text).includes(stripPojDiacritics(rawQuery));
+    }
+    return (text || '').toLowerCase().replace(/\u1D3A/g, '\u207F')
+      .includes(rawQuery.toLowerCase().replace(/\u1D3A/g, '\u207F'));
+  }
+
+  function appendHighlightedText(container, text, rawQuery) {
+    if (!rawQuery) {
+      container.appendChild(document.createTextNode(text));
+      return;
+    }
+    const re = new RegExp(escapeRegExp(rawQuery), 'gi');
+    let lastIdx = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m[0].length === 0) {
+        re.lastIndex++;
+        continue;
+      }
+      if (m.index > lastIdx) {
+        container.appendChild(document.createTextNode(text.slice(lastIdx, m.index)));
+      }
+      const mark = document.createElement('mark');
+      mark.textContent = m[0];
+      container.appendChild(mark);
+      lastIdx = m.index + m[0].length;
+    }
+    if (lastIdx < text.length) {
+      container.appendChild(document.createTextNode(text.slice(lastIdx)));
+    }
+  }
+
   function renderEntriesList() {
-    const globalQ = state.globalSearchQuery.trim().toLowerCase();
+    const globalRaw = state.globalSearchQuery.trim();
     const frag = document.createDocumentFragment();
 
-    if (globalQ) {
-      // Global Search across ALL XML files
+    if (globalRaw) {
+      // Global Search across ALL XML files (source and/or translation)
       const matches = [];
-      const MAX_RESULTS = 300;
+      let totalMatches = 0;
+      const MAX_RESULTS = 500;
+      const fold = !hasDiacriticsOrSupN(globalRaw);
+      const scope = state.globalSearchScope || 'both';
 
-      outer:
       for (let fi = 0; fi < state.files.length; fi++) {
         const f = state.files[fi];
         for (let ei = 0; ei < f.entries.length; ei++) {
           const e = f.entries[ei];
-          const trText = e.translations.join('\n').toLowerCase();
-          if (e.source.toLowerCase().includes(globalQ) || trText.includes(globalQ)) {
-            matches.push({ fi, ei, file: f, entry: e });
-            if (matches.length >= MAX_RESULTS) break outer;
+          const trText = e.translations.join('\n');
+          const srcHit = scope !== 'translation' && matchesSearchText(e.source, globalRaw, fold);
+          const trHit = scope !== 'source' && matchesSearchText(trText, globalRaw, fold);
+          if (srcHit || trHit) {
+            totalMatches++;
+            if (matches.length < MAX_RESULTS) {
+              matches.push({ fi, ei, file: f, entry: e });
+            }
           }
         }
       }
 
-      el.entriesListTitle.textContent = `Global Search Results`;
+      const scopeLabel =
+        scope === 'source' ? ' (Source)' : scope === 'translation' ? ' (Translation)' : '';
+      el.entriesListTitle.textContent = `Global Search Results${scopeLabel}`;
       el.entriesCountBadge.textContent =
-        matches.length >= MAX_RESULTS ? `${MAX_RESULTS}+` : String(matches.length);
+        totalMatches > MAX_RESULTS ? `${MAX_RESULTS} / ${totalMatches}` : String(totalMatches);
 
       for (const m of matches) {
-        frag.appendChild(createEntryRow(m.fi, m.ei, m.entry, m.file.name));
+        frag.appendChild(createEntryRow(m.fi, m.ei, m.entry, m.file.name, globalRaw));
       }
 
       el.entriesList.innerHTML = '';
@@ -685,7 +742,7 @@
       if (filter === 'modified' && !entry.edited) return;
 
       count++;
-      frag.appendChild(createEntryRow(state.selectedFileIndex, ei, entry, null));
+      frag.appendChild(createEntryRow(state.selectedFileIndex, ei, entry, null, ''));
     });
 
     el.entriesListTitle.textContent = `Messages in ${fileRec.name}`;
@@ -699,7 +756,7 @@
     }
   }
 
-  function createEntryRow(fi, ei, entry, showFileName) {
+  function createEntryRow(fi, ei, entry, showFileName, highlightQuery = '') {
     const row = document.createElement('div');
     const isActive = fi === state.selectedFileIndex && ei === state.selectedEntryIndex;
     row.className = 'entry-row' + (isActive ? ' active' : '');
@@ -717,15 +774,18 @@
       tag.className = 'global-file-tag';
       tag.textContent = showFileName;
       srcCell.appendChild(tag);
-      srcCell.appendChild(document.createTextNode('\n' + entry.source));
-    } else {
-      srcCell.textContent = entry.source;
+      srcCell.appendChild(document.createTextNode('\n'));
     }
+    appendHighlightedText(srcCell, entry.source, highlightQuery);
 
     const trCell = document.createElement('div');
     const primaryTr = entry.translations[0] ?? '';
     trCell.className = 'col-trans' + (primaryTr.trim() === '' ? ' is-empty' : '');
-    trCell.textContent = primaryTr.trim() === '' ? '(empty)' : primaryTr;
+    if (primaryTr.trim() === '') {
+      trCell.textContent = '(empty)';
+    } else {
+      appendHighlightedText(trCell, primaryTr, highlightQuery);
+    }
 
     const statusCell = document.createElement('div');
     statusCell.className = 'col-status';
@@ -2427,10 +2487,23 @@
       el.clearGlobalSearch.classList.toggle('hidden', val === '');
       clearTimeout(globalSearchTimer);
       globalSearchTimer = setTimeout(() => {
+        if (val.trim() && incState.open) {
+          closeInconsistencyCheck();
+        }
         state.globalSearchQuery = val;
         renderEntriesList();
       }, 150);
     });
+
+    if (el.globalSearchScope) {
+      el.globalSearchScope.addEventListener('change', (e) => {
+        state.globalSearchScope = e.target.value;
+        if (state.globalSearchQuery.trim()) {
+          if (incState.open) closeInconsistencyCheck();
+          renderEntriesList();
+        }
+      });
+    }
 
     el.clearGlobalSearch.addEventListener('click', () => {
       el.globalSearch.value = '';
@@ -2464,6 +2537,14 @@
     // Keyboard Shortcuts
     document.addEventListener('keydown', (e) => {
       if (state.files.length === 0) return;
+
+      // Ctrl+K: Focus global search
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        el.globalSearch.focus();
+        el.globalSearch.select();
+        return;
+      }
 
       // Ctrl+S / Ctrl+Shift+S
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
