@@ -2,22 +2,22 @@
     <name>ChooseSetupTypeController</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation>Continue</translation>
+        <translation>Kè sio̍k</translation>
     </message>
     <message>
         <source>Network Error</source>
-        <translation>Network Error</translation>
+        <translation>Bāng lō͘ Chhò ngō͘</translation>
     </message>
     <message>
         <source>Oops, something happened to your internet connection and we couldn't finish your update. Please check your connection and try again.</source>
-        <translation>Oops, something happened to your internet connection and we couldn't finish your update. Please check your connection and try again.</translation>
+        <translation>Pháiⁿ sè, lí ê bāng lō͘ ká ná ū sió khóa būn tê, goán bô hoat tō͘ kā lí update. Chhiáⁿ kiám cha lí ê bāng lō͘ koh chhì chi̍t pái.</translation>
     </message>
     <message>
         <source>Try again</source>
-        <translation>Try again</translation>
+        <translation>Koh chhì</translation>
     </message>
 </context>

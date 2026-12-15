@@ -2,31 +2,31 @@
     <name>DragonQuiltedView</name>
     <message>
         <source>%1% complete</source>
-        <translation>%1% complete</translation>
+        <translation>Oân sêng %1%</translation>
     </message>
     <message>
         <source>Connected and charged</source>
-        <translation>Connected and charged</translation>
+        <translation>Liân chiap koh kiam chhiong tiān chhiong pá ·ah</translation>
     </message>
     <message>
         <source>Connected and charging</source>
-        <translation>Connected and charging</translation>
+        <translation>Liân chiap koh kiam tng teh chhiong tiān</translation>
     </message>
     <message>
         <source>Importing content</source>
-        <translation>Importing content</translation>
+        <translation>Hōe ji̍p lōe iông</translation>
     </message>
     <message>
         <source>Please charge your eReader</source>
-        <translation>Please charge your eReader</translation>
+        <translation>Chhiáⁿ kā lí ê eReader chhiong tiān</translation>
     </message>
     <message>
         <source>Please don't forget to eject your eReader before unplugging the USB cable.</source>
-        <translation>Please don't forget to eject your eReader before unplugging the USB cable.</translation>
+        <translation>Bán USB sòaⁿ chìn chêng tio̍h seng kā lí ê eReader ji̍h thè chhut.</translation>
     </message>
     <message>
         <source>To recharge your eReader, connect it to a power source.</source>
-        <translation>To recharge your eReader, connect it to a power source.</translation>
+        <translation>Nā beh kā lí ê eReader chhiong tiān, kā i chiap tiān.</translation>
     </message>
     <message>
         <source>Use the USB cable, that was included in the box, to connect your eReader to your computer.</source>

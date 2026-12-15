@@ -2,38 +2,38 @@
     <name>BluetoothDevicesMenuController</name>
     <message>
         <source>Block</source>
-        <translation>Block</translation>
+        <translation>Chó tòng</translation>
     </message>
     <message>
         <source>Connect</source>
-        <translation>Connect</translation>
+        <translation>Liân chiap</translation>
     </message>
     <message>
         <source>Disable Software Volume</source>
-        <translation>Disable Software Volume</translation>
+        <translation>Koaiⁿ nńg thé ê siaⁿ im</translation>
     </message>
     <message>
         <source>Disconnect</source>
-        <translation>Disconnect</translation>
+        <translation>Tn̄g sòaⁿ</translation>
     </message>
     <message>
         <source>Enable Software Volume</source>
-        <translation>Enable Software Volume</translation>
+        <translation>Khui nńg thé ê siaⁿ im</translation>
     </message>
     <message>
         <source>Forget</source>
-        <translation>Forget</translation>
+        <translation>Ho͘ bē kì</translation>
     </message>
     <message>
         <source>Remove As Default</source>
-        <translation>Remove As Default</translation>
+        <translation>Kā ī siat sò͘ chhú siau</translation>
     </message>
     <message>
         <source>Set As Default</source>
-        <translation>Set As Default</translation>
+        <translation>Siat tēng chò ī siat sò͘</translation>
     </message>
     <message>
         <source>Unblock</source>
-        <translation>Unblock</translation>
+        <translation>Kái tû chó͘ tòng</translation>
     </message>
 </context>

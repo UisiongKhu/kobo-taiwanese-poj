@@ -2,10 +2,10 @@
     <name>DictionaryEmptyState</name>
     <message>
         <source>Manage Dictionaries</source>
-        <translation>Manage Dictionaries</translation>
+        <translation>Koán lí Sû tián</translation>
     </message>
     <message>
         <source>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</source>
-        <translation>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</translation>
+        <translation>Lí bô an %1 sû tián. Nā beh thiⁿ sû tián, ji̍h Koán lí Sû tián.</translation>
     </message>
 </context>

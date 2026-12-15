@@ -2,30 +2,30 @@
     <name>BorrowActionProxyWorker</name>
     <message>
         <source>Please contact %1 directly for more details.</source>
-        <translation>Please contact %1 directly for more details.</translation>
+        <translation>Beh chai iáⁿ koh khah chē, chhiáⁿ ti̍t chiap liân lo̍k %1.</translation>
     </message>
     <message>
         <source>Sorry, you can't borrow any more books right now</source>
-        <translation>Sorry, you can't borrow any more books right now</translation>
+        <translation>Pháiⁿ sè, lí bē ēng tit chioh koh khah chē chheh ah</translation>
     </message>
     <message>
         <source>There seems to be a problem with your library card</source>
-        <translation>There seems to be a problem with your library card</translation>
+        <translation>Lí ê chioh chheh chèng ká ná ū būn tê</translation>
     </message>
     <message>
         <source>This book is not currently available from your library</source>
-        <translation>This book is not currently available from your library</translation>
+        <translation>Chit pún chheh chit má bô tè thang chioh</translation>
     </message>
     <message>
         <source>You currently have this book checked out from %1.</source>
-        <translation>You currently have this book checked out from %1.</translation>
+        <translation>Lí í keng tùi %1 chioh chit pún chheh.</translation>
     </message>
     <message>
         <source>You've already checked this book out</source>
-        <translation>You've already checked this book out</translation>
+        <translation>Lí í keng ū chioh chit pún chheh.</translation>
     </message>
     <message>
         <source>You've reached the maximum number of items that you can borrow at a time. Please contact %1 directly for more details.</source>
-        <translation>You've reached the maximum number of items that you can borrow at a time. Please contact %1 directly for more details.</translation>
+        <translation>Lí í kéng chioh chīn pōng ah. Nā beh chai iáⁿ koh khah chē chhiáⁿ kap %1 liân lo̍k.</translation>
     </message>
 </context>

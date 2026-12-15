@@ -2,74 +2,74 @@
     <name>ConfirmationDialog</name>
     <message>
         <source>Auto natural light</source>
-        <translation>Auto natural light</translation>
+        <translation>Chū tōng chū jiân kng</translation>
     </message>
     <message>
         <source>Demo Mode</source>
-        <translation>Demo Mode</translation>
+        <translation>Kiàn pún Bô͘ sek</translation>
     </message>
     <message>
         <source>Dialog</source>
-        <translation>Dialog</translation>
+        <translation>Tùi ōe kheng</translation>
     </message>
     <message>
         <source>Don't forget to keep your PIN safe. If you forget it, you'll need to sign out, and may lose your recent bookmarks or annotations.</source>
-        <translation>Don't forget to keep your PIN safe. If you forget it, you'll need to sign out, and may lose your recent bookmarks or annotations.</translation>
+        <translation>Ài kā lí ê PIN kò͘ ho͘ hó sè. Nā bē kì ah, lí tio̍h ài seng chhut chām, hoān sè chòe kīn ê chheh seh á kap chù kái lóng ē bô khì.</translation>
     </message>
     <message>
         <source>Enable</source>
-        <translation>Enable</translation>
+        <translation>Khui</translation>
     </message>
     <message>
         <source>Get the best natural light throughout the day and enjoy a more comfortable night-time reading experience.</source>
-        <translation>Get the best natural light throughout the day and enjoy a more comfortable night-time reading experience.</translation>
+        <translation>Kui kang lóng thang iōng siāng chū jiân ê kng, tī mê ·sî mā thang tha̍k kah kài sù sī.</translation>
     </message>
     <message>
         <source>Got it</source>
-        <translation>Got it</translation>
+        <translation>Chai ·ah</translation>
     </message>
     <message>
         <source>No</source>
-        <translation>No</translation>
+        <translation>M̄</translation>
     </message>
     <message>
         <source>Not now</source>
-        <translation>Not now</translation>
+        <translation>Chit má mài</translation>
     </message>
     <message>
         <source>PIN changed</source>
-        <translation>PIN changed</translation>
+        <translation>PIN kái ·ah</translation>
     </message>
     <message>
         <source>PIN lock enabled</source>
-        <translation>PIN lock enabled</translation>
+        <translation>PIN só só ·khí ·lâi ·ah</translation>
     </message>
     <message>
         <source>Please note: books cannot be purchased, downloaded, moved to the cloud or deleted when in Demo Mode.</source>
-        <translation>Please note: books cannot be purchased, downloaded, moved to the cloud or deleted when in Demo Mode.</translation>
+        <translation>Chhiáⁿ chù ì: Teh Kiàn pún Bô͘ sek ê chheh bē ēng ti̍t bé, lia̍h, thoân kàu hûn ·lìn a̍h sī hiat ka̍k.</translation>
     </message>
     <message>
         <source>Please note: Markups aren't saved in Demo mode.</source>
-        <translation>Please note: Markups aren't saved in Demo mode.</translation>
+        <translation>Chhiáⁿ chù ì: Teh Kiàn pún bô͘ sek, Chhiú siá ·ê bē tú chûn.</translation>
     </message>
     <message>
         <source>Please note: Notebooks aren't saved in Demo mode.</source>
-        <translation>Please note: Notebooks aren't saved in Demo mode.</translation>
+        <translation>Chhiáⁿ chù ì: Teh Kiàn pún bô͘ sek, Pit kì phō͘ á bē tú chûn.</translation>
     </message>
     <message>
         <source>Please note: this feature is not accessible when in Demo Mode.</source>
-        <translation>Please note: this feature is not accessible when in Demo Mode.</translation>
+        <translation>Chhiáⁿ chù ì: Teh Kiàn pún Bô͘ sek bē ēng tit ēng chit ê kong lêng.</translation>
     </message>
     <message>
         <source>Please note: you cannot share on Facebook when in Demo Mode.</source>
-        <translation>Please note: you cannot share on Facebook when in Demo Mode.</translation>
+        <translation>Chhiáⁿ chù ì: Teh Kiàn pún Bô͘ sek, lí bē ēng tit kā i hun hiáng khì Facebook.</translation>
     </message>
     <message>
         <source>Quick Tip</source>
-        <translation>Quick Tip</translation>
+        <translation>Phiat pō͘</translation>
     </message>
     <message>
         <source>Yes</source>
-        <translation>Yes</translation>
+        <translation>Hó</translation>
     </message>
 </context>

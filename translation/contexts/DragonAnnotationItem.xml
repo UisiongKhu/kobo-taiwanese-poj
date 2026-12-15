@@ -2,26 +2,26 @@
     <name>DragonAnnotationItem</name>
     <message>
         <source>%1% into chapter</source>
-        <translation>%1% into chapter</translation>
+        <translation>Chit chiuⁿ í keng tha̍k %1%</translation>
     </message>
     <message>
         <source>%2 · %1% INTO CHAPTER</source>
-        <translation>%2 · %1% INTO CHAPTER</translation>
+        <translation>%2 · Í KENG THA̍K %1%</translation>
     </message>
     <message>
         <source>BOOKMARK</source>
-        <translation>BOOKMARK</translation>
+        <translation>CHHEH SEH Á</translation>
     </message>
     <message>
         <source>HIGHLIGHT</source>
-        <translation>HIGHLIGHT</translation>
+        <translation>ŌE SÒAᴺ ·Ê</translation>
     </message>
     <message>
         <source>NOTE</source>
-        <translation>NOTE</translation>
+        <translation>PIT KÌ</translation>
     </message>
     <message>
         <source>PAGE</source>
-        <translation>PAGE</translation>
+        <translation>IA̍H</translation>
     </message>
 </context>

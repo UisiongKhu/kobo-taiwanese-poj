@@ -2,22 +2,22 @@
     <name>BookstoreListViewBase</name>
     <message>
         <source>Please wait...</source>
-        <translation>Please wait...</translation>
+        <translation>Sió tán chi̍t ē...</translation>
     </message>
     <message>
         <source>Shop Kobo</source>
-        <translation>Shop Kobo</translation>
+        <translation>Kobo Siong tiàm</translation>
     </message>
     <message>
         <source>Sort: Bestsellers</source>
-        <translation>Sort: Bestsellers</translation>
+        <translation>Pâi: Siāng ū siau ·ê</translation>
     </message>
     <message>
         <source>Sort: Most popular</source>
-        <translation>Sort: Most popular</translation>
+        <translation>Pâi: Siāng chhut miâ ·ê</translation>
     </message>
     <message>
         <source>Sort: What's new</source>
-        <translation>Sort: What's new</translation>
+        <translation>Pâi: Siāng sin</translation>
     </message>
 </context>

@@ -2,18 +2,18 @@
     <name>DictionarySearchItem</name>
     <message>
         <source>Manage dictionaries</source>
-        <translation>Manage dictionaries</translation>
+        <translation>Koán lí Sû tián</translation>
     </message>
     <message>
         <source>No definition found.</source>
-        <translation>No definition found.</translation>
+        <translation>Chhōe bô tēng gī.</translation>
     </message>
     <message>
         <source>Try another language or tap the search button to refine your term.</source>
-        <translation>Try another language or tap the search button to refine your term.</translation>
+        <translation>Chhοe pa̍t chióng gí giân, a̍h sī ji̍h chhiau chhōe ji̍h á lâi siông sè chhōe</translation>
     </message>
     <message>
         <source>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</source>
-        <translation>You don't have the %1 dictionary installed. To add one to your eReader, tap Manage Dictionaries.</translation>
+        <translation>Lí bô an %1 sû tián. Nā beh thiⁿ sû tián, ji̍h Koán lí Sû tián.</translation>
     </message>
 </context>

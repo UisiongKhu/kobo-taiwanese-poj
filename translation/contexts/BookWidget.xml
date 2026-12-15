@@ -30,52 +30,52 @@
     </message>
     <message>
         <source>%1% Played</source>
-        <translation>%1% Played</translation>
+        <translation>Thiaⁿ %1%</translation>
     </message>
     <message>
         <source>%1% Read</source>
-        <translation>%1% Read</translation>
+        <translation>Tha̍k %1%</translation>
     </message>
     <message numerus="yes">
         <source>%n MIN READ</source>
         <translation>
-            <numerusform>%n MIN READ</numerusform>
+            <numerusform>THA̍K %n HUN</numerusform>
         </translation>
     </message>
     <message>
         <source>Added %1</source>
-        <translation>Added %1</translation>
+        <translation>Ke thiⁿ %1</translation>
     </message>
     <message>
         <source>Closed</source>
-        <translation>Closed</translation>
+        <translation>Koaiⁿ ·khí ·lâi ah</translation>
     </message>
     <message>
         <source>Finished</source>
-        <translation>Finished</translation>
+        <translation>Tha̍k soah ·ah</translation>
     </message>
     <message>
         <source>IN DOWNLOAD QUEUE</source>
-        <translation>IN DOWNLOAD QUEUE</translation>
+        <translation>TĪ TÁUᴺ LÓ͘ Ê PÂI LIA̍T LĀI</translation>
     </message>
     <message>
         <source>Reading</source>
-        <translation>Reading</translation>
+        <translation>Tng teh tha̍k</translation>
     </message>
     <message>
         <source>TAP TO DOWNLOAD</source>
-        <translation>TAP TO DOWNLOAD</translation>
+        <translation>CHHI̍H CHIA KA LIA̍H ·LO̍H ·LÂI</translation>
     </message>
     <message>
         <source>Unknown Author</source>
-        <translation>Unknown Author</translation>
+        <translation>Chok chiá Put siông</translation>
     </message>
     <message>
         <source>Unplayed</source>
-        <translation>Unplayed</translation>
+        <translation>Iáu bōe pàng ·ê</translation>
     </message>
     <message>
         <source>Unread</source>
-        <translation>Unread</translation>
+        <translation>Iáu bōe tha̍k ·ê</translation>
     </message>
 </context>

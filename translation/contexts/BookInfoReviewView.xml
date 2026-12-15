@@ -2,18 +2,18 @@
     <name>BookInfoReviewView</name>
     <message>
         <source>Name</source>
-        <translation>Name</translation>
+        <translation>Miâ</translation>
     </message>
     <message>
         <source>Rate:</source>
-        <translation>Rate:</translation>
+        <translation>Phêng hun:</translation>
     </message>
     <message>
         <source>Review title</source>
-        <translation>Review title</translation>
+        <translation>Phêng lūn phiau tê</translation>
     </message>
     <message>
         <source>Tell us what you thought. Try to be clear and helpful to other readers and please avoid spoilers.</source>
-        <translation>Tell us what you thought. Try to be clear and helpful to other readers and please avoid spoilers.</translation>
+        <translation>Kóng lí ê siūⁿ hoat. Siá ho͘ khah bêng liáu ·ê thang hō͘ pa̍t ê tho̍k chiá chai, chhiáⁿ m̄ thang piak hì bûn.</translation>
     </message>
 </context>

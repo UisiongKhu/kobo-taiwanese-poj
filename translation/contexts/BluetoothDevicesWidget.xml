@@ -6,46 +6,46 @@
     </message>
     <message>
         <source>Authentication Failed</source>
-        <translation>Authentication Failed</translation>
+        <translation>Giām chèng sit pāi</translation>
     </message>
     <message>
         <source>Connected</source>
-        <translation>Connected</translation>
+        <translation>Liân tio̍h ah</translation>
     </message>
     <message>
         <source>Connected As Audio</source>
-        <translation>Connected As Audio</translation>
+        <translation>Liân chiap chò Im hiáng</translation>
     </message>
     <message>
         <source>Connecting To Audio...</source>
-        <translation>Connecting To Audio...</translation>
+        <translation>Liân chiap kàu im hiáng...</translation>
     </message>
     <message>
         <source>Connecting...</source>
-        <translation>Connecting...</translation>
+        <translation>Tng teh liân chiap...</translation>
     </message>
     <message>
         <source>Connection Failed</source>
-        <translation>Connection Failed</translation>
+        <translation>Liân chiap sit pāi</translation>
     </message>
     <message>
         <source>Could Not Connect To Audio</source>
-        <translation>Could Not Connect To Audio</translation>
+        <translation>Bô hoat tō͘ liân kàu im hiáng</translation>
     </message>
     <message>
         <source>Disconnecting...</source>
-        <translation>Disconnecting...</translation>
+        <translation>Tng teh chhiat tn̄g...</translation>
     </message>
     <message>
         <source>Forgetting...</source>
-        <translation>Forgetting...</translation>
+        <translation>Tng teh ka bē kì...</translation>
     </message>
     <message>
         <source>Saved</source>
-        <translation>Saved</translation>
+        <translation>Tú chûn ·ah</translation>
     </message>
     <message>
         <source>Saved, Available</source>
-        <translation>Saved, Available</translation>
+        <translation>Tú chûn ·ê, Ē ēng tit iōng ·ê</translation>
     </message>
 </context>

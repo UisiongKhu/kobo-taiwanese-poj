@@ -2,18 +2,18 @@
     <name>BookInfoWidget</name>
     <message>
         <source>DETAILS</source>
-        <translation>DETAILS</translation>
+        <translation>SIÔNG SÈ</translation>
     </message>
     <message>
         <source>Preview</source>
-        <translation>Preview</translation>
+        <translation>Chhì tha̍k</translation>
     </message>
     <message>
         <source>Rate:</source>
-        <translation>Rate:</translation>
+        <translation>Phêng hun:</translation>
     </message>
     <message>
         <source>Redeem Kobo Super Points</source>
-        <translation>Redeem Kobo Super Points</translation>
+        <translation>Ōaⁿ Kobo Super Points</translation>
     </message>
 </context>

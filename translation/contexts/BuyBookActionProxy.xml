@@ -2,38 +2,38 @@
     <name>BuyBookActionProxy</name>
     <message>
         <source>%1 or FREE&lt;br/&gt;with Kobo Plus</source>
-        <translation>%1 or FREE&lt;br/&gt;with Kobo Plus</translation>
+        <translation>%1 a̍h sī iōng Kobo Plus lâi BIÁN CHÎᴺ tha̍k&lt;br/&gt;</translation>
     </message>
     <message>
         <source>%1 or Listen&lt;br/&gt;with Kobo Plus</source>
-        <translation>%1 or Listen&lt;br/&gt;with Kobo Plus</translation>
+        <translation>%1 a̍h sī iōng Kobo Plus thiaⁿ&lt;br/&gt;</translation>
     </message>
     <message>
         <source>%1 or Read&lt;br/&gt;with Kobo Plus</source>
-        <translation>%1 or Read&lt;br/&gt;with Kobo Plus</translation>
+        <translation>%1 a̍h sī iōng Kobo Plus tha̍k&lt;br/&gt;</translation>
     </message>
     <message>
         <source>&lt;div style='color:#555555;text-decoration:line-through;'&gt;%2&lt;/div&gt;&lt;br/&gt;Buy %1</source>
-        <translation>&lt;div style='color:#555555;text-decoration:line-through;'&gt;%2&lt;/div&gt;&lt;br/&gt;Buy %1</translation>
+        <translation>&lt;div style='color:#555555;text-decoration:line-through;'&gt;%2&lt;/div&gt;&lt;br/&gt;Bé %1</translation>
     </message>
     <message>
         <source>Buy %1</source>
-        <translation>Buy %1</translation>
+        <translation>Bé %1</translation>
     </message>
     <message>
         <source>Buy now</source>
-        <translation>Buy now</translation>
+        <translation>Hiān bé</translation>
     </message>
     <message>
         <source>Buy now or FREE&lt;br/&gt;with Kobo Plus</source>
-        <translation>Buy now or FREE&lt;br/&gt;with Kobo Plus</translation>
+        <translation>Hiān bé a̍h sī iōng Kobo Plus thang BIÁN CHÎᴺ the̍h&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Buy now or Listen&lt;br/&gt;with Kobo Plus</source>
-        <translation>Buy now or Listen&lt;br/&gt;with Kobo Plus</translation>
+        <translation>Hiān bé a̍h sī iōng Kobo Plus thiann&lt;br/&gt;</translation>
     </message>
     <message>
         <source>Buy now or Read&lt;br/&gt;with Kobo Plus</source>
-        <translation>Buy now or Read&lt;br/&gt;with Kobo Plus</translation>
+        <translation>Hiān bé a̍h sī iōng Kobo Plus tha̍k&lt;br/&gt;</translation>
     </message>
 </context>

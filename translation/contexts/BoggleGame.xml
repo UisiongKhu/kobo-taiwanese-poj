@@ -2,38 +2,38 @@
     <name>BoggleGame</name>
     <message>
         <source>GAME OVER</source>
-        <translation>GAME OVER</translation>
+        <translation>GAME KIAT SOK</translation>
     </message>
     <message>
         <source>HIGH SCORES:</source>
-        <translation>HIGH SCORES:</translation>
+        <translation>SIĀNG KOÂN HUN:</translation>
     </message>
     <message>
         <source>NO</source>
-        <translation>NO</translation>
+        <translation>M̄</translation>
     </message>
     <message>
         <source>Quit</source>
-        <translation>Quit</translation>
+        <translation>Lī khui</translation>
     </message>
     <message>
         <source>Score: %1 / %2</source>
-        <translation>Score: %1 / %2</translation>
+        <translation>Hun sò͘: %1 / %2</translation>
     </message>
     <message>
         <source>Want to play again?</source>
-        <translation>Want to play again?</translation>
+        <translation>Kám beh koh sńg chi̍t pái?</translation>
     </message>
     <message>
         <source>Word Scramble</source>
-        <translation>Word Scramble</translation>
+        <translation>Têng pâi jī</translation>
     </message>
     <message>
         <source>Words found: %1 / %2</source>
-        <translation>Words found: %1 / %2</translation>
+        <translation>Chhōe tio̍h ê Sû lūi: %1 / %2</translation>
     </message>
     <message>
         <source>YES</source>
-        <translation>YES</translation>
+        <translation>HÓ</translation>
     </message>
 </context>

@@ -2,18 +2,18 @@
     <name>BookInfoNavWidget</name>
     <message>
         <source>Details</source>
-        <translation>Details</translation>
+        <translation>Siông sè</translation>
     </message>
     <message>
         <source>Related</source>
-        <translation>Related</translation>
+        <translation>Koan hē</translation>
     </message>
     <message>
         <source>Reviews</source>
-        <translation>Reviews</translation>
+        <translation>Phêng lūn</translation>
     </message>
     <message>
         <source>Synopsis</source>
-        <translation>Synopsis</translation>
+        <translation>Tāi kong</translation>
     </message>
 </context>

@@ -19,32 +19,32 @@
     </message>
     <message>
         <source>Bluetooth Help</source>
-        <translation>Bluetooth Help</translation>
+        <translation>Bluetooth Soat bêng</translation>
     </message>
     <message>
         <source>Can’t connect to your Bluetooth device?</source>
-        <translation>Can’t connect to your Bluetooth device?</translation>
+        <translation>Bô hoat tō͘ liân chiap lí ê Bluetooth siat pī</translation>
     </message>
     <message>
         <source>Check that the device is nearby, turned on, and fully charged.</source>
-        <translation>Check that the device is nearby, turned on, and fully charged.</translation>
+        <translation>Chhì giām siat pī kam ū tī hù kīn, ū khui ·bô, tiān ū tīⁿ ·bô.</translation>
     </message>
     <message>
         <source>If your Bluetooth device was previously connected with another device, for example your laptop or phone, try disconnecting it from those other devices. </source>
-        <translation>If your Bluetooth device was previously connected with another device, for example your laptop or phone, try disconnecting it from those other devices. </translation>
+        <translation>Nā sī lí ê Bluetooth sia̍t pī chìn chêng ū liân chiap pa̍t ê siat pī, chhin chhiūⁿ lí ê notebook a̍h sī chhiú ki á, tùi pa̍t ê siat pī hia kā i chhiat tn̄g chhì khòaⁿ māi á teh.</translation>
     </message>
     <message>
         <source>Make sure Wi Fi is enabled on your eReader under Settings &gt; Wi Fi connection.</source>
-        <translation>Make sure Wi Fi is enabled on your eReader under Settings &gt; Wi Fi connection.</translation>
+        <translation>Khak jīn lí ê eReader ê Wi-Fi ū khui, tī Siat tēng &gt; Wi-Fi Liân chiap.</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
     <message>
         <source>Put your Bluetooth device into pairing mode. For support on how to set your device to pairing mode, follow the instructions that came with that device.</source>
-        <translation>Put your Bluetooth device into pairing mode. For support on how to set your device to pairing mode, follow the instructions that came with that device.</translation>
+        <translation>Kā lí ê Bluetooth siat pī chhiat chò tàu tùi bô͘ sek. Nā bē hiáu ēng, chhiáⁿ khì chhōe hit ê siat pī ê soat bêng su.</translation>
     </message>
     <message>
         <source>Put your device into pairing mode. For support on how to set your device to pairing mode, follow the instructions that came with that device.</source>
-        <translation>Put your device into pairing mode. For support on how to set your device to pairing mode, follow the instructions that came with that device.</translation>
+        <translation>Kā lí ê siat pī chhiat chò tàu tùi bô͘ sek. Nā bē hiáu ēng, chhiáⁿ khì chhōe hit ê siat pī ê soat bêng su.</translation>
         <extracomment>4.44.23552</extracomment>
     </message>
 </context>

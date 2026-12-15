@@ -2,39 +2,39 @@
     <name>BatteryMenuView</name>
     <message>
         <source>Charging from PowerCover</source>
-        <translation>Charging from PowerCover</translation>
+        <translation>Tùi PowerCover chhiong tiān</translation>
     </message>
     <message>
         <source>Charging from PowerCover · %1 hours until full</source>
-        <translation>Charging from PowerCover · %1 hours until full</translation>
+        <translation>Tùi PowerCover chhiong tiān · kàu tīⁿ iah koh %1 tiám cheng</translation>
     </message>
     <message numerus="yes">
         <source>Charging from PowerCover · %n min(s) until full</source>
         <translation>
-            <numerusform>Charging from PowerCover · %n min(s) until full</numerusform>
+            <numerusform>Tùi PowerCover chhiong tiān · kàu tīⁿ iah koh %n hun</numerusform>
         </translation>
     </message>
     <message>
         <source>Charging from USB</source>
-        <translation>Charging from USB</translation>
+        <translation>Tùi USB chhion tiān</translation>
     </message>
     <message>
         <source>Charging from USB · %1 hours until full</source>
-        <translation>Charging from USB · %1 hours until full</translation>
+        <translation>Tùi USB chhion tiān USB · kàu tīⁿ iah koh %1 tiám cheng</translation>
     </message>
-<message numerus="yes">
+    <message numerus="yes">
         <source>Charging from USB · %n min(s) until full</source>
         <translation>
-            <numerusform>Charging from USB · %n min(s) until full</numerusform>
+            <numerusform>Tùi USB chhion tiān USB · kàu tīⁿ iah koh %n hun</numerusform>
         </translation>
     </message>
     <message>
         <source>Connect your eReader to a power source with the PowerCover attached</source>
-        <translation>Connect your eReader to a power source with the PowerCover attached</translation>
+        <translation>Tiàm PowerCover ū chiap teh ê sî kā lí ê eReader chiap tiān</translation>
     </message>
     <message>
         <source>Energy saving settings</source>
-        <translation>Energy saving settings</translation>
+        <translation>Séng tiān siat tēng</translation>
     </message>
     <message>
         <source>eReader: %1%</source>
@@ -42,15 +42,15 @@
     </message>
     <message>
         <source>Fully charged</source>
-        <translation>Fully charged</translation>
+        <translation>Oân choân chhiong tiān</translation>
     </message>
     <message>
         <source>Fully Charged</source>
-        <translation>Fully Charged</translation>
+        <translation>Oân choân chhiong tiān</translation>
     </message>
     <message>
         <source>Please recharge/replace the stylus battery soon.</source>
-        <translation>Please recharge/replace the stylus battery soon.</translation>
+        <translation>Chhiáⁿ kóaⁿ kín chhiong tiān / ōaⁿ Stylus pit ê tiān tî</translation>
     </message>
     <message>
         <source>PowerCover: %1%</source>
@@ -58,10 +58,10 @@
     </message>
     <message>
         <source>Stylus: Battery Low</source>
-        <translation>Stylus: Battery Low</translation>
+        <translation>Stylus pit: Tiān tî bô tiān</translation>
     </message>
     <message>
         <source>Stylus: Battery OK</source>
-        <translation>Stylus: Battery OK</translation>
+        <translation>Stylus pit: Tiān tî OK</translation>
     </message>
 </context>

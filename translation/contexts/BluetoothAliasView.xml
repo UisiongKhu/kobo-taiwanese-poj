@@ -2,14 +2,14 @@
     <name>BluetoothAliasView</name>
     <message>
         <source>Your %1 eReader will be discoverable over Bluetooth using this name:</source>
-        <translation>Your %1 eReader will be discoverable over Bluetooth using this name:</translation>
+        <translation>Lí ê %1 eReader tī Bluetooth ē hō͘ lâng chhōe ū, iōng chit ê miâ:</translation>
     </message>
     <message>
         <source>Your device name</source>
-        <translation>Your device name</translation>
+        <translation>Lí ê siat pī ê miâ</translation>
     </message>
     <message>
         <source>Your Kobo eReader will be discoverable over Bluetooth using this name:</source>
-        <translation>Your Kobo eReader will be discoverable over Bluetooth using this name:</translation>
+        <translation>Lí ê Kobo eReader tī Bluetooth ē hō͘ lâng chhōe ū, iōng chit ê miâ:</translation>
     </message>
 </context>

@@ -2,10 +2,10 @@
     <name>ComicsReaderParser</name>
     <message>
         <source>Page %1</source>
-        <translation>Page %1</translation>
+        <translation>Tē %1 ia̍h</translation>
     </message>
     <message>
         <source>Unknown Author</source>
-        <translation>Unknown Author</translation>
+        <translation>Chok chiá Put siông</translation>
     </message>
 </context>

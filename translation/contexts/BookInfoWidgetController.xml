@@ -3,31 +3,31 @@
     <message numerus="yes">
         <source>Also available for %n credit(s)</source>
         <translation>
-            <numerusform>Also available for %n credit(s)</numerusform>
+            <numerusform>Mā ē ēng tit iōng %n tiám lâi ōaⁿ</numerusform>
         </translation>
     </message>
     <message>
         <source>Book Title</source>
-        <translation>Book Title</translation>
+        <translation>Chheh miâ</translation>
     </message>
     <message>
         <source>Included with Kobo Plus</source>
-        <translation>Included with Kobo Plus</translation>
+        <translation>Tài tī Kobo Plus lāi té</translation>
     </message>
     <message>
         <source>Learn more</source>
-        <translation>Learn more</translation>
+        <translation>Siông sè</translation>
     </message>
     <message>
         <source>Renew</source>
-        <translation>Renew</translation>
+        <translation>Têng koh tēng</translation>
     </message>
     <message>
         <source>Start free trial</source>
-        <translation>Start free trial</translation>
+        <translation>Bián chîⁿ Chhì iōng</translation>
     </message>
     <message>
         <source>Upgrade</source>
-        <translation>Upgrade</translation>
+        <translation>Ji̍p hōe</translation>
     </message>
 </context>

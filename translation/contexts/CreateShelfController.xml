@@ -2,30 +2,30 @@
     <name>CreateShelfController</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Collection name</source>
-        <translation>Collection name</translation>
+        <translation>Siu chông ê miâ</translation>
     </message>
     <message>
         <source>Create new collection</source>
-        <translation>Create new collection</translation>
+        <translation>Khí sin ê Siu chông</translation>
     </message>
     <message>
         <source>Next</source>
-        <translation>Next</translation>
+        <translation>Āu chi̍t ê</translation>
     </message>
     <message>
         <source>Rename collection</source>
-        <translation>Rename collection</translation>
+        <translation>Kā Siu chông têng hō͘ miâ</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Tú chûn</translation>
     </message>
     <message>
         <source>Sorry. A collection with this name already exists.</source>
-        <translation>Sorry. A collection with this name already exists.</translation>
+        <translation>Pháiⁿ sè. Í kēng ū kâng miâ ê siu chông ·ah.</translation>
     </message>
 </context>

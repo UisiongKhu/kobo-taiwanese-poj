@@ -2,7 +2,7 @@
     <name>AddToShelfView</name>
     <message>
         <source>Save</source>
-        <translation>Lia̍h ·lo̍h ·lâi</translation>
+        <translation>Tú chûn</translation>
     </message>
     <message>
         <source>Sort: Collection name</source>
@@ -18,6 +18,6 @@
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Pâi: Sî kan óa kīn ·ê</translation>
+        <translation>Pâi: Siāng kīn</translation>
     </message>
 </context>

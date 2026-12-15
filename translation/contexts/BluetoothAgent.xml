@@ -2,27 +2,27 @@
     <name>BluetoothAgent</name>
     <message>
         <source>"%0" wants to pair with your eReader.</source>
-        <translation>"%0" wants to pair with your eReader.</translation>
+        <translation>"%0" siōng beh chiap lí ê eReader</translation>
     </message>
     <message>
         <source>%0 wants to authorize a service (%1)</source>
-        <translation>%0 wants to authorize a service (%1)</translation>
+        <translation>%0 siōng beh chi̍t ê ho̍k bū ê siū koân (%1)</translation>
     </message>
     <message>
         <source>Authorize pairing request?</source>
-        <translation>Authorize pairing request?</translation>
+        <translation>Chiap siū liân chiap ê chhéng kiû?</translation>
     </message>
     <message>
         <source>Authorize?</source>
-        <translation>Authorize?</translation>
+        <translation>Chiap siū?</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Confirm bluetooth connection</source>
-        <translation>Confirm bluetooth connection</translation>
+        <translation>Kak jīn Bluetooh liân chiap</translation>
     </message>
     <message>
         <source>OK</source>
@@ -30,10 +30,10 @@
     </message>
     <message>
         <source>Please confirm that %0 is the code shown on "%1".</source>
-        <translation>Please confirm that %0 is the code shown on "%1".</translation>
+        <translation>Chhiáⁿ kak tēng hoan hō %0 ū hián sī tī teh "%1".</translation>
     </message>
     <message>
         <source>Please type %0 on "%1", followed by the return or enter key.</source>
-        <translation>Please type %0 on "%1", followed by the return or enter key.</translation>
+        <translation>Chhiáⁿ kā %0 su ji̍p tī "%1", soah ·lo̍h ·lâi chhi̍h return he̍k chiá enter.</translation>
     </message>
 </context>

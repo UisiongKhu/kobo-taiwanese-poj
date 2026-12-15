@@ -2,54 +2,54 @@
     <name>BookInfoReviewController</name>
     <message>
         <source>Close screen</source>
-        <translation>Close screen</translation>
+        <translation>Kā thang á koaiⁿ khí lâi</translation>
     </message>
     <message>
         <source>Finish your review?</source>
-        <translation>Finish your review?</translation>
+        <translation>Phêng lūn siá soah ah?</translation>
     </message>
     <message>
         <source>Keep writing</source>
-        <translation>Keep writing</translation>
+        <translation>Kè sio̍k siá</translation>
     </message>
     <message>
         <source>Names must be at least 2 characters long.</source>
-        <translation>Names must be at least 2 characters long.</translation>
+        <translation>Miâ ài khah ke 2 ê jī bó.</translation>
     </message>
     <message>
         <source>Please enter your name.</source>
-        <translation>Please enter your name.</translation>
+        <translation>Chhiáⁿ su ji̍p lí ê miâ.</translation>
     </message>
     <message>
         <source>Please provide a star rating for this book.</source>
-        <translation>Please provide a star rating for this book.</translation>
+        <translation>Chhiáⁿ khòaⁿ lí beh hō͘ chit pún chheh kúi lia̍p chheⁿ.</translation>
     </message>
     <message>
         <source>Please provide a title for your review.</source>
-        <translation>Please provide a title for your review.</translation>
+        <translation>Chhiáⁿ siá phêng lūn ê phiau tê</translation>
     </message>
     <message>
         <source>Review Incomplete</source>
-        <translation>Review Incomplete</translation>
+        <translation>Phêng lūn iáu bōe oân sêng</translation>
     </message>
     <message>
         <source>Reviews must be at least 50 characters long.</source>
-        <translation>Reviews must be at least 50 characters long.</translation>
+        <translation>Phêng lūn ài khah ke 50 ê jī bó.</translation>
     </message>
     <message>
         <source>Submit</source>
-        <translation>Submit</translation>
+        <translation>Sang chhut ·khì</translation>
     </message>
     <message>
         <source>Write your review</source>
-        <translation>Write your review</translation>
+        <translation>Siá phêng lūn</translation>
     </message>
     <message>
         <source>Your review title must be at least 4 characters long.</source>
-        <translation>Your review title must be at least 4 characters long.</translation>
+        <translation>Lí ê phêng lūn ê phiau tê ài khah ke 4 ê jī bó.</translation>
     </message>
     <message>
         <source>You’ve started reviewing a book. If you close this screen, your review will be lost. Are you sure you want to do this?</source>
-        <translation>You’ve started reviewing a book. If you close this screen, your review will be lost. Are you sure you want to do this?</translation>
+        <translation>Lí í keng teh siá chit pún chheh ê phêng lūn, nā lí kā thang á koaiⁿ khí lâi, phêng lūn tio̍h ē hiat ka̍k khì. Lí kám ū iáⁿ beh án ne?</translation>
     </message>
 </context>

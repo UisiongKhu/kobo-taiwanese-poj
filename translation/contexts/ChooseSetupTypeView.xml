@@ -2,36 +2,36 @@
     <name>ChooseSetupTypeView</name>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let's begin by setting up your eReader. The first thing we need to do is connect to your Wi&amp;nbsp;Fi network.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let's begin by setting up your eReader. The first thing we need to do is connect to your Wi&amp;nbsp;Fi network.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lán lâi khai sí siat tēng lí ê eReader. Thâu khí seng lán tio̍h liân chiap lán ê Wi-Fi bāng lō͘.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Don't have a Wi Fi network?</source>
-        <translation>Don't have a Wi Fi network?</translation>
+        <translation>Bô Wi-Fi bāng lō͘?</translation>
     </message>
     <message>
         <source>Let's get started</source>
-        <translation>Let's get started</translation>
+        <translation>Khai sí</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>No Wi-Fi? Set up eReader later.</source>
-        <translation>No Wi-Fi? Set up eReader later.</translation>
+        <translation>Bô Wi-Fi? Khah òaⁿ teh chiah lâi siat tēng lí ê eReader.</translation>
     </message>
     <message>
         <source>No WiFi? Set up eReader later.</source>
-        <translation>No WiFi? Set up eReader later.</translation>
+        <translation>Bô Wi-Fi? Khah òaⁿ teh chiah lâi siat tēng lí ê eReader.</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Set up over Wi Fi</source>
-        <translation>Set up over Wi Fi</translation>
+        <translation>Tùi Wi-Fi siat tēng</translation>
     </message>
     <message>
         <source>Welcome to %1</source>
-        <translation>Welcome to %1</translation>
+        <translation>Hoan gêng sú iōng %1</translation>
     </message>
     <message>
         <source>Welcome to Kobo!</source>
-        <translation>Welcome to Kobo!</translation>
+        <translation>Hoan gêng ka ji̍p Kobo!</translation>
     </message>
 </context>

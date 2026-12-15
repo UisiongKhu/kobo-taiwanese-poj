@@ -2,54 +2,54 @@
     <name>DragonAnnotationView</name>
     <message>
         <source>Filter: All</source>
-        <translation>Filter: All</translation>
+        <translation>Thai á: Lóng chóng</translation>
     </message>
     <message>
         <source>Filter: Bookmarks</source>
-        <translation>Filter: Bookmarks</translation>
+        <translation>Thai á: Chheh seh á</translation>
     </message>
     <message>
         <source>Filter: Highlights</source>
-        <translation>Filter: Highlights</translation>
+        <translation>Thai á: Ōe sòaⁿ ·ê</translation>
     </message>
     <message>
         <source>Filter: Markups</source>
-        <translation>Filter: Markups</translation>
+        <translation>Thai á: Chhiú siá ·ê</translation>
     </message>
     <message>
         <source>Filter: Notes</source>
-        <translation>Filter: Notes</translation>
+        <translation>Thai á: Pit kì</translation>
     </message>
     <message>
         <source>Library</source>
-        <translation>Library</translation>
+        <translation>Tô͘ su koán</translation>
     </message>
     <message>
         <source>Sort: Location</source>
-        <translation>Sort: Location</translation>
+        <translation>Pâi: Ūi</translation>
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Sort: Recent</translation>
+        <translation>Pâi: Siāng kīn</translation>
     </message>
     <message>
         <source>You don't have any annotations in this book. When you add highlights, notes, and bookmarks, they will appear here.</source>
-        <translation>You don't have any annotations in this book. When you add highlights, notes, and bookmarks, they will appear here.</translation>
+        <translation>Lí tī chit pún chheh bô chù kái. Nā lí ū thiⁿ ōe sòaⁿ ·ê, pit kì a̍h sī seh chheh seh á, tī chia tio̍h khòaⁿ ē tio̍h in.</translation>
     </message>
     <message>
         <source>You don't have any bookmarks in this book.</source>
-        <translation>You don't have any bookmarks in this book.</translation>
+        <translation>Chit pún chheh lí bô seh chheh seh á.</translation>
     </message>
     <message>
         <source>You don't have any highlights in this book.</source>
-        <translation>You don't have any highlights in this book.</translation>
+        <translation>Chit pún chheh lí bô ōe sòaⁿ.</translation>
     </message>
     <message>
         <source>You don't have any markups in this book.</source>
-        <translation>You don't have any markups in this book.</translation>
+        <translation>Chit pún chheh lí bô chhiú siá.</translation>
     </message>
     <message>
         <source>You don't have any notes in this book.</source>
-        <translation>You don't have any notes in this book.</translation>
+        <translation>Chit pún chheh lí bô siá pit kì.</translation>
     </message>
 </context>

@@ -2,26 +2,26 @@
     <name>DictionaryActivityView</name>
     <message>
         <source>&lt;div class="btnViewInBook"&gt;&lt;a style="text-decoration: none; color: black;" href="%1"&gt;&lt;i&gt;View in book&lt;/i&gt;&lt;/a&gt;&lt;/div&gt;</source>
-        <translation>&lt;div class="btnViewInBook"&gt;&lt;a style="text-decoration: none; color: black;" href="%1"&gt;&lt;i&gt;View in book&lt;/i&gt;&lt;/a&gt;&lt;/div&gt;</translation>
+        <translation>&lt;div class="btnViewInBook"&gt;&lt;a style="text-decoration: none; color: black;" href="%1"&gt;&lt;i&gt;Tī chheh lāi tha̍k&lt;/i&gt;&lt;/a&gt;&lt;/div&gt;</translation>
     </message>
     <message>
         <source>&lt;div class="dividerLine"&gt;&lt;/div&gt;&lt;div class="btnAddedFrom"&gt;&lt;span style="color: #666666;"&gt;Added from &lt;/span&gt;%1&lt;/div&gt;</source>
-        <translation>&lt;div class="dividerLine"&gt;&lt;/div&gt;&lt;div class="btnAddedFrom"&gt;&lt;span style="color: #666666;"&gt;Added from &lt;/span&gt;%1&lt;/div&gt;</translation>
+        <translation>&lt;div class="dividerLine"&gt;&lt;/div&gt;&lt;div class="btnAddedFrom"&gt;&lt;span style="color: #666666;"&gt;Ùi &lt;/span&gt;%1 thiⁿ&lt;/div&gt;</translation>
     </message>
     <message>
         <source>Activity</source>
-        <translation>Activity</translation>
+        <translation>Hoa̍t tōng</translation>
     </message>
     <message>
         <source>Next</source>
-        <translation>Next</translation>
+        <translation>Āu chi̍t ê</translation>
     </message>
     <message>
         <source>Previous</source>
-        <translation>Previous</translation>
+        <translation>Chêng chi̍t ê</translation>
     </message>
     <message>
         <source>Random</source>
-        <translation>Random</translation>
+        <translation>Sûi ki</translation>
     </message>
 </context>

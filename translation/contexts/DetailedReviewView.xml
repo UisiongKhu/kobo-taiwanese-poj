@@ -2,58 +2,58 @@
     <name>DetailedReviewView</name>
     <message>
         <source>%0 of %1 people found this helpful</source>
-        <translation>%0 of %1 people found this helpful</translation>
+        <translation>%0 ê %1 ê lâng kám kak che tùi in ū pang chān</translation>
     </message>
     <message>
         <source>Are you sure you want to report this review for inappropriate content?</source>
-        <translation>Are you sure you want to report this review for inappropriate content?</translation>
+        <translation>Lí kám beh kiám kí chit phiⁿ ê lōe iông bô thò tòng?</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation>Delete</translation>
+        <translation>Thâi</translation>
     </message>
     <message>
         <source>Helpful?</source>
-        <translation>Helpful?</translation>
+        <translation>Kám ū lō͘ iōng?</translation>
     </message>
     <message>
         <source>No</source>
-        <translation>No</translation>
+        <translation>Bô</translation>
     </message>
     <message>
         <source>Page %0 of %1</source>
-        <translation>Page %0 of %1</translation>
+        <translation>Tē %0 ia̍h, lóng chóng %1 ia̍h</translation>
     </message>
     <message>
         <source>Report</source>
-        <translation>Report</translation>
+        <translation>Kiám kí</translation>
     </message>
     <message>
         <source>Reported</source>
-        <translation>Reported</translation>
+        <translation>Í keng kiám kí</translation>
     </message>
     <message>
         <source>Share</source>
-        <translation>Share</translation>
+        <translation>Hun hiáng</translation>
     </message>
     <message>
         <source>Thanks for your feedback</source>
-        <translation>Thanks for your feedback</translation>
+        <translation>Kám siā lí ê kiàn gī</translation>
     </message>
     <message>
         <source>This review has been reported</source>
-        <translation>This review has been reported</translation>
+        <translation>Chit phiⁿ í keng hō͘ lâng kiám kí ·ah</translation>
     </message>
     <message>
         <source>Yes</source>
-        <translation>Yes</translation>
+        <translation>Hó</translation>
     </message>
     <message>
         <source>you</source>
-        <translation>you</translation>
+        <translation>lí</translation>
     </message>
 </context>
