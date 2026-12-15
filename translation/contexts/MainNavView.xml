@@ -2,26 +2,26 @@
     <name>MainNavView</name>
     <message>
         <source>Activity</source>
-        <translation>Activity</translation>
+        <translation>Kì lo̍k</translation>
     </message>
     <message>
         <source>Discover</source>
-        <translation>Discover</translation>
+        <translation>Chhōe chheh</translation>
     </message>
     <message>
         <source>Home</source>
-        <translation>Home</translation>
+        <translation>Thâu ia̍h</translation>
     </message>
     <message>
         <source>More</source>
-        <translation>More</translation>
+        <translation>Cha̍p hāng</translation>
     </message>
     <message>
         <source>My Books</source>
-        <translation>My Books</translation>
+        <translation>Góa ê Chheh</translation>
     </message>
     <message>
         <source>My Notebooks</source>
-        <translation>My Notebooks</translation>
+        <translation>Góa ê Pit kì</translation>
     </message>
 </context>

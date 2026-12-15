@@ -2,30 +2,30 @@
     <name>LibraryViewMenuController</name>
     <message>
         <source>Cancel all downloads</source>
-        <translation>Cancel all downloads</translation>
+        <translation>Kā tng teh lia̍h ·ê chóng cha̍h chí</translation>
     </message>
     <message>
         <source>Cover view</source>
-        <translation>Cover view</translation>
+        <translation>Chheh phôe Hun lūi</translation>
     </message>
     <message>
         <source>Download all</source>
-        <translation>Download all</translation>
+        <translation>Chóng lia̍h ·lo̍h ·lâi</translation>
     </message>
     <message>
         <source>List view</source>
-        <translation>List view</translation>
+        <translation>List Hun lūi</translation>
     </message>
     <message>
         <source>Manage books</source>
-        <translation>Manage books</translation>
+        <translation>Koán chheh</translation>
     </message>
     <message>
         <source>Manage collection</source>
-        <translation>Manage collection</translation>
+        <translation>Koán siu chông</translation>
     </message>
     <message>
         <source>Manage downloads</source>
-        <translation>Manage downloads</translation>
+        <translation>Koán táuⁿ ló͘</translation>
     </message>
 </context>

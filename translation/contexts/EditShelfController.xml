@@ -3,7 +3,7 @@
     <message numerus="yes">
         <source>%n book(s) selected</source>
         <translation>
-            <numerusform>%n book(s) selected</numerusform>
+            <numerusform>kéng %n chheh</numerusform>
         </translation>
     </message>
     <message>
@@ -28,7 +28,7 @@
         <source>Manage collection</source>
         <translation>Manage collection</translation>
     </message>
-<message numerus="yes">
+    <message numerus="yes">
         <source>Removing: %n</source>
         <translation>
             <numerusform>Removing: %n</numerusform>

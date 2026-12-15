@@ -3,19 +3,19 @@
     <message numerus="yes">
         <source>%n hour(s) to go</source>
         <translation>
-            <numerusform>%n hour(s) to go</numerusform>
+            <numerusform>koh %n tiám cheng</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n min(s) to go</source>
         <translation>
-            <numerusform>%n min(s) to go</numerusform>
+            <numerusform>koh %n hun</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n second(s) to go</source>
         <translation>
-            <numerusform>%n second(s) to go</numerusform>
+            <numerusform>koh %n bió</numerusform>
         </translation>
     </message>
     <message>
@@ -36,7 +36,7 @@
     </message>
     <message>
         <source>Book(s) finished</source>
-        <translation>Book(s) finished</translation>
+        <translation>Pún tha̍k soah ê chheh</translation>
     </message>
     <message>
         <source>Current chapter: %1%</source>

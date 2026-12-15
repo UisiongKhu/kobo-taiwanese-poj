@@ -13,7 +13,7 @@
     <message numerus="yes">
         <source>%n book(s) added.</source>
         <translation>
-            <numerusform>%n book(s) added.</numerusform>
+            <numerusform>ke thiⁿ %n pún chheh</numerusform>
         </translation>
     </message>
     <message>

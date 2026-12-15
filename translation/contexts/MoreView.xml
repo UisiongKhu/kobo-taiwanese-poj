@@ -2,47 +2,47 @@
     <name>MoreView</name>
     <message>
         <source>Activity</source>
-        <translation>Activity</translation>
+        <translation>Kì lo̍k</translation>
     </message>
     <message>
         <source>Beta Features</source>
-        <translation>Beta Features</translation>
+        <translation>Chhì giām kong lêng</translation>
     </message>
     <message>
         <source>Help</source>
-        <translation>Help</translation>
+        <translation>Soat bêng</translation>
     </message>
     <message>
         <source>More</source>
-        <translation>More</translation>
+        <translation>Cha̍p hāng</translation>
     </message>
     <message>
         <source>My Articles</source>
-        <translation>My Articles</translation>
+        <translation>Góa ê Bûn chiuⁿ</translation>
     </message>
     <message>
         <source>My Dropbox</source>
-        <translation>My Dropbox</translation>
+        <translation>Góa ê Dropbox</translation>
     </message>
     <message>
         <source>My Google Drive</source>
-        <translation>My Google Drive</translation>
+        <translation>Góa ê Google Drive</translation>
     </message>
     <message>
         <source>My Notebooks</source>
-        <translation>My Notebooks</translation>
+        <translation>Góa ê Notebooks</translation>
     </message>
     <message>
         <source>My Notebooks (View only)</source>
-        <translation>My Notebooks (View only)</translation>
+        <translation>Góa ê Notebooks (Kan ta tha̍k)</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>My Wishlist</source>
-        <translation>My Wishlist</translation>
+        <translation>Siūⁿ beh ài ·ê</translation>
     </message>
     <message>
         <source>Settings</source>
-        <translation>Settings</translation>
+        <translation>Siat tēng</translation>
     </message>
 </context>

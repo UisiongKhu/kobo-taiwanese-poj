@@ -10,7 +10,7 @@
     </message>
     <message>
         <source>Charging: %1%</source>
-        <translation>Charging: %1%</translation>
+        <translation>Chhiong tiān: %1%</translation>
     </message>
     <message>
         <source>eReader Battery: %1%</source>
@@ -22,6 +22,6 @@
     </message>
     <message>
         <source>eReader Charging: %1%</source>
-        <translation>eReader Charging: %1%</translation>
+        <translation>eReader Chhiong tiān: %1%</translation>
     </message>
 </context>

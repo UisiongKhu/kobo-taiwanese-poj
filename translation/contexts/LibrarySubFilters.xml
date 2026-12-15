@@ -2,35 +2,35 @@
     <name>LibrarySubFilters</name>
     <message>
         <source>All</source>
-        <translation>All</translation>
+        <translation>Lóng chóng</translation>
     </message>
     <message>
         <source>Archive</source>
-        <translation>Archive</translation>
+        <translation>Hong chûn</translation>
     </message>
     <message>
         <source>Audiobooks</source>
-        <translation>Audiobooks</translation>
+        <translation>Ū siaⁿ chheh</translation>
     </message>
     <message>
         <source>Downloaded</source>
-        <translation>Downloaded</translation>
+        <translation>Lia̍h ·lo̍h ·lâi ·ê</translation>
     </message>
     <message>
         <source>eBooks</source>
-        <translation>eBooks</translation>
+        <translation>Tiān chú chheh</translation>
     </message>
     <message>
         <source>Favourites</source>
-        <translation>Favourites</translation>
+        <translation>Ì ài ·ê</translation>
     </message>
     <message>
         <source>Filter: %0</source>
-        <translation>Filter: %0</translation>
+        <translation>Thai á: %0</translation>
     </message>
     <message>
         <source>Finished</source>
-        <translation>Finished</translation>
+        <translation>Tha̍k soah ·ê</translation>
     </message>
     <message>
         <source>Google Drive</source>
@@ -38,39 +38,39 @@
     </message>
     <message>
         <source>Imported</source>
-        <translation>Imported</translation>
+        <translation>Hōe ji̍p ·ê</translation>
     </message>
     <message>
         <source>Liked</source>
-        <translation>Liked</translation>
+        <translation>Kah ì ·ê</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>My List</source>
-        <translation>My List</translation>
+        <translation>Góa ê list</translation>
     </message>
     <message>
         <source>Not Downloaded</source>
-        <translation>Not Downloaded</translation>
+        <translation>Iáu bōe lia̍h ·ê</translation>
     </message>
     <message>
         <source>On Sale</source>
-        <translation>On Sale</translation>
+        <translation>Tng teh phah bē</translation>
     </message>
     <message>
         <source>Previews</source>
-        <translation>Previews</translation>
+        <translation>Chhì tha̍k ·ê</translation>
     </message>
     <message>
         <source>Purchased</source>
-        <translation>Purchased</translation>
+        <translation>Bé ·kòe ·ê</translation>
     </message>
     <message>
         <source>Reading</source>
-        <translation>Reading</translation>
+        <translation>Tng teh tha̍k ·ê</translation>
     </message>
     <message>
         <source>Unread</source>
-        <translation>Unread</translation>
+        <translation>Iáu bōe tha̍k ·ê</translation>
     </message>
 </context>

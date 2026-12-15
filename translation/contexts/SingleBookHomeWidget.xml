@@ -10,18 +10,18 @@
     </message>
     <message>
         <source>%1% Read</source>
-        <translation>%1% Read</translation>
+        <translation>Í keng tha̍k %1%</translation>
     </message>
     <message numerus="yes">
         <source>%n hour(s) to go</source>
         <translation>
-            <numerusform>%n hour(s) to go</numerusform>
+            <numerusform>koh %n tiám cheng</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n min(s) to go</source>
         <translation>
-            <numerusform>%n min(s) to go</numerusform>
+            <numerusform> koh %n hun</numerusform>
         </translation>
     </message>
     <message numerus="yes">

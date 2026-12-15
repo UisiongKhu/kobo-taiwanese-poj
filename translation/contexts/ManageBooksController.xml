@@ -3,25 +3,25 @@
     <message numerus="yes">
         <source>%n book(s) added to %1.</source>
         <translation>
-            <numerusform>%n book(s) added to %1.</numerusform>
+            <numerusform>%n chheh thiⁿ ji̍p ·khì %1.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n book(s) marked as finished.</source>
         <translation>
-            <numerusform>%n book(s) marked as finished.</numerusform>
+            <numerusform>%n pún chheh tha̍k ·soah ·ah</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n book(s) marked as unread.</source>
         <translation>
-            <numerusform>%n book(s) marked as unread.</numerusform>
+            <numerusform>%n pún chheh iáu bōe tha̍k</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n book(s) removed.</source>
         <translation>
-            <numerusform>%n book(s) removed.</numerusform>
+            <numerusform>%n pún chheh hiat ka̍k ·ah</numerusform>
         </translation>
     </message>
     <message numerus="yes">

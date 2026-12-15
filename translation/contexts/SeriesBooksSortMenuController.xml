@@ -2,26 +2,26 @@
     <name>SeriesBooksSortMenuController</name>
     <message>
         <source>Book number</source>
-        <translation>Book number</translation>
+        <translation>Chheh ê hoan hō</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation>Date added</translation>
+        <translation>Ke thiⁿ ê ji̍t kî</translation>
     </message>
     <message>
         <source>File size</source>
-        <translation>File size</translation>
+        <translation>Tóng àn chhùn chhioh</translation>
     </message>
     <message>
         <source>File type</source>
-        <translation>File type</translation>
+        <translation>Tong àn lūi hêng</translation>
     </message>
     <message>
         <source>Recent</source>
-        <translation>Recent</translation>
+        <translation>Siāng kīn</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation>Title</translation>
+        <translation>Phiau tê</translation>
     </message>
 </context>

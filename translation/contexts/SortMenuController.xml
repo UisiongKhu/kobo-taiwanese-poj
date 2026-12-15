@@ -2,34 +2,34 @@
     <name>SortMenuController</name>
     <message>
         <source>Author</source>
-        <translation>Author</translation>
+        <translation>Chok chiá</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation>Date added</translation>
+        <translation>Ke thiⁿ ji̍t kî</translation>
     </message>
     <message>
         <source>Expiration</source>
-        <translation>Expiration</translation>
+        <translation>Kàu kî</translation>
     </message>
     <message>
         <source>File size</source>
-        <translation>File size</translation>
+        <translation>Tóng àn chhùn chhioh</translation>
     </message>
     <message>
         <source>File type</source>
-        <translation>File type</translation>
+        <translation>Tóng àn lūi hêng</translation>
     </message>
     <message>
         <source>Recent</source>
-        <translation>Recent</translation>
+        <translation>Siāng kīn</translation>
     </message>
     <message>
         <source>Series</source>
-        <translation>Series</translation>
+        <translation>Hē lia̍t</translation>
     </message>
     <message>
         <source>Title</source>
-        <translation>Title</translation>
+        <translation>Phiau tê</translation>
     </message>
 </context>
