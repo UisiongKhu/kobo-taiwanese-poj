@@ -14,7 +14,9 @@ from dotenv import load_dotenv
 load_dotenv()
 CURRENT_DIR = Path(__file__).resolve().parent
 KOBOROOT_DIR = CURRENT_DIR / 'KoboRoot'
-LOCALE_CODE = 'nan'
+# Use 'to' (2-letter Latin locale supported by Qt 5.15 QLocale) because Qt 5.15
+# does not include 'nan' or 'tw' and silently falls back to C/English.
+LOCALE_CODE = 'to'
 
 FONT_WEIGHT_MAP = {
     'regular': '',

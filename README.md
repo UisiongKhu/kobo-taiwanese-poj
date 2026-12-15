@@ -4,7 +4,7 @@ Taiwanese Pe̍h-ōe-jī (POJ / 白話字) language pack, POJ system fonts, and v
 
 ## Features
 
-- **Taiwanese (POJ) UI language** (`Extra: nan`, `/usr/local/Kobo/translations/trans_nan.qm`)
+- **Taiwanese (POJ) UI language** (`Extra: to`, `/usr/local/Kobo/translations/trans_to.qm` — uses `to` because Qt 5.15 `QLocale` does not include `nan` or `tw`)
 - **POJ system font replacement** using fonts from [aiongg/POJFonts](https://github.com/aiongg/POJFonts):
   - **Sans-serif** (`Rakuten Sans` / `Avenir Next`): `NunitoPOJ`
   - **Serif** (`Rakuten Serif` / `Georgia`): `POJGaramond`
@@ -71,7 +71,7 @@ Fonts in `fonts/` are sourced from [aiongg/POJFonts](https://github.com/aiongg/P
 1. Connect your Kobo via USB and copy `dist/KoboRoot.tgz` into the hidden `.kobo/` directory (do not extract it).
 2. Safely eject your Kobo and unplug USB. Kobo will update and reboot automatically.
 3. If prompted that POJ fonts were updated, restart your Kobo once more so the new system fonts take effect.
-4. Kobo will switch to `Extra: nan` automatically (you can also switch manually under **More > Settings > Language and dictionaries > Extra: nan**).
+4. Kobo will switch to `Extra: to` automatically (you can also switch manually under **More > Settings > Language and dictionaries > Extra: to**).
 
 ## Uninstalling the Plugin
 
