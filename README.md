@@ -5,9 +5,9 @@ Taiwanese Pe̍h-ōe-jī (POJ / 白話字) language pack, POJ system fonts, and v
 ## Features
 
 - **Taiwanese (POJ) UI language** (`Extra: to`, `/usr/local/Kobo/translations/trans_to.qm` — uses `to` because Qt 5.15 `QLocale` does not include `nan` or `tw`)
-- **POJ system font replacement** using fonts from [aiongg/POJFonts](https://github.com/aiongg/POJFonts):
-  - **Sans-serif** (`Rakuten Sans` / `Avenir Next`): `NunitoPOJ`
-  - **Serif** (`Rakuten Serif` / `Georgia`): `POJGaramond`
+- **POJ system font replacement**:
+  - **Sans-serif** (`Rakuten Sans` / `Avenir Next`): `NunitoPOJ` from [aiongg/POJFonts](https://github.com/aiongg/POJFonts)
+  - **Serif** (`Rakuten Serif` / `Georgia`): `Noto Serif` (Regular, Italic, Bold, Bold Italic)
 - **POJ long-press virtual keyboard** (NickelHook plugin `libtaigipoj.so`) adding POJ tone marks & special characters (`á à â ā a̍ ă`, `o͘ ó͘ ò͘ ô͘ ō͘ o̍͘`, `ḿ m̀ m̂ m̄ m̍`, `ń ǹ n̂ n̄ n̍ ⁿ`, etc.)
 - **Automatic font re-patching** after Kobo 4.x firmware updates
 
@@ -29,12 +29,12 @@ All Kobo UI strings (merged from firmware 4.42–4.45) are split by Qt context u
 
 ## Fonts
 
-Fonts in `fonts/` are sourced from [aiongg/POJFonts](https://github.com/aiongg/POJFonts) under the SIL Open Font License 1.1:
+Fonts in `fonts/` are licensed under the SIL Open Font License 1.1:
 
 | Role | System Fonts Replaced | Bundled Font |
 | :--- | :--- | :--- |
 | **Sans-serif** | `Rakuten Sans`, `Avenir Next` | `NunitoPOJ` (`Regular` & `Bold`) |
-| **Serif** | `Rakuten Serif`, `Georgia` | `POJGaramond` |
+| **Serif** | `Rakuten Serif`, `Georgia` | `Noto Serif` (`Regular`, `Italic`, `Bold`, `Bold Italic`) |
 | **Monospace** *(optional)* | `Courier` (in `/mnt/onboard/fonts`) | Optional — place `mono-{regular,italic,bold,bold-italic}.ttf` in `fonts/` if desired |
 
 ## Building `dist/KoboRoot.tgz`
@@ -82,5 +82,5 @@ Fonts in `fonts/` are sourced from [aiongg/POJFonts](https://github.com/aiongg/P
 ## Credits
 
 - Architecture, build scripts, and NickelHook keyboard hook based on [redphx/kobo-tieng-viet](https://github.com/redphx/kobo-tieng-viet)
-- POJ fonts (`NunitoPOJ` and `POJGaramond`) by [aiongg/POJFonts](https://github.com/aiongg/POJFonts)
+- POJ fonts: `NunitoPOJ` by [aiongg/POJFonts](https://github.com/aiongg/POJFonts) and `Noto Serif` by [Google Noto Fonts](https://github.com/notofonts/latin-greek-cyrillic)
 - [pgaskin/NickelHook](https://github.com/pgaskin/NickelHook)
