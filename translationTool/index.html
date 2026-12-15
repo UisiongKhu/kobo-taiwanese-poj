@@ -42,6 +42,10 @@
           Open <code>contexts</code> Folder
         </button>
 
+        <button id="inconsistencyBtn" class="btn btn-secondary" disabled title="Check and batch-edit inconsistent translations across all files">
+          Inconsistency Check <span id="inconsistencyBadge" class="badge badge-warn hidden">0</span>
+        </button>
+
         <button id="saveAllBtn" class="btn btn-secondary" disabled title="Save all modified XML files (Ctrl+Shift+S)">
           Save All <span id="dirtyBadge" class="badge hidden">0</span>
         </button>
@@ -76,8 +80,8 @@
               <div id="progressFill" class="progress-fill" style="width: 0%"></div>
             </div>
             <div class="stats-row stats-sub">
-              <span id="statsTranslated">0 translated</span>
-              <span id="statsEmpty">0 empty</span>
+              <span id="statsTranslated">0 / 0 modified (0%)</span>
+              <span id="statsEmpty">0 same</span>
             </div>
           </div>
 
@@ -211,6 +215,24 @@
                   spellcheck="false"
                   placeholder="Type your Taiwanese POJ translation here..."
                 ></textarea>
+                <!-- Inline AI Suggestion Review Box (only shown when AI Assistant is ON) -->
+                <div id="aiSuggestionBox" class="ai-suggestion-box hidden">
+                  <div class="ai-suggestion-header">
+                    <span class="ai-suggestion-title">✨ Taiwanese Assistant</span>
+                    <div class="ai-suggestion-actions">
+                      <button id="aiAcceptBtn" type="button" class="btn btn-primary btn-xs" title="Accept suggestion (Tab)">
+                        Accept <kbd>Tab</kbd>
+                      </button>
+                      <button id="aiRegenBtn" type="button" class="btn btn-ghost btn-xs" title="Regenerate suggestion">
+                        ↻
+                      </button>
+                      <button id="aiDismissBtn" type="button" class="btn btn-ghost btn-xs" title="Dismiss suggestion (Esc)">
+                        ✕
+                      </button>
+                    </div>
+                  </div>
+                  <div id="aiSuggestionText" class="ai-suggestion-text"></div>
+                </div>
                 <!-- Extra numerusform container (only shown if message has multiple numerusforms) -->
                 <div id="extraNumerusContainer" class="extra-numerus hidden"></div>
 
@@ -218,6 +240,25 @@
                 <div class="helper-bar poj-bar">
                   <span class="helper-label">POJ:</span>
                   <div id="pojButtons" class="helper-buttons"></div>
+                </div>
+
+                <!-- Built-in POJ IME & AI Assistant Switches -->
+                <div class="helper-bar poj-ime-bar">
+                  <label class="poj-ime-switch" title="Enable built-in POJ Telex IME (tap Shift to switch between POJ and English)">
+                    <input type="checkbox" id="pojImeToggle" />
+                    <span class="switch-track"><span class="switch-thumb"></span></span>
+                    <span class="poj-ime-label">Build-in POJ IME</span>
+                  </label>
+                  <span id="pojImeModeBadge" class="poj-ime-mode-badge hidden" title="Tap Shift to switch between POJ and English">POJ</span>
+                  <span id="pojImeHint" class="poj-ime-hint hidden">Tap <kbd>Shift</kbd> to switch POJ / EN</span>
+
+                  <span class="switch-divider"></span>
+
+                  <label class="poj-ime-switch" title="Enable AI Taiwanese POJ suggestions when entering the translation box (OFF by default to save tokens)">
+                    <input type="checkbox" id="aiAssistantToggle" />
+                    <span class="switch-track"><span class="switch-thumb"></span></span>
+                    <span class="poj-ime-label">Taiwanese Assistant (AI)</span>
+                  </label>
                 </div>
               </div>
             </div>
@@ -257,6 +298,112 @@
             <div id="entriesList" class="entries-list"></div>
           </div>
         </section>
+
+        <!-- Inconsistency Check & Batch Editor Workspace -->
+        <section id="inconsistencyWorkspace" class="inconsistency-workspace hidden">
+          <div class="inc-header">
+            <div class="inc-header-left">
+              <button id="incBackBtn" type="button" class="btn btn-ghost btn-sm" title="Back to single-file editor">
+                ← Back
+              </button>
+              <h2>Inconsistency Check</h2>
+              <span id="incSummaryPill" class="count-pill">0 items</span>
+              <select id="incScopeSelect" class="inc-select" title="Choose which files to scan">
+                <option value="all">All translated files</option>
+                <option value="upto">A → Current file</option>
+              </select>
+            </div>
+            <div class="inc-header-right">
+              <label class="poj-ime-switch inc-ime-switch" title="Toggle built-in POJ IME inside inline editors (tap Shift to switch POJ / EN)">
+                <input type="checkbox" id="incPojImeToggle" />
+                <span class="switch-track"><span class="switch-thumb"></span></span>
+                <span class="poj-ime-label">POJ IME</span>
+              </label>
+              <button id="incRescanBtn" type="button" class="btn btn-ghost btn-sm" title="Re-run inconsistency scan">
+                ↻ Rescan
+              </button>
+              <button id="incSaveAllBtn" type="button" class="btn btn-primary btn-sm" disabled title="Save all modified XML files">
+                Save Modified <span id="incDirtyBadge" class="badge hidden">0</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="inc-tabs-bar">
+            <div class="inc-tabs" id="incTabs">
+              <button type="button" class="inc-tab active" data-tab="same-source">
+                Same Source <span id="incCountSameSource" class="count-pill">0</span>
+              </button>
+              <button type="button" class="inc-tab" data-tab="glossary">
+                Term / Glossary <span id="incCountGlossary" class="count-pill">0</span>
+              </button>
+              <button type="button" class="inc-tab" data-tab="issues">
+                Issues &amp; Typos <span id="incCountIssues" class="count-pill">0</span>
+              </button>
+            </div>
+            <div class="inc-tabs-right">
+              <label class="toggle-chip inc-case-chip" id="incIgnoreCaseWrap" title="Group identical English strings regardless of capitalization">
+                <input type="checkbox" id="incIgnoreCase" checked />
+                <span>Ignore case</span>
+              </label>
+              <input
+                id="incFilterInput"
+                type="search"
+                class="entry-search"
+                placeholder="Filter results..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <!-- Term / Glossary Sub-toolbar -->
+          <div id="incTermToolbar" class="inc-term-toolbar hidden">
+            <div class="inc-term-row">
+              <input
+                id="incTermQuery"
+                type="search"
+                class="inc-input"
+                placeholder="Inspect English word/phrase (e.g. recent, bookmark, library card)..."
+                autocomplete="off"
+              />
+              <button id="incClearTermBtn" type="button" class="btn btn-ghost btn-sm hidden">Clear</button>
+              <span class="switch-divider"></span>
+              <input
+                id="incFindPoj"
+                type="text"
+                class="inc-input inc-input-sm"
+                placeholder="Find in POJ..."
+                autocomplete="off"
+              />
+              <input
+                id="incReplacePoj"
+                type="text"
+                class="inc-input inc-input-sm"
+                placeholder="Replace with..."
+                autocomplete="off"
+              />
+              <label class="toggle-chip inc-case-chip" title="Match capitalization of the replaced text (ALL CAPS / Title / lowercase)">
+                <input type="checkbox" id="incPreserveCase" checked />
+                <span>Match case</span>
+              </label>
+              <button id="incBatchReplaceBtn" type="button" class="btn btn-primary btn-sm">
+                Replace All Shown
+              </button>
+            </div>
+            <div class="inc-glossary-row">
+              <span class="helper-label">Glossary:</span>
+              <div id="incGlossaryChips" class="inc-glossary-chips"></div>
+              <button id="incToggleAddRuleBtn" type="button" class="btn btn-ghost btn-xs">+ Rule</button>
+            </div>
+            <div id="incAddRuleForm" class="inc-add-rule-form hidden">
+              <input id="incNewRuleTerm" type="text" class="inc-input inc-input-sm" placeholder="English term (e.g. recent)" />
+              <input id="incNewRuleExpected" type="text" class="inc-input" placeholder="Expected POJ, comma-separated (e.g. siāng kīn, chòe kīn)" />
+              <button id="incSaveRuleBtn" type="button" class="btn btn-primary btn-xs">Add Rule</button>
+              <button id="incCancelRuleBtn" type="button" class="btn btn-ghost btn-xs">Cancel</button>
+            </div>
+          </div>
+
+          <div id="incResults" class="inc-results"></div>
+        </section>
       </main>
     </div>
   </div>
@@ -264,6 +411,8 @@
   <!-- Toast Container -->
   <div id="toastContainer" class="toast-container"></div>
 
+  <script src="rules-poj.js"></script>
+  <script src="ime-engine.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
