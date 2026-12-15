@@ -460,13 +460,22 @@ bool formatHasAmPm(const QString& fmt) {
     return false;
 }
 
+QString pojDayOfMonth(int day) {
+    if (day >= 1 && day <= 10) {
+        return QStringLiteral("chhe ") + QString::number(day);
+    }
+    return QString::number(day);
+}
+
 QString formatPojDateTime(const QDate& date, const QTime& time, const QString& fmt) {
     const bool hasDate = date.isValid();
     const bool hasTime = time.isValid();
     const bool use12Hour = hasTime && formatHasAmPm(fmt);
+    const bool useChheDay =
+        hasDate && (fmt.contains(QString::fromUtf8("goe\xCC\x8Dh")) || fmt.contains(QLatin1String("MMM")));
 
     QString out;
-    out.reserve(fmt.size() + 16);
+    out.reserve(fmt.size() + 20);
 
     int i = 0;
     const int n = fmt.size();
@@ -534,10 +543,18 @@ QString formatPojDateTime(const QDate& date, const QTime& time, const QString& f
                 out.append(pojDayName(date.dayOfWeek()));
                 i += 3;
             } else if (run == 2) {
-                out.append(QString::number(date.day()).rightJustified(2, QLatin1Char('0')));
+                if (useChheDay) {
+                    out.append(pojDayOfMonth(date.day()));
+                } else {
+                    out.append(QString::number(date.day()).rightJustified(2, QLatin1Char('0')));
+                }
                 i += 2;
             } else {
-                out.append(QString::number(date.day()));
+                if (useChheDay) {
+                    out.append(pojDayOfMonth(date.day()));
+                } else {
+                    out.append(QString::number(date.day()));
+                }
                 ++i;
             }
         } else if (hasTime && (ch == QLatin1Char('h') || ch == QLatin1Char('H'))) {
