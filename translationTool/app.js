@@ -36,6 +36,13 @@
     globalSearch: document.getElementById('globalSearch'),
     globalSearchScope: document.getElementById('globalSearchScope'),
     clearGlobalSearch: document.getElementById('clearGlobalSearch'),
+    globalReplaceBar: document.getElementById('globalReplaceBar'),
+    globalReplaceInput: document.getElementById('globalReplaceInput'),
+    globalReplaceMatchCase: document.getElementById('globalReplaceMatchCase'),
+    globalReplaceTranslatedOnly: document.getElementById('globalReplaceTranslatedOnly'),
+    globalReplaceOneBtn: document.getElementById('globalReplaceOneBtn'),
+    globalReplaceAllBtn: document.getElementById('globalReplaceAllBtn'),
+    globalReplaceCount: document.getElementById('globalReplaceCount'),
     autoSaveToggle: document.getElementById('autoSaveToggle'),
     openFolderBtn: document.getElementById('openFolderBtn'),
     welcomeOpenBtn: document.getElementById('welcomeOpenBtn'),
@@ -671,9 +678,161 @@
     }
   }
 
+  function buildGlobalReplaceRegex(rawQuery) {
+    if (!rawQuery) return null;
+    // Treat superscript ⁿ and ᴺ as equivalent in matching
+    const pattern = escapeRegExp(rawQuery).replace(/[\u207F\u1D3A]/g, '[\u207F\u1D3A]');
+    return new RegExp(pattern, 'gi');
+  }
+
+  function getGlobalReplaceTargets(rawQuery) {
+    const re = buildGlobalReplaceRegex(rawQuery);
+    if (!re) return { targets: [], fileCount: 0, occurrenceCount: 0 };
+    const translatedOnly = el.globalReplaceTranslatedOnly ? el.globalReplaceTranslatedOnly.checked : true;
+    const targets = [];
+    const fileSet = new Set();
+    let occurrenceCount = 0;
+
+    for (let fi = 0; fi < state.files.length; fi++) {
+      const f = state.files[fi];
+      for (let ei = 0; ei < f.entries.length; ei++) {
+        const e = f.entries[ei];
+        if (translatedOnly && !isEntryTranslated(e)) continue;
+        let entryHits = 0;
+        for (const tr of e.translations) {
+          re.lastIndex = 0;
+          const m = (tr || '').match(re);
+          if (m) entryHits += m.length;
+        }
+        if (entryHits > 0) {
+          targets.push({ fi, ei, file: f, entry: e });
+          fileSet.add(fi);
+          occurrenceCount += entryHits;
+        }
+      }
+    }
+    return { targets, fileCount: fileSet.size, occurrenceCount };
+  }
+
+  function updateGlobalReplaceBar() {
+    if (!el.globalReplaceBar) return;
+    const rawQuery = state.globalSearchQuery.trim();
+    if (!rawQuery) {
+      el.globalReplaceBar.classList.add('hidden');
+      return;
+    }
+    el.globalReplaceBar.classList.remove('hidden');
+    const { targets, occurrenceCount } = getGlobalReplaceTargets(rawQuery);
+    if (el.globalReplaceCount) {
+      el.globalReplaceCount.textContent = String(occurrenceCount);
+    }
+    if (el.globalReplaceAllBtn) {
+      el.globalReplaceAllBtn.disabled = targets.length === 0;
+    }
+
+    const curEntry = state.files[state.selectedFileIndex]?.entries[state.selectedEntryIndex];
+    const re = buildGlobalReplaceRegex(rawQuery);
+    const curHasMatch =
+      Boolean(curEntry && re) &&
+      curEntry.translations.some((tr) => {
+        re.lastIndex = 0;
+        return re.test(tr || '');
+      });
+    if (el.globalReplaceOneBtn) {
+      el.globalReplaceOneBtn.disabled = !curHasMatch;
+    }
+  }
+
+  function replaceInEntryTranslations(fi, ei, rawQuery, replaceStr, preserveCase) {
+    const fileRec = state.files[fi];
+    const entry = fileRec?.entries[ei];
+    if (!fileRec || !entry) return 0;
+    const re = buildGlobalReplaceRegex(rawQuery);
+    if (!re) return 0;
+
+    let replaced = 0;
+    const nextTranslations = entry.translations.map((tr) => {
+      re.lastIndex = 0;
+      return (tr || '').replace(re, (matched) => {
+        replaced++;
+        return preserveCase ? applyPojCase(replaceStr, matched) : replaceStr;
+      });
+    });
+
+    if (replaced === 0) return 0;
+    entry.translations = nextTranslations;
+    entry.edited = entry.translations.some((v, idx) => v !== (entry.originalTranslations[idx] ?? ''));
+    fileRec.dirty = fileRec.entries.some((e) => e.edited);
+    scheduleAutoSave(fileRec);
+    return replaced;
+  }
+
+  function replaceInCurrentGlobalMatch() {
+    const rawQuery = state.globalSearchQuery.trim();
+    if (!rawQuery) return;
+    const replaceStr = el.globalReplaceInput.value;
+    const preserveCase = el.globalReplaceMatchCase ? el.globalReplaceMatchCase.checked : true;
+    const fi = state.selectedFileIndex;
+    const ei = state.selectedEntryIndex;
+
+    const count = replaceInEntryTranslations(fi, ei, rawQuery, replaceStr, preserveCase);
+    if (count === 0) {
+      showToast(`No occurrences of "${rawQuery}" in current translation.`, 'warn', 2000);
+      return;
+    }
+    updateGlobalStats();
+    renderFileList();
+    renderActiveEditor(false);
+    renderEntriesList();
+    refreshInconsistencyBadge();
+    showToast(`Replaced ${count} occurrence(s) in current entry.`, 'success', 1600);
+  }
+
+  function replaceAllGlobalMatches() {
+    const rawQuery = state.globalSearchQuery.trim();
+    if (!rawQuery) return;
+    const replaceStr = el.globalReplaceInput.value;
+    const preserveCase = el.globalReplaceMatchCase ? el.globalReplaceMatchCase.checked : true;
+    const { targets, fileCount, occurrenceCount } = getGlobalReplaceTargets(rawQuery);
+
+    if (targets.length === 0) {
+      showToast(`No replaceable translation matches for "${rawQuery}".`, 'warn', 2200);
+      return;
+    }
+
+    if (targets.length > 1) {
+      const ok = window.confirm(
+        `Replace ${occurrenceCount} occurrence(s) of "${rawQuery}" with "${replaceStr}" across ${targets.length} entries in ${fileCount} XML file(s)?`
+      );
+      if (!ok) return;
+    }
+
+    let totalReplaced = 0;
+    const touchedFiles = new Set();
+    for (const t of targets) {
+      const n = replaceInEntryTranslations(t.fi, t.ei, rawQuery, replaceStr, preserveCase);
+      if (n > 0) {
+        totalReplaced += n;
+        touchedFiles.add(t.fi);
+      }
+    }
+
+    updateGlobalStats();
+    renderFileList();
+    renderActiveEditor(false);
+    renderEntriesList();
+    refreshInconsistencyBadge();
+    showToast(
+      `Replaced ${totalReplaced} occurrence(s) across ${touchedFiles.size} XML file(s).`,
+      'success',
+      2400
+    );
+  }
+
   function renderEntriesList() {
     const globalRaw = state.globalSearchQuery.trim();
     const frag = document.createDocumentFragment();
+    updateGlobalReplaceBar();
 
     if (globalRaw) {
       // Global Search across ALL XML files (source and/or translation)
@@ -918,6 +1077,7 @@
     }
 
     updateDirtyIndicators();
+    updateGlobalReplaceBar();
 
     // Highlight active row and scroll it into view
     el.entriesList.querySelectorAll('.entry-row.active').forEach((r) => r.classList.remove('active'));
@@ -2511,6 +2671,26 @@
       el.clearGlobalSearch.classList.add('hidden');
       renderEntriesList();
     });
+
+    // Global Replace controls
+    if (el.globalReplaceInput) {
+      attachPojIme(el.globalReplaceInput);
+      el.globalReplaceInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+          e.preventDefault();
+          replaceAllGlobalMatches();
+        }
+      });
+    }
+    if (el.globalReplaceTranslatedOnly) {
+      el.globalReplaceTranslatedOnly.addEventListener('change', updateGlobalReplaceBar);
+    }
+    if (el.globalReplaceOneBtn) {
+      el.globalReplaceOneBtn.addEventListener('click', replaceInCurrentGlobalMatch);
+    }
+    if (el.globalReplaceAllBtn) {
+      el.globalReplaceAllBtn.addEventListener('click', replaceAllGlobalMatches);
+    }
 
     // Editor controls
     el.translationTextarea.addEventListener('input', (e) => {

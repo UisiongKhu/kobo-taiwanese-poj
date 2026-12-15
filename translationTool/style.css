@@ -1004,6 +1004,22 @@ kbd {
   width: 230px;
 }
 
+.global-replace-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 16px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.global-replace-input {
+  max-width: 340px;
+  font-family: var(--font-editor);
+}
+
 .entries-table-header {
   display: grid;
   grid-template-columns: 52px 1fr 1fr 94px;

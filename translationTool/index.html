@@ -294,6 +294,32 @@
               </div>
             </div>
 
+            <!-- Global Replace Bar (shown when Global Search is active) -->
+            <div id="globalReplaceBar" class="global-replace-bar hidden">
+              <span class="helper-label">Replace in translations:</span>
+              <input
+                id="globalReplaceInput"
+                type="text"
+                class="inc-input global-replace-input"
+                placeholder="Replace matched text with... (supports Build-in POJ IME)"
+                autocomplete="off"
+              />
+              <label class="toggle-chip inc-case-chip" title="Preserve capitalization of each matched occurrence (ALL CAPS / Title / lowercase)">
+                <input type="checkbox" id="globalReplaceMatchCase" checked />
+                <span>Match case</span>
+              </label>
+              <label class="toggle-chip inc-case-chip" title="Only replace in entries that are already translated (skip untranslated strings where translation equals source)">
+                <input type="checkbox" id="globalReplaceTranslatedOnly" checked />
+                <span>Translated only</span>
+              </label>
+              <button id="globalReplaceOneBtn" type="button" class="btn btn-secondary btn-sm" title="Replace in the currently selected entry">
+                Replace Current
+              </button>
+              <button id="globalReplaceAllBtn" type="button" class="btn btn-primary btn-sm" title="Replace all matching occurrences across all XML files">
+                Replace All <span id="globalReplaceCount" class="badge">0</span>
+              </button>
+            </div>
+
             <div class="entries-table-header">
               <div class="col-idx">#</div>
               <div class="col-source">Original Text</div>
