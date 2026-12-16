@@ -3,10 +3,6 @@
 #include <QWidget>
 #include <QMap>
 #include <QSize>
-#include <QLocale>
-#include <QDate>
-#include <QTime>
-#include <QDateTime>
 #include <vector>
 
 #ifndef DELETE_FILE_PATH
@@ -33,23 +29,6 @@ NickelTouchMenu* (*PopupKeyboardController_menu)(PopupKeyboardController* self);
 int (*VirtualKey_text)(VirtualKey* self);
 QSize* (*VirtualKeyboard_keySize)(VirtualKeyboard* self);
 void (*ConfirmationDialogFactory_showOKDialog)(const QString& title, const QString& body);
-
-// QLocale hooks for Taiwanese POJ date & time formatting (when locale == 'to')
-QString (*orig_QLocale_dayName)(const QLocale* self, int day, QLocale::FormatType type);
-QString (*orig_QLocale_standaloneDayName)(const QLocale* self, int day, QLocale::FormatType type);
-QString (*orig_QLocale_monthName)(const QLocale* self, int month, QLocale::FormatType type);
-QString (*orig_QLocale_standaloneMonthName)(const QLocale* self, int month, QLocale::FormatType type);
-QString (*orig_QLocale_amText)(const QLocale* self);
-QString (*orig_QLocale_pmText)(const QLocale* self);
-QString (*orig_QLocale_dateFormat)(const QLocale* self, QLocale::FormatType format);
-QString (*orig_QLocale_timeFormat)(const QLocale* self, QLocale::FormatType format);
-QString (*orig_QLocale_dateTimeFormat)(const QLocale* self, QLocale::FormatType format);
-QString (*orig_QLocale_toString_Date_Fmt)(const QLocale* self, const QDate& date, QLocale::FormatType format);
-QString (*orig_QLocale_toString_Date_Str)(const QLocale* self, const QDate& date, const QString& format);
-QString (*orig_QLocale_toString_Time_Fmt)(const QLocale* self, const QTime& time, QLocale::FormatType format);
-QString (*orig_QLocale_toString_Time_Str)(const QLocale* self, const QTime& time, const QString& format);
-QString (*orig_QLocale_toString_DateTime_Fmt)(const QLocale* self, const QDateTime& dateTime, QLocale::FormatType format);
-QString (*orig_QLocale_toString_DateTime_Str)(const QLocale* self, const QDateTime& dateTime, const QString& format);
 
 using KeyRow = std::vector<const char*>;
 using KeyRows = std::vector<KeyRow>;
