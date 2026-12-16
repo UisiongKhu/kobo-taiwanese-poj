@@ -2,14 +2,14 @@
     <name>N3DatePicker</name>
     <message>
         <source>Day</source>
-        <translation>Day</translation>
+        <translation>Ji̍t</translation>
     </message>
     <message>
         <source>Month</source>
-        <translation>Month</translation>
+        <translation>Goe̍h</translation>
     </message>
     <message>
         <source>Year</source>
-        <translation>Year</translation>
+        <translation>Nî</translation>
     </message>
 </context>

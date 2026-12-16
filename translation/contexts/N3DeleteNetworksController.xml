@@ -2,15 +2,15 @@
     <name>N3DeleteNetworksController</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Delete All?</source>
-        <translation>Delete All?</translation>
+        <translation>Lóng chóng hiat ka̍k?</translation>
     </message>
     <message>
         <source>Delete known networks</source>
-        <translation>Delete known networks</translation>
+        <translation>Kā bat liân chiap ê bāng lō͘ hiat ka̍k</translation>
     </message>
     <message>
         <source>OK</source>
@@ -18,12 +18,12 @@
     </message>
     <message>
         <source>Select All (%1)</source>
-        <translation>Select All (%1)</translation>
+        <translation>Lóng chóng kéng (%1)</translation>
     </message>
     <message numerus="yes">
         <source>This will delete all %n known network(s) in your list.</source>
         <translation>
-            <numerusform>This will delete all %n known network(s) in your list.</numerusform>
+            <numerusform>Che ē kā lí list lāi té %n ê bat liân chiap ê bāng lō͘ chóng hiat ka̍k.</numerusform>
         </translation>
     </message>
 </context>

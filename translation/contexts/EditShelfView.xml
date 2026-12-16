@@ -3,51 +3,51 @@
     <message numerus="yes">
         <source>%n result(s) found for "%1"</source>
         <translation>
-            <numerusform>%n result(s) found for "%1"</numerusform>
+            <numerusform>"%1" ê %n ê kiat kó </numerusform>
         </translation>
     </message>
     <message>
         <source>Add Books</source>
-        <translation>Add Books</translation>
+        <translation>Thiⁿ Chheh</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Tú chûn</translation>
     </message>
     <message>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Chhōe</translation>
     </message>
     <message>
         <source>Sort: Author</source>
-        <translation>Sort: Author</translation>
+        <translation>Pâi: Chok chiá</translation>
     </message>
     <message>
         <source>Sort: Date Added</source>
-        <translation>Sort: Date Added</translation>
+        <translation>Pâi: Ke thiⁿ ji̍t kî</translation>
     </message>
     <message>
         <source>Sort: File size</source>
-        <translation>Sort: File size</translation>
+        <translation>Pâi: Tóng àn chùn chhioh</translation>
     </message>
     <message>
         <source>Sort: File type</source>
-        <translation>Sort: File type</translation>
+        <translation>Pâi: Tóng àn lūi hêng</translation>
     </message>
     <message>
         <source>Sort: Recent</source>
-        <translation>Sort: Recent</translation>
+        <translation>Pâi: Siāng kīn</translation>
     </message>
     <message>
         <source>Sort: Series</source>
-        <translation>Sort: Series</translation>
+        <translation>Pâi: Hē lia̍t</translation>
     </message>
     <message>
         <source>Sort: Title</source>
-        <translation>Sort: Title</translation>
+        <translation>Pâi: Phiau tê</translation>
     </message>
 </context>

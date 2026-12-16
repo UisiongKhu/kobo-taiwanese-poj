@@ -2,30 +2,30 @@
     <name>DragonSimilarLibraryView</name>
     <message>
         <source>Connect</source>
-        <translation>Connect</translation>
+        <translation>Liân chiap</translation>
     </message>
     <message>
         <source>Here's where you'll find recommendations based on books you're reading. Looking for something to read?</source>
-        <translation>Here's where you'll find recommendations based on books you're reading. Looking for something to read?</translation>
+        <translation>Lí thang tī chia chhōe tio̍h chhui chiàn hō͘ lí ê chheh. Kám beh khòaⁿ māi?</translation>
     </message>
     <message>
         <source>INCLUDED WITH KOBO PLUS</source>
-        <translation>INCLUDED WITH KOBO PLUS</translation>
+        <translation>TÀI TĪ KOBO PLUS LĀI TÉ</translation>
     </message>
     <message>
         <source>Loading...</source>
-        <translation>Loading...</translation>
+        <translation>Tng teh tha̍k...</translation>
     </message>
     <message>
         <source>Recommended</source>
-        <translation>Recommended</translation>
+        <translation>Chhui chiàn ·ê</translation>
     </message>
     <message>
         <source>Related Reads</source>
-        <translation>Related Reads</translation>
+        <translation>Lūi sū ê Chheh</translation>
     </message>
     <message>
         <source>Shop Kobo</source>
-        <translation>Shop Kobo</translation>
+        <translation>Kobo Chheh tiàm</translation>
     </message>
 </context>

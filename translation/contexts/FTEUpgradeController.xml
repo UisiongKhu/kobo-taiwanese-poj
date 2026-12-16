@@ -14,7 +14,7 @@
     </message>
     <message>
         <source>Cancel Wi Fi setup?</source>
-        <translation>Cancel Wi Fi setup?</translation>
+        <translation>Chhú siau Wi-Fi siat tēng?</translation>
     </message>
     <message>
         <source>Checking for updates</source>
@@ -26,7 +26,7 @@
     </message>
     <message>
         <source>Downloading update</source>
-        <translation>Downloading update</translation>
+        <translation>Tng teh lia̍h update</translation>
     </message>
     <message>
         <source>If you choose to cancel, you'll return to the beginning of the setup process.</source>

@@ -2,23 +2,23 @@
     <name>N3BrowserControllerBase</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Koaiⁿ</translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation>Continue</translation>
+        <translation>Kè sio̍k</translation>
     </message>
     <message>
         <source>Download Complete</source>
-        <translation>Download Complete</translation>
+        <translation>Lia̍h soah ·ah</translation>
     </message>
     <message>
         <source>Downloading...</source>
-        <translation>Downloading...</translation>
+        <translation>Tng teh lia̍h...</translation>
     </message>
     <message>
         <source>Enter</source>
@@ -26,14 +26,14 @@
     </message>
     <message>
         <source>File Download</source>
-        <translation>File Download</translation>
+        <translation>Tóng àn Táuⁿ ló͘</translation>
     </message>
     <message>
         <source>Open file</source>
-        <translation>Open file</translation>
+        <translation>Khui tóng àn</translation>
     </message>
     <message>
         <source>Would you like to download %1?</source>
-        <translation>Would you like to download %1?</translation>
+        <translation>Lí kám beh lia̍h %1</translation>
     </message>
 </context>

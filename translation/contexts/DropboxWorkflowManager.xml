@@ -2,44 +2,44 @@
     <name>DropboxWorkflowManager</name>
     <message>
         <source> A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | /</source>
-        <translation> A filename cannot use any of the following characters: &lt; &gt; : ? " * \ | /</translation>
+        <translation>Tóng àn miâ bē ēng tit iōng ē bīn ê jī bó: &lt; &gt; : ? " * \ | /</translation>
     </message>
     <message>
         <source>A problem with your network connection prevented Dropbox from being updated.
 
 Please check your connection and try again.</source>
-        <translation>A problem with your network connection prevented Dropbox from being updated.
+        <translation>Lí ê bāng lō͘ ū têng tâⁿ, tì sú Dropbox beh update ū būn tê.
 
-Please check your connection and try again.</translation>
+Chhiáⁿ kiám cha lí ê bāng lō͘ liáu āu koh chài chhì chi̍t ·pái.</translation>
     </message>
     <message>
         <source>Dropbox Error</source>
-        <translation>Dropbox Error</translation>
+        <translation>Dropbox Têng tâⁿ</translation>
     </message>
     <message>
         <source>Dropbox Update Error</source>
-        <translation>Dropbox Update Error</translation>
+        <translation>Dropbox Update Têng tâⁿ</translation>
     </message>
     <message>
         <source>Loading</source>
-        <translation>Loading</translation>
+        <translation>Tng teh tha̍k</translation>
     </message>
     <message>
         <source>No Network Connection</source>
-        <translation>No Network Connection</translation>
+        <translation>Bô bāng lō͘</translation>
     </message>
     <message numerus="yes">
         <source>Sorry, %n Dropbox items could not be synced.</source>
         <translation>
-            <numerusform>Sorry, %n Dropbox items could not be synced.</numerusform>
+            <numerusform>Pháiⁿ sè, %n ê Dropbox ê mi̍h kiāⁿ bô hoat tō͘ sync.</numerusform>
         </translation>
     </message>
     <message>
         <source>Sorry, something is preventing Dropbox from being updated right now. Please try again later.</source>
-        <translation>Sorry, something is preventing Dropbox from being updated right now. Please try again later.</translation>
+        <translation>Pháiⁿ sè, ū mi̍h kiāⁿ tì sú Dropbox beh update ū būn tê. Khah thêng á chhiáⁿ koh chài chhì chi̍t pái.</translation>
     </message>
     <message>
         <source>Sorry, the file "%1" could not be synced.</source>
-        <translation>Sorry, the file "%1" could not be synced.</translation>
+        <translation>Pháiⁿ sè, tóng àn "%1" bô hoat tō͘ sync.</translation>
     </message>
 </context>

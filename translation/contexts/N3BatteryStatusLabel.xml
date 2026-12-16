@@ -2,11 +2,11 @@
     <name>N3BatteryStatusLabel</name>
     <message>
         <source>Battery: %1%</source>
-        <translation>Battery: %1%</translation>
+        <translation>Tiān: %1%</translation>
     </message>
     <message>
         <source>Charged: %1%</source>
-        <translation>Charged: %1%</translation>
+        <translation>Pá tiān: %1%</translation>
     </message>
     <message>
         <source>Charging: %1%</source>
@@ -14,11 +14,11 @@
     </message>
     <message>
         <source>eReader Battery: %1%</source>
-        <translation>eReader Battery: %1%</translation>
+        <translation>eReader Tiān liōng: %1%</translation>
     </message>
     <message>
         <source>eReader Charged: %1%</source>
-        <translation>eReader Charged: %1%</translation>
+        <translation>eReader Pá tiān: %1%</translation>
     </message>
     <message>
         <source>eReader Charging: %1%</source>

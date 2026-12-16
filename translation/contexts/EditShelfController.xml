@@ -8,34 +8,34 @@
     </message>
     <message>
         <source>Add books to collection</source>
-        <translation>Add books to collection</translation>
+        <translation>Kā chheh thiⁿ ji̍p ·khì siu chông</translation>
     </message>
     <message numerus="yes">
         <source>Adding: %n</source>
         <translation>
-            <numerusform>Adding: %n</numerusform>
+            <numerusform>Tng teh thiⁿ: %n</numerusform>
         </translation>
     </message>
     <message>
         <source>Create</source>
-        <translation>Create</translation>
+        <translation>Khí sin ·ê</translation>
     </message>
     <message>
         <source>Done</source>
-        <translation>Done</translation>
+        <translation>Oân sêng</translation>
     </message>
     <message>
         <source>Manage collection</source>
-        <translation>Manage collection</translation>
+        <translation>Koán siu chông</translation>
     </message>
     <message numerus="yes">
         <source>Removing: %n</source>
         <translation>
-            <numerusform>Removing: %n</numerusform>
+            <numerusform>Tng teh hiat ka̍k: %n</numerusform>
         </translation>
     </message>
     <message>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Tú chûn</translation>
     </message>
 </context>

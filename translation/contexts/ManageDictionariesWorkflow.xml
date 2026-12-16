@@ -2,11 +2,11 @@
     <name>ManageDictionariesWorkflow</name>
     <message>
         <source>Cancel Update?</source>
-        <translation>Cancel Update?</translation>
+        <translation>Chhú siau Update?</translation>
     </message>
     <message>
         <source>If you cancel now, we'll update your dictionaries the next time you sync.</source>
-        <translation>If you cancel now, we'll update your dictionaries the next time you sync.</translation>
+        <translation>Lí nā chit má cha̍h chí, goán ē tī āu pái ê sync update lí ê sû tián.</translation>
     </message>
     <message>
         <source>No</source>

@@ -2,47 +2,47 @@
     <name>N3BookInfoController</name>
     <message>
         <source>%1 - %2 hours to read</source>
-        <translation>%1 - %2 hours to read</translation>
+        <translation>%1 - %2 tiám cheng thang tha̍k</translation>
     </message>
     <message>
         <source>%1 hours</source>
-        <translation>%1 hours</translation>
+        <translation>%1 tiám cheng</translation>
     </message>
     <message>
         <source>%1 pages</source>
-        <translation>%1 pages</translation>
+        <translation>%1 ia̍h</translation>
     </message>
     <message>
         <source>%1 total words</source>
-        <translation>%1 total words</translation>
+        <translation>%1 ê sû lūi</translation>
     </message>
     <message>
         <source>%1k total words</source>
-        <translation>%1k total words</translation>
+        <translation>%1 chheng ê sû lūi</translation>
     </message>
     <message>
         <source>%1m total words</source>
-        <translation>%1m total words</translation>
+        <translation>%1 pah bān ê sû lūi</translation>
     </message>
     <message>
         <source>Abridged</source>
-        <translation>Abridged</translation>
+        <translation>Séng lio̍k</translation>
     </message>
     <message>
         <source>File Format: %1</source>
-        <translation>File Format: %1</translation>
+        <translation>Tóng àn Format: %1</translation>
     </message>
     <message>
         <source>File format: %1 (%2)</source>
-        <translation>File format: %1 (%2)</translation>
+        <translation>Tóng àn Format: %1 (%2)</translation>
     </message>
     <message>
         <source>File Name: %1</source>
-        <translation>File Name: %1</translation>
+        <translation>Tóng àn miâ: %1</translation>
     </message>
     <message>
         <source>File Size: %1</source>
-        <translation>File Size: %1</translation>
+        <translation>Tóng àn chùn chhioh: %1</translation>
     </message>
     <message>
         <source>ISBN: %1</source>
@@ -50,22 +50,22 @@
     </message>
     <message>
         <source>Language: %1</source>
-        <translation>Language: %1</translation>
+        <translation>Gí giân: %1</translation>
     </message>
     <message>
         <source>No synopsis available for this item.</source>
-        <translation>No synopsis available for this item.</translation>
+        <translation>Bô chit ê mi̍h kiāⁿ ê soeh bêng.</translation>
     </message>
     <message>
         <source>Path: %1</source>
-        <translation>Path: %1</translation>
+        <translation>Lō͘ kéng: %1</translation>
     </message>
     <message>
         <source>Publisher: %1</source>
-        <translation>Publisher: %1</translation>
+        <translation>Chhut pán siā: %1</translation>
     </message>
     <message>
         <source>Unabridged</source>
-        <translation>Unabridged</translation>
+        <translation>Bô séng lio̍k</translation>
     </message>
 </context>

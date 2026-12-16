@@ -2,18 +2,18 @@
     <name>N3DateTimeController</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Edit current time</source>
-        <translation>Edit current time</translation>
+        <translation>Kái chit má ê sî kan</translation>
     </message>
     <message>
         <source>Edit today's date</source>
-        <translation>Edit today's date</translation>
+        <translation>Kái kin á ji̍t ê ji̍t kî</translation>
     </message>
     <message>
         <source>Set</source>
-        <translation>Set</translation>
+        <translation>Siat tēng</translation>
     </message>
 </context>

@@ -2,7 +2,7 @@
     <name>ElabelViewer</name>
     <message>
         <source>Certification resources are missing, please sync to download and try again.</source>
-        <translation>Certification resources are missing, please sync to download and try again.</translation>
+        <translation>Chèng bêng ê chu goân phah m̄ kìⁿ ah, chhiáⁿ sync lâi têng lia̍h koh kiam chhì chi̍t pái.</translation>
         <extracomment>4.45.23640</extracomment>
     </message>
     <message>
@@ -12,12 +12,12 @@
     </message>
     <message>
         <source>Error while parsing eLabel content!</source>
-        <translation>Error while parsing eLabel content!</translation>
+        <translation>Parse eLabel lōe iông ê sî ū têng tâⁿ.</translation>
         <extracomment>4.45.23640</extracomment>
     </message>
     <message>
         <source>Loading</source>
-        <translation>Loading</translation>
+        <translation>Tng teh tha̍k</translation>
         <extracomment>4.45.23640</extracomment>
     </message>
 </context>

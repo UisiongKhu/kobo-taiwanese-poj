@@ -2,38 +2,38 @@
     <name>ExportLocationOptions</name>
     <message>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Chhú siau</translation>
     </message>
     <message>
         <source>Export Notebook</source>
-        <translation>Export Notebook</translation>
+        <translation>Hōe chhut Pit kì phō͘ á</translation>
     </message>
     <message>
         <source>Export to Computer</source>
-        <translation>Export to Computer</translation>
+        <translation>Hōe chhut kàu Tiān náu</translation>
     </message>
     <message>
         <source>Export to Dropbox</source>
-        <translation>Export to Dropbox</translation>
+        <translation>Hōe chhut kàu Dropbox</translation>
     </message>
     <message>
         <source>Export to Google Drive</source>
-        <translation>Export to Google Drive</translation>
+        <translation>Hōe chhut kàu Google Drive</translation>
     </message>
     <message>
         <source>Next</source>
-        <translation>Next</translation>
+        <translation>Āu chi̍t ê</translation>
     </message>
     <message>
         <source>You can access this file by connecting your eReader to your computer with a USB cable.</source>
-        <translation>You can access this file by connecting your eReader to your computer with a USB cable.</translation>
+        <translation>Lí ē ēng tit kā USB sòaⁿ chiap tī tiān náu lâi tha̍k chit ê tóng àn.</translation>
     </message>
     <message>
         <source>You can access this file in the Rakuten Kobo folder of your Dropbox account.</source>
-        <translation>You can access this file in the Rakuten Kobo folder of your Dropbox account.</translation>
+        <translation>Lí ē ēng tit tī lí ê Dropbox ê Rakuten Kobo folder lāi té tha̍k chit ê tóng àn.</translation>
     </message>
     <message>
         <source>You can access this file in the Rakuten Kobo folder of your Google Drive account.</source>
-        <translation>You can access this file in the Rakuten Kobo folder of your Google Drive account.</translation>
+        <translation>Lí ē ēng tit tī lí ê Google Drive ê Rakuten Kobo folder lāi té tha̍k chit ê tóng àn.</translation>
     </message>
 </context>

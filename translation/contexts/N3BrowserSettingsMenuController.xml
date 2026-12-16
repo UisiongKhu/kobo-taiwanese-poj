@@ -2,22 +2,22 @@
     <name>N3BrowserSettingsMenuController</name>
     <message>
         <source>Add to Favourites</source>
-        <translation>Add to Favourites</translation>
+        <translation>Thiⁿ kàu kah ì ·ê</translation>
     </message>
     <message>
         <source>Favourites</source>
-        <translation>Favourites</translation>
+        <translation>Kah ì ·ê</translation>
     </message>
     <message>
         <source>Go Home</source>
-        <translation>Go Home</translation>
+        <translation>Khì Thâu ia̍h</translation>
     </message>
     <message>
         <source>Keyboard</source>
-        <translation>Keyboard</translation>
+        <translation>Khí pôaⁿ</translation>
     </message>
     <message>
         <source>Set Page as Home</source>
-        <translation>Set Page as Home</translation>
+        <translation>Kā chit ia̍h siat chò Thâu ia̍h</translation>
     </message>
 </context>

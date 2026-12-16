@@ -2,18 +2,18 @@
     <name>N3DeleteNetworksView</name>
     <message>
         <source>Delete</source>
-        <translation>Delete</translation>
+        <translation>Hiat ka̍k</translation>
     </message>
     <message>
         <source>Retrieving known networks...</source>
-        <translation>Retrieving known networks...</translation>
+        <translation>Tng teh chhú bat liân chiap kòe ê bāng lō͘</translation>
     </message>
     <message>
         <source>Your %1 eReader has no known networks</source>
-        <translation>Your %1 eReader has no known networks</translation>
+        <translation>Lí ê %1 eReader m̄ bat liân tó chi̍t ê bāng lō͘</translation>
     </message>
     <message>
         <source>Your Kobo eReader has no known networks.</source>
-        <translation>Your Kobo eReader has no known networks.</translation>
+        <translation>Lí ê Kobo eReader m̄ bat liân tó chi̍t ê bāng lō͘</translation>
     </message>
 </context>

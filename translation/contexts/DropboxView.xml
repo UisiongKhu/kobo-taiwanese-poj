@@ -2,62 +2,62 @@
     <name>DropboxView</name>
     <message>
         <source>Add eBooks and documents to your eReader with a free Dropbox account.</source>
-        <translation>Add eBooks and documents to your eReader with a free Dropbox account.</translation>
+        <translation>Iōng bián chîⁿ ê Dropbox kháu chō kā tiān chú chheh kap su lūi thiⁿ ji̍p ·khì lí ê eReader ·lìn.</translation>
     </message>
     <message>
         <source>Date added</source>
-        <translation>Date added</translation>
+        <translation>Ke thiⁿ ji̍t kî</translation>
     </message>
     <message>
         <source>File size</source>
-        <translation>File size</translation>
+        <translation>Tóng àn chùn chhioh</translation>
     </message>
     <message>
         <source>File type</source>
-        <translation>File type</translation>
+        <translation>Tóng àn lūi hêng</translation>
     </message>
     <message>
         <source>Files in My Dropbox</source>
-        <translation>Files in My Dropbox</translation>
+        <translation>Góa ê Dropbox ê Tóng àn</translation>
     </message>
     <message>
         <source>Get Started</source>
-        <translation>Get Started</translation>
+        <translation>Khai sí</translation>
     </message>
     <message>
         <source>Library</source>
-        <translation>Library</translation>
+        <translation>Tô͘ su koán</translation>
     </message>
     <message>
         <source>My Dropbox</source>
-        <translation>My Dropbox</translation>
+        <translation>Góa ê Dropbox</translation>
     </message>
     <message>
         <source>Name</source>
-        <translation>Name</translation>
+        <translation>Miâ</translation>
     </message>
     <message>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Têng kiám cha</translation>
     </message>
     <message>
         <source>Sort: %0</source>
-        <translation>Sort: %0</translation>
+        <translation>Pâi: %0</translation>
     </message>
     <message>
         <source>Sync eBooks and documents to your eReader with a free Dropbox account.</source>
-        <translation>Sync eBooks and documents to your eReader with a free Dropbox account.</translation>
+        <translation>Iōng bián chîⁿ ê Dropbox kháu chō kā tiān chú chheh kap su lūi sync kàu lí ê eReader ·lìn.</translation>
     </message>
     <message>
         <source>There are currently no files in your Dropbox folder.</source>
-        <translation>There are currently no files in your Dropbox folder.</translation>
+        <translation>Lí ê Dropbox folder lāi té chit má bô tóng àn.</translation>
     </message>
     <message>
         <source>To add eBooks or documents to Dropbox, visit dropbox.com on your phone or computer and drag items into Dropbox &gt; Apps &gt; Rakuten Kobo.</source>
-        <translation>To add eBooks or documents to Dropbox, visit dropbox.com on your phone or computer and drag items into Dropbox &gt; Apps &gt; Rakuten Kobo.</translation>
+        <translation>Beh thiⁿ tiān chú chheh a̍h sī su lūi kàu Dropbox ·lìn, tī lí ê tiān náu a̍h sī chhiú ki á téng khui dropbox.com, kō mi̍h kiāⁿ giú ji̍p ·khì Dropbox &gt; Apps &gt; Rakuten Kobo.</translation>
     </message>
     <message>
         <source>You have no files in this folder.</source>
-        <translation>You have no files in this folder.</translation>
+        <translation>Chit ê folder bô mi̍h kiāⁿ.</translation>
     </message>
 </context>

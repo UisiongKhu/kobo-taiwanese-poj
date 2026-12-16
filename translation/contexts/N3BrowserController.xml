@@ -2,12 +2,12 @@
     <name>N3BrowserController</name>
     <message>
         <source>Adding to Instapaper</source>
-        <translation>Adding to Instapaper</translation>
+        <translation>Thiⁿ kàu Instapaper</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Adding to Pocket</source>
-        <translation>Adding to Pocket</translation>
+        <translation>Thiⁿ kàu Pocket</translation>
     </message>
     <message>
         <source>Enter</source>
@@ -15,15 +15,15 @@
     </message>
     <message>
         <source>Failed to add to Instapaper</source>
-        <translation>Failed to add to Instapaper</translation>
+        <translation>Bô hoat tō͘ thiⁿ kàu Instapaper</translation>
         <extracomment>4.43.23418</extracomment>
     </message>
     <message>
         <source>Failed to add to Pocket</source>
-        <translation>Failed to add to Pocket</translation>
+        <translation>Bô hoat tō͘ thiⁿ kàu Pocket</translation>
     </message>
     <message>
         <source>Go</source>
-        <translation>Go</translation>
+        <translation>Khì</translation>
     </message>
 </context>

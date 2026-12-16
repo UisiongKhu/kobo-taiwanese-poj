@@ -2,10 +2,10 @@
     <name>N3Dialog</name>
     <message>
         <source>Connecting to</source>
-        <translation>Connecting to</translation>
+        <translation>Liân chiap kàu</translation>
     </message>
     <message>
         <source>Success!</source>
-        <translation>Success!</translation>
+        <translation>Sêng kong!</translation>
     </message>
 </context>
