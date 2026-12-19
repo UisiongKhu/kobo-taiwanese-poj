@@ -2,14 +2,14 @@
     <name>FolderItemMenuController</name>
     <message>
         <source>Delete</source>
-        <translation>Delete</translation>
+        <translation>Hiat ka̍k</translation>
     </message>
     <message>
         <source>Move</source>
-        <translation>Move</translation>
+        <translation>Sóa ūi</translation>
     </message>
     <message>
         <source>Rename</source>
-        <translation>Rename</translation>
+        <translation>Têng hō miâ</translation>
     </message>
 </context>

@@ -2,22 +2,22 @@
     <name>FrontLightPopup</name>
     <message>
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation>Chū tōng</translation>
     </message>
     <message>
         <source>Bedtime:</source>
-        <translation>Bedtime:</translation>
+        <translation>Khùn bîn sî kan:</translation>
     </message>
     <message>
         <source>Brightness</source>
-        <translation>Brightness</translation>
+        <translation>Kng tō͘</translation>
     </message>
     <message>
         <source>Learn more</source>
-        <translation>Learn more</translation>
+        <translation>Siông sè</translation>
     </message>
     <message>
         <source>Natural light</source>
-        <translation>Natural light</translation>
+        <translation>Chū jiân kng</translation>
     </message>
 </context>

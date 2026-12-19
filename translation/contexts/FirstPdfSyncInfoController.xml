@@ -2,26 +2,28 @@
     <name>FirstPdfSyncInfoController</name>
     <message>
         <source>Syncing your PDF annotations to Dropbox</source>
-        <translation>Syncing your PDF annotations to Dropbox</translation>
+        <translation>Kā lí ê PDF chù kái sync kàu Dropbox</translation>
     </message>
     <message>
         <source>Syncing your PDF annotations to Google Drive</source>
-        <translation>Syncing your PDF annotations to Google Drive</translation>
+        <translation>Kā lí ê PDF chù kái sync kàu Google Drive</translation>
     </message>
     <message>
         <source>We’ll automatically sync the annotations you make to PDF files to Dropbox. You can also manually sync by tapping here.
 
 You can check version history and restore previous versions on Dropbox.</source>
-        <translation>We’ll automatically sync the annotations you make to PDF files to Dropbox. You can also manually sync by tapping here.
+        <translation>Goán ē chū tōng kā lí tī PDF lāi bīn siá ê chù kái sync kàu Dropbox.
+Lí mā ē ēng tit ji̍h chia ka kī sync.
 
-You can check version history and restore previous versions on Dropbox.</translation>
+Lí ē ēng tit tī Dropbox khòaⁿ kiam cha kì lo̍k lâi kā i ho̍k tńg khì chìn chêng ê Dropbox.</translation>
     </message>
     <message>
         <source>We’ll automatically sync the annotations you make to PDF files to Google Drive. You can also manually sync by tapping here.
 
 You can check version history and download previous versions on Google Drive.</source>
-        <translation>We’ll automatically sync the annotations you make to PDF files to Google Drive. You can also manually sync by tapping here.
+        <translation>Goán ē chū tōng kā lí tī PDF lāi bīn siá ê chù kái sync kàu Google Drive.
+Lí mā ē ēng tit ji̍h chia ka kī sync.
 
-You can check version history and download previous versions on Google Drive.</translation>
+Lí ē ēng tit tī Google Drive khòaⁿ kiam cha kì lo̍k lâi kā i ho̍k tńg khì chìn chêng ê Google Drive.</translation>
     </message>
 </context>

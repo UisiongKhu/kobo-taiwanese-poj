@@ -2,15 +2,15 @@
     <name>FTEUpgradeController</name>
     <message>
         <source>%1% complete</source>
-        <translation>%1% complete</translation>
+        <translation>%1% oân sêng</translation>
     </message>
     <message>
         <source>0% complete</source>
-        <translation>0% complete</translation>
+        <translation>0% oân sêng</translation>
     </message>
     <message>
         <source>Applying update</source>
-        <translation>Applying update</translation>
+        <translation>Tng teh update</translation>
     </message>
     <message>
         <source>Cancel Wi Fi setup?</source>
@@ -18,11 +18,11 @@
     </message>
     <message>
         <source>Checking for updates</source>
-        <translation>Checking for updates</translation>
+        <translation>Kiám cha update</translation>
     </message>
     <message>
         <source>Connecting...</source>
-        <translation>Connecting...</translation>
+        <translation>Tng teh liân chiap...</translation>
     </message>
     <message>
         <source>Downloading update</source>
@@ -30,44 +30,44 @@
     </message>
     <message>
         <source>If you choose to cancel, you'll return to the beginning of the setup process.</source>
-        <translation>If you choose to cancel, you'll return to the beginning of the setup process.</translation>
+        <translation>Lí nā kéng chhú siau, lí ē tò tńg khì an chong ê thâu chi̍t pō͘.</translation>
     </message>
     <message>
         <source>No</source>
-        <translation>No</translation>
+        <translation>M̄</translation>
     </message>
     <message numerus="yes">
         <source>Please be patient. About %n minute(s) remaining.</source>
         <translation>
-            <numerusform>Please be patient. About %n minute(s) remaining.</numerusform>
+            <numerusform>Chhiáⁿ sió tán ·ê. Koh chhun %n hun.</numerusform>
         </translation>
     </message>
     <message>
         <source>Please be patient. Less than a minute remaining.</source>
-        <translation>Please be patient. Less than a minute remaining.</translation>
+        <translation>Chhiáⁿ sió tán ·ê. Koh bô kàu 1 hun.</translation>
     </message>
     <message>
         <source>Please be patient. This may take a moment.</source>
-        <translation>Please be patient. This may take a moment.</translation>
+        <translation>Chhiáⁿ sió tán ·ê. Ài koh tán chi̍t ·chām ·á.</translation>
     </message>
     <message>
         <source>Preparing update</source>
-        <translation>Preparing update</translation>
+        <translation>Chún pī update</translation>
     </message>
     <message>
         <source>Processing...</source>
-        <translation>Processing...</translation>
+        <translation>Tng teh chhú lí...</translation>
     </message>
     <message>
         <source>Yes</source>
-        <translation>Yes</translation>
+        <translation>Sī</translation>
     </message>
     <message>
         <source>Your eReader is up to date!</source>
-        <translation>Your eReader is up to date!</translation>
+        <translation>Lí ê eReader í keng update hó ·ah!</translation>
     </message>
     <message>
         <source>Your eReader will restart momentarily.</source>
-        <translation>Your eReader will restart momentarily.</translation>
+        <translation>Lí ê eReader tán ·ê ē têng khui</translation>
     </message>
 </context>
